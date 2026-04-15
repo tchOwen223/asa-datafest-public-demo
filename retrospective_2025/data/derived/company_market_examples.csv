@@ -1,0 +1,3155 @@
+sector_label,company_name,market,leases,sqft
+Finance,Blackstone,Manhattan,1,1058571.0
+Finance,Wells Fargo,San Francisco,2,668300.0
+Finance,Merrill,Northern New Jersey,3,553841.0
+Finance,Bank Of America,Dallas/Ft Worth,1,553799.0
+Finance,JP Morgan,Northern New Jersey,1,550000.0
+Finance,Bank Of America,Northern New Jersey,1,547962.0
+Finance,Citadel,Manhattan,1,500000.0
+Finance,Eaton Vance,Boston,2,495000.0
+Finance,Chubb,Philadelphia,1,438000.0
+Finance,Blue Owl Capital,Manhattan,3,407270.0
+Finance,FINRA,Southern Maryland,3,394223.0
+Finance,Metlife,Manhattan,1,384986.0
+Finance,Ares Management,Manhattan,3,382035.0
+Finance,"Bain Capital,",Boston,1,378000.0
+Finance,Franklin Templeton,Manhattan,1,347474.0
+Finance,Fannie Mae,Washington D.C.,1,340000.0
+Finance,Pwc,Boston,1,335000.0
+Finance,Pjt Partners,Manhattan,2,328840.0
+Finance,The Blackstone Group,Manhattan,1,326348.0
+Finance,Zions Bank,Salt Lake City,1,322008.0
+Finance,D. E. Shaw & Co. L.p,Manhattan,2,317728.0
+Finance,Signature Bank,Manhattan,2,313109.0
+Finance,MFS,Boston,1,313000.0
+Finance,Comerica Bank,Detroit,2,307409.0
+Finance,Blue Cross Blue Shield Of Michigan,Detroit,1,307000.0
+Finance,AON,Chicago,1,300000.0
+Finance,Tpg Angelo Gordon,Manhattan,1,299893.0
+Finance,HSBC,Manhattan,2,299249.0
+Finance,Carefirst Blue Cross Blue Shield,Baltimore,2,299188.0
+Finance,Collectors Universe,Orange County,2,285635.0
+Finance,Capital One,Manhattan,4,266494.0
+Finance,Two Sigma,Manhattan,1,265217.0
+Finance,Harbourvest Partners,Boston,1,250000.0
+Finance,Truist Financial,Atlanta,1,250000.0
+Finance,Morgan Stanley,Baltimore,1,242000.0
+Finance,Fisher Investments,Tampa,4,237326.0
+Finance,Alphasights,Manhattan,1,236026.0
+Finance,TRS,Austin,1,235000.0
+Finance,Morningstar,Chicago,1,230000.0
+Finance,Mutual Of America,Manhattan,1,221976.0
+Finance,Macquarie,Manhattan,1,221764.0
+Finance,Kkr &,Manhattan,1,219395.0
+Finance,Stifel,Manhattan,1,214706.0
+Finance,Clayton Dubilier & Rice,Manhattan,2,214076.0
+Finance,Jane Street Capital,Manhattan,2,212622.0
+Finance,Santander Consumer Usa,Dallas/Ft Worth,1,211087.0
+Finance,Ares Management,Los Angeles,1,206222.0
+Finance,Brown Brothers Harriman,Manhattan,1,188059.0
+Finance,Scotiabank,Manhattan,2,185875.0
+Finance,National Financial Service,Northern New Jersey,1,184961.0
+Finance,Western Asset Management,Los Angeles,1,184581.0
+Finance,Balyasny Asset Management,Manhattan,3,184050.0
+Finance,Morgan Stanley,Manhattan,1,182000.0
+Finance,AIG,Atlanta,1,178666.0
+Finance,Lord Abbett,Northern New Jersey,1,178107.0
+Finance,Visa,Austin,1,176883.0
+Finance,Mr. Cooper,Dallas/Ft Worth,1,175584.0
+Finance,JP Morgan,Orange County,2,173178.0
+Finance,Rocket Mortgage,Detroit,2,170500.0
+Finance,Wells Fargo,Philadelphia,5,169805.0
+Finance,Charles Schwab,San Francisco,1,169764.0
+Finance,Nuveen,Chicago,1,165000.0
+Finance,Wells Fargo,Los Angeles,3,164363.0
+Finance,Apollo Global Management,Manhattan,3,164189.0
+Finance,Citadel,South Florida,3,163666.0
+Finance,JP Morgan,Los Angeles,1,162713.0
+Finance,Cohen & Steers,Manhattan,1,160960.0
+Finance,Hps Investment Partners,Manhattan,1,160000.0
+Finance,IMC,Chicago,1,160000.0
+Finance,Banco Santander,Manhattan,1,159594.0
+Finance,Teacher Retirement System Of Texas,Austin,1,158163.0
+Finance,First Republic Bank,Los Angeles,1,156163.0
+Finance,Wells Fargo,Northern New Jersey,2,154327.0
+Finance,Health Care Service,Chicago Suburbs,2,152961.0
+Finance,Commonwealth Equity,Boston,1,152000.0
+Finance,Bank Of America,Atlanta,2,151471.0
+Finance,Capital One,Chicago,1,151177.0
+Finance,Clearlake Capital,Los Angeles,1,151104.0
+Finance,Elliott Management,Manhattan,1,149437.0
+Finance,Gen Ii,Denver,2,145828.0
+Finance,Evercore,Manhattan,2,145672.0
+Finance,Morgan Stanley,Northern New Jersey,2,144000.0
+Finance,Fidelity,Denver,1,144000.0
+Finance,JP Morgan,South Florida,2,143876.0
+Finance,Intercontinenetal Exchange,Manhattan,1,142946.0
+Finance,Goldman Sachs,Dallas/Ft Worth,1,138451.0
+Finance,Viking Global Investors,Manhattan,1,136952.0
+Finance,Pdt Partners,Manhattan,2,136511.0
+Finance,Enova International,Chicago,1,135000.0
+Finance,Vanguard,Phoenix,1,133634.0
+Finance,Travelers,Manhattan,1,133479.0
+Finance,ICBC,Manhattan,1,132938.0
+Finance,Blue Cross Blue Shield,Houston,1,132000.0
+Finance,Td Securities,Manhattan,3,131400.0
+Finance,Tcw Group,Los Angeles,1,129317.0
+Finance,Carrington Mortgage Services,Orange County,1,127750.0
+Finance,Credit Karma,Charlotte,2,126484.0
+Finance,Td Cowen,Manhattan,1,126396.0
+Finance,Perella Weinberg Partners,Manhattan,1,125100.0
+Finance,Tower Research Capital,Manhattan,1,122000.0
+Finance,Kaiser Permanente,Denver,1,120979.0
+Finance,Symetra,Seattle,1,120000.0
+Finance,New York Life Insurance,Tampa,1,119341.0
+Finance,Bank Of America,Washington D.C.,1,117874.0
+Finance,Tradeweb Markets,Manhattan,2,116326.0
+Finance,Cambridge Associates,Boston,1,116000.0
+Finance,Betterment,Manhattan,1,113422.0
+Finance,Harrison Street Real Estate Capital,Chicago,1,112000.0
+Finance,Verition Fund Management,Manhattan,2,110614.0
+Finance,Mesirow,Chicago,1,110000.0
+Finance,Bank Of America,Orange County,1,106000.0
+Finance,Standard Chartered Bank,Manhattan,2,105738.0
+Finance,Truist,Atlanta,1,104100.0
+Finance,Healthworks,Chicago,1,103780.0
+Finance,South State Bank,Atlanta,2,102017.0
+Finance,Millennium Trust,Chicago Suburbs,2,101912.0
+Finance,ATLAS SP,Manhattan,2,101120.0
+Finance,Amerihealth Caritas,Philadelphia,1,100000.0
+Finance,Berkshire Hathaway,Boston,1,100000.0
+Finance,Chubb Insurance,Chicago,1,100000.0
+Finance,Vista Equity,Manhattan,1,99601.0
+Finance,Gic Real Estate,Manhattan,1,99428.0
+Finance,Wells Fargo,Orange County,2,98188.0
+Finance,Gen Ii,Manhattan,1,97995.0
+Finance,Davidson Kempner Capital Management,Manhattan,1,96244.0
+Finance,Bbva (Banco Bilbao Vizcaya Argentaria),Manhattan,2,96058.0
+Finance,Blue Cross Blue Shield Association,Chicago,1,95070.0
+Finance,Pnc Bank,Chicago,1,95000.0
+Finance,Truist Financial,Manhattan,1,94667.0
+Finance,Municipal Credit Union,Manhattan,1,93500.0
+Finance,M&T Bank,Manhattan,1,92659.0
+Finance,Svb Securities,Manhattan,2,92634.0
+Finance,Travelers,Atlanta,1,92244.0
+Finance,Capstone Investment Advisors,Manhattan,2,92161.0
+Finance,Americredit Financial Services,Dallas/Ft Worth,1,91887.0
+Finance,Newrez,Phoenix,1,91506.0
+Finance,Pagaya Technologies,Manhattan,2,90799.0
+Finance,Berkshire Partners,Boston,1,90436.0
+Finance,Citigroup,Manhattan,1,89967.0
+Finance,Gohealth,Chicago,1,89492.0
+Finance,Marshall Wace,Manhattan,1,88969.0
+Finance,Iconiq Capital,San Francisco,1,88600.0
+Finance,Sterling Seacrest Pritchard,Atlanta,2,88582.0
+Finance,Morgan Stanley,Tampa,2,88118.0
+Finance,Antares Capital,Chicago,1,87586.0
+Finance,GTCR,Chicago,1,85265.0
+Finance,Ruane Cunniff & Goldfarb,Manhattan,2,84431.0
+Finance,Citadel Enterprise Americas,Manhattan,1,83600.0
+Finance,Brevan Howard,Manhattan,1,83403.0
+Finance,Community Health Choice,Houston,1,82706.0
+Finance,Metropolitan Commercial Bank,Manhattan,1,82000.0
+Finance,Comerica,Dallas/Ft Worth,1,81810.0
+Finance,Lockton,Manhattan,1,81693.0
+Finance,Avant,Chicago,1,81340.0
+Finance,Peapack Gladstone,Northern New Jersey,1,81250.0
+Finance,Vanguard,Charlotte,1,80172.0
+Finance,IMA,Denver,1,80000.0
+Finance,Mitsubishi Ufj Financial Group,Tampa,1,79908.0
+Finance,In-Q-Tel,Northern Virginia,1,79716.0
+Finance,Millennium Management,Manhattan,1,79023.0
+Finance,New York Life Insurance,Boston,1,79000.0
+Finance,Oaktree Capital,Manhattan,1,78889.0
+Finance,Ci Financial,Chicago,2,78000.0
+Finance,Amwins,Chicago,1,78000.0
+Finance,Stonepeak Partners,Manhattan,1,76716.0
+Finance,Eastern Bank,Boston,2,76612.0
+Finance,Bank Of America,San Diego,1,76490.0
+Finance,Eqt Partners,Manhattan,1,76204.0
+Finance,Wells Fargo,South Florida,4,76018.0
+Finance,Antares,Manhattan,1,75950.0
+Finance,Alleviate Financial,Orange County,2,75396.0
+Finance,Chicago Title Insurance Co,Chicago,1,75225.0
+Finance,Arrowstreet Capital,Boston,1,75000.0
+Finance,MEAG,Manhattan,1,75000.0
+Finance,Mariner Finance,Baltimore,1,75000.0
+Finance,Mastercard,Northern Virginia,1,74978.0
+Finance,Houlihan Lokey,Dallas/Ft Worth,1,74805.0
+Finance,Glenmede Trust,Philadelphia,1,74091.0
+Finance,Pzena,Manhattan,1,73992.0
+Finance,Elevate Credit,Dallas/Ft Worth,1,73984.0
+Finance,Susquehanna International Group,Manhattan,1,73735.0
+Finance,Deseret Mutual Benefit Administrators,Salt Lake City,1,72994.0
+Finance,Canaccord Genuity Group,Manhattan,1,72908.0
+Finance,Us Bank,Los Angeles,1,72851.0
+Finance,Gcm Grosvenor,Chicago,1,72738.0
+Finance,First Foundation,Orange County,1,72427.0
+Finance,Bdt & Msd Partners,Manhattan,1,71757.0
+Finance,Travelers Insurance,Chicago Suburbs,1,70859.0
+Finance,Renaissance Technologies,Manhattan,1,70845.0
+Finance,Wellington Management,Manhattan,1,70711.0
+Finance,Solomon Partners,Manhattan,1,70662.0
+Finance,One Digital,Atlanta,1,70445.0
+Finance,Payoneer,Manhattan,2,70428.0
+Finance,Citi,Chicago,2,70000.0
+Finance,Invesco,Chicago Suburbs,1,70000.0
+Finance,Vanguard,Dallas/Ft Worth,1,69596.0
+Finance,Truist Insurance Holdings,Charlotte,1,69271.0
+Finance,Bank Of America,Manhattan,1,69206.0
+Finance,Iconiq Capital,Manhattan,1,69114.0
+Finance,Berkshire Hathaway Specialty Insurance,Manhattan,1,68732.0
+Finance,AXA,Manhattan,2,68595.0
+Finance,Citizens Bank,Manhattan,1,68303.0
+Finance,Svb Leerink,Manhattan,1,68183.0
+Finance,Finra - Financial Industry Regulatory Authority,Washington D.C.,1,67754.0
+Finance,Arch Insurance Group,Northern New Jersey,2,67666.0
+Finance,Va Financial Services,Austin,1,67625.0
+Finance,Lockton,Chicago,1,66726.0
+Finance,Everest,Manhattan,1,66444.0
+Finance,Houlihan Lokey,Los Angeles,1,66430.0
+Finance,Travelers Insurance,Baltimore,1,65214.0
+Finance,Eagle Bank,Southern Maryland,1,65000.0
+Finance,JP Morgan,Chicago,1,65000.0
+Finance,Pnc Bank,Manhattan,1,64941.0
+Finance,Loews,Manhattan,1,64853.0
+Finance,Mr. Cooper,Orange County,1,63888.0
+Finance,Blue Cross Blue Shield Association,Washington D.C.,1,63782.0
+Finance,Bridgewater Associates,Manhattan,1,63703.0
+Finance,Santander,South Florida,1,63452.0
+Finance,Marsh Mclennan,Philadelphia,1,63218.0
+Finance,Jeffereis,Northern New Jersey,1,63000.0
+Finance,E*TRADE,South Bay/San Jose,1,62920.0
+Finance,Morgan Stanley,Philadelphia,2,62832.0
+Finance,Melio,Denver,2,62549.0
+Finance,Coatue Management,Manhattan,1,62300.0
+Finance,Bank Of Tokyo-Mitsubishi Ufj,Los Angeles,1,61983.0
+Finance,Latino Community Credit Union,Raleigh/Durham,1,61873.0
+Finance,Blackrock,Manhattan,1,61487.0
+Finance,Baldwin Risk Partners,Charlotte,1,61099.0
+Finance,Arthur J. Gallagher &,Manhattan,1,61025.0
+Finance,Consumer Portfolio Services,Orange County,2,60937.0
+Finance,Fayez Sarofim,Houston,1,60764.0
+Finance,Fm Global,Northern New Jersey,1,60601.0
+Finance,Fremont Group,San Francisco,1,60593.0
+Finance,Morgan Stanley,South Florida,2,60395.0
+Finance,Franklin Templeton,Baltimore,1,60070.0
+Finance,Drw Holdings,Chicago,1,60000.0
+Finance,Statestreet,Northern New Jersey,1,60000.0
+Finance,Acrisure,Orange County,1,59409.0
+Finance,Kayne Anderson Rudnick,Los Angeles,1,59348.0
+Finance,National Financial Partners [Nfp],Manhattan,2,59345.0
+Finance,Moneylion,Manhattan,2,59176.0
+Finance,Icapital Network,Manhattan,1,59072.0
+Finance,Amtrust Financial Services,Northern New Jersey,1,58962.0
+Finance,JP Morgan,Dallas/Ft Worth,2,58534.0
+Finance,Invesco,Dallas/Ft Worth,1,58464.0
+Finance,Portal Innovations,Boston,1,58000.0
+Finance,Exodus Point,Manhattan,1,57333.0
+Finance,Point 72,Manhattan,1,56858.0
+Finance,Jane Street Group,Manhattan,1,56853.0
+Finance,GTS,Manhattan,2,56425.0
+Finance,Andreessen Horowitz,Los Angeles,2,56228.0
+Finance,Macquarie Americas,Houston,1,56164.0
+Finance,Chicago Mortgage Solutions,Chicago Suburbs,1,56000.0
+Finance,Kkr &,San Francisco,1,55878.0
+Finance,Hartford Insurance,Chicago Suburbs,2,55819.0
+Finance,Capital Home Mortgage,Detroit,2,55754.0
+Finance,Chubb,Dallas/Ft Worth,1,55443.0
+Finance,Russell Investments,Seattle,1,55286.0
+Finance,Travelers Insurance,Northern New Jersey,1,55188.0
+Finance,Fifth Third Bank,Chicago Suburbs,1,55000.0
+Finance,Onemain Financial,Charlotte,1,55000.0
+Finance,Shore Capital Partners,Chicago,1,55000.0
+Finance,The Hartford,Charlotte,1,55000.0
+Finance,Morgan Stanley,Chicago Suburbs,2,54940.0
+Finance,Simply Healthcare,South Florida,1,54755.0
+Finance,Berkley Asset Protection,Manhattan,1,54732.0
+Finance,AGNC,Southern Maryland,2,54671.0
+Finance,Flagstar Bank,Manhattan,1,54590.0
+Finance,Marsh Mclennan,Northern New Jersey,1,54376.0
+Finance,Stifel Financial,Northern New Jersey,1,53986.0
+Finance,Ardea Partners,Manhattan,2,53714.0
+Finance,Fedpoint,Boston,1,53664.0
+Finance,Acima Credit,Salt Lake City,1,53530.0
+Finance,Endurance Services,Northern New Jersey,1,53456.0
+Finance,Mufg Bank,Phoenix,1,53405.0
+Finance,Vaneck,Manhattan,1,53333.0
+Finance,Texas Permanent School Fund,Austin,1,53252.0
+Finance,Merrill Lynch,Los Angeles,1,53213.0
+Finance,Bankers Financial,Tampa,1,53176.0
+Finance,Allstate,Dallas/Ft Worth,1,53043.0
+Finance,Ameriprise Financial,Charlotte,1,53000.0
+Finance,Zenith Insurance,Tampa,1,53000.0
+Finance,Berkley Insurance,Philadelphia,1,52785.0
+Finance,Barrett Financial Group,Phoenix,1,52608.0
+Finance,Cvc Capital Partners,Manhattan,1,52166.0
+Finance,Churchill Asset Management,Manhattan,1,52124.0
+Finance,Greater New York Mutual Insurance,Manhattan,1,52116.0
+Finance,Charles Schwab,Dallas/Ft Worth,1,52000.0
+Finance,Neuberger Berman,Chicago,1,51913.0
+Finance,Ryan Specialty Group,Baltimore,1,51729.0
+Finance,Union Bank,Los Angeles,1,51706.0
+Finance,Symple Lending,Orange County,1,51629.0
+Finance,Njm Insurance Group,Northern New Jersey,1,51226.0
+Finance,Next Insurance,Austin,1,51059.0
+Finance,Inspira Financial,Chicago Suburbs,1,51000.0
+Finance,Tiger Global Management,Manhattan,1,51000.0
+Finance,First Republic Bank,South Florida,1,50000.0
+Finance,CPPIB,Manhattan,1,49858.0
+Finance,Wesley Finical Group,Nashville,1,49707.0
+Finance,Coveragex,Tampa,1,49511.0
+Finance,Societe Generale,Northern New Jersey,1,49509.0
+Finance,Olayan Group,Manhattan,1,49476.0
+Finance,Citigroup,Chicago Suburbs,1,49400.0
+Finance,Bank Of The West,San Francisco,1,49399.0
+Finance,Ci Financial Corp,Manhattan,1,49200.0
+Finance,OMERS,Manhattan,1,49183.0
+Finance,Morgan Stanley,Los Angeles,1,48894.0
+Finance,Rabobank International,Manhattan,1,48787.0
+Finance,Stepstone Group,Manhattan,1,48672.0
+Finance,Intermediate Capital Group,Manhattan,1,48658.0
+Finance,Sumitomo Mitsui Trust,Manhattan,1,48591.0
+Finance,Pgx Holdings,Salt Lake City,1,48520.0
+Finance,Stifel,San Francisco,1,48503.0
+Finance,Cambridge Associates,Northern Virginia,1,48181.0
+Finance,Horace Mann Insurance,Dallas/Ft Worth,1,48000.0
+Finance,NASDAQ,Southern Maryland,1,47974.0
+Finance,Fay Servicing,Dallas/Ft Worth,1,47951.0
+Finance,Cigna Health & Life Insurance,South Florida,1,47879.0
+Finance,Technexus,Chicago,1,47761.0
+Finance,R.j. O'brien & Associates,Chicago,1,47752.0
+Finance,Federal Deposit Insurance Corp [Fdic],Manhattan,1,47495.0
+Finance,New York Life Insurance,Manhattan,1,47355.0
+Finance,Headlands Technologies,Chicago,1,46981.0
+Finance,Discovery,Seattle,2,46920.0
+Finance,Cardea Capital Advisors,Atlanta,1,46917.0
+Finance,Silicon Valley Bank,Charlotte,1,46893.0
+Finance,Elite Insurance Partners,Tampa,1,46675.0
+Finance,United Healthcare,Philadelphia,1,46666.0
+Finance,JP Morgan,Atlanta,1,46524.0
+Finance,Arsenal Capital Partners,Manhattan,1,46393.0
+Finance,Chicago Trading,Chicago,1,46000.0
+Finance,Alliance Bank Of Arizona,Phoenix,1,45996.0
+Finance,Flow Traders,Manhattan,1,45914.0
+Finance,Synchrony Bank,Manhattan,2,45706.0
+Finance,Lpl Financial,Boston,1,45455.0
+Finance,Golden Tree Asset Management,Manhattan,1,45422.0
+Finance,Tokio Marine Hcc,Boston,1,45329.0
+Finance,Builders Vision,Chicago,1,45168.0
+Finance,Delta Dental,San Francisco,1,45132.0
+Finance,Travelers,Tampa,1,44930.0
+Finance,Wells Fargo,Tampa,1,44856.0
+Finance,Beyond Finance,Houston,1,44846.0
+Finance,Vista Equity Partners,San Francisco,1,44581.0
+Finance,Bc Partners,Manhattan,1,44504.0
+Finance,Neos Partners,San Diego,2,44458.0
+Finance,Pointstate Capital,Manhattan,2,44427.0
+Finance,Daiwa Capital Markets,Manhattan,1,44100.0
+Finance,MSIG,Manhattan,1,44100.0
+Finance,Village Capital & Investment,Salt Lake City,2,44035.0
+Finance,Marsh Mclennan,Atlanta,2,43984.0
+Finance,Silicon Valley Bank,Boston,1,43973.0
+Finance,Gryphon Investors,San Francisco,1,43940.0
+Finance,Harvard Management,Boston,1,43900.0
+Finance,Golub,Manhattan,1,43887.0
+Finance,Voya Financial,Manhattan,1,43886.0
+Finance,Capital One,San Francisco,2,43678.0
+Finance,American Transit Insurance,Manhattan,1,43410.0
+Finance,Masterworks,Manhattan,1,43337.0
+Finance,Cigna,Los Angeles,1,43164.0
+Finance,China Merchants Bank,Manhattan,1,43063.0
+Finance,ABN AMRO,Chicago,1,42775.0
+Finance,Berkley Insurance,Northern New Jersey,1,42633.0
+Finance,Willis Towers Watson,Tampa,1,42615.0
+Finance,Lpl Financial,Phoenix,1,42467.0
+Finance,Octane Lending,Dallas/Ft Worth,1,42397.0
+Finance,JP Morgan,Detroit,1,42000.0
+Finance,Summit Rock Advisors,Manhattan,1,42000.0
+Finance,Crescent Capital Group,Los Angeles,1,41899.0
+Finance,Ubs Wealth Management,Dallas/Ft Worth,2,41857.0
+Finance,Farmers Insurance,San Diego,2,41742.0
+Finance,Travelers Insurance,Los Angeles,1,41646.0
+Finance,Inlight Capital,Houston,1,41596.0
+Finance,Primeritus,Nashville,1,41219.0
+Finance,"Everbank, N.a",Orange County,2,41196.0
+Finance,Virtus Investment Partners,Manhattan,1,41191.0
+Finance,Pontera Solutions,Manhattan,1,40679.0
+Finance,Bakkt,Atlanta,1,40649.0
+Finance,Carlson Capital,Dallas/Ft Worth,1,40647.0
+Finance,AIG,Los Angeles,1,40625.0
+Finance,Alti Tiedemann Global,Manhattan,1,40553.0
+Finance,Tiedemann Advisors,Manhattan,1,40553.0
+Finance,Zelle,Manhattan,1,40553.0
+Finance,Carlyle Group,Manhattan,1,40519.0
+Finance,Vista Equity Partners Not For Report,Chicago,1,40469.0
+Finance,Consumerdirect,Orange County,1,40459.0
+Finance,"Parker, Smith, & Feek",Seattle,1,40314.0
+Finance,Arch Labs,Manhattan,1,40264.0
+Finance,Checkr,San Francisco,1,40255.0
+Finance,Intermex Wire Transfer,South Florida,1,40246.0
+Finance,Builders Insurance Group,Atlanta,1,40120.0
+Finance,Harding Loevner,Northern New Jersey,1,40110.0
+Finance,Global Atlantic Financial,Philadelphia,2,40043.0
+Finance,Axis Capital,Manhattan,1,40000.0
+Finance,Monroe Capital,Chicago,1,40000.0
+Finance,Ryan Specialty Group,Chicago,1,40000.0
+Finance,Wells Fargo,South Bay/San Jose,1,40000.0
+Finance,Jencap Insurance Services,Atlanta,2,39871.0
+Finance,Performance Trust Capital Partners,Chicago,1,39862.0
+Finance,Cash Call,Dallas/Ft Worth,1,39846.0
+Finance,Skyla Credit Union,Charlotte,1,39771.0
+Finance,Randstad,Northern New Jersey,1,39681.0
+Finance,The Travelers Indemnity Corp,Nashville,1,39512.0
+Finance,The Bank Of London,Charlotte,1,39480.0
+Finance,Pagaya Investments,Manhattan,1,39321.0
+Finance,Cna Insuatance,Manhattan,1,39075.0
+Finance,Alacrity Solutions,Dallas/Ft Worth,1,39040.0
+Finance,Blackstone,Northern New Jersey,1,39000.0
+Finance,AON,Chicago Suburbs,1,38788.0
+Finance,HSBC,Northern New Jersey,1,38736.0
+Finance,Tax Rise,Orange County,1,38717.0
+Finance,Centiva Capital,Manhattan,1,38641.0
+Finance,Miami International Holdings,South Florida,1,38409.0
+Finance,UBS,Seattle,1,38368.0
+Finance,Intrafi Network,Northern Virginia,1,38311.0
+Finance,Grosvenor Capital,Manhattan,1,38100.0
+Finance,Morgan Stanley,Houston,1,38096.0
+Finance,Optima Tax Relief,Orange County,1,38090.0
+Finance,Lockton,Atlanta,1,37938.0
+Finance,Merrill Lynch,Charlotte,1,37906.0
+Finance,HAX,Northern New Jersey,1,37752.0
+Finance,Lockton,Washington D.C.,1,37435.0
+Finance,Rokos Capital Management,Manhattan,2,37219.0
+Finance,Eldridge,Manhattan,1,37150.0
+Finance,Dv Trading,Manhattan,2,37101.0
+Finance,Loop Capital Markets,Chicago,1,37000.0
+Finance,Raymond James & Associates,Manhattan,1,36996.0
+Finance,Attorney's Liability Assurance Society,Chicago,1,36838.0
+Finance,Applied Underwriters,Manhattan,1,36739.0
+Finance,Bank Of The West,Orange County,1,36672.0
+Finance,First Manhattan,Manhattan,1,36620.0
+Finance,E.f. Hutton,Manhattan,2,36556.0
+Finance,Pulte Mortgage,Denver,1,36497.0
+Finance,Pretium Partners,Manhattan,1,36492.0
+Finance,Raymond James & Associates,Nashville,1,36318.0
+Finance,Unicare Not For Report,Chicago,1,36195.0
+Finance,PGIM RE,Manhattan,1,36166.0
+Finance,Scale Facilitation,Manhattan,1,36099.0
+Finance,Goldman Sachs,Atlanta,1,36000.0
+Finance,Norwest Ventures,South Bay/San Jose,1,36000.0
+Finance,United Bank,Charlotte,2,35963.0
+Finance,Prudential,Philadelphia,1,35940.0
+Finance,Alliant Insurance,Houston,2,35885.0
+Finance,Ally Financial,Manhattan,1,35871.0
+Finance,Diversified Insurance,Salt Lake City,1,35871.0
+Finance,A-CAP,South Florida,2,35858.0
+Finance,Stephens,Manhattan,1,35821.0
+Finance,Open Dealer Exchange,Detroit,1,35708.0
+Finance,Eisher Capital,Manhattan,1,35559.0
+Finance,FICO,San Diego,1,35482.0
+Finance,Fnz Group,Manhattan,1,35465.0
+Finance,Stephens,Houston,1,35454.0
+Finance,Tudor Investment,Manhattan,1,35401.0
+Finance,Crme Financial Services,Orange County,1,35390.0
+Finance,Amwins,Charlotte,1,35172.0
+Finance,The Vanguard Group,Philadelphia,1,35117.0
+Finance,Great Western Bank,Denver,1,35088.0
+Finance,Worldquant,Manhattan,1,35067.0
+Finance,Northern Trust,Manhattan,1,35046.0
+Finance,Td Auto Finance,Detroit,1,35000.0
+Finance,Tyree & D'angelo Partners,Chicago,1,35000.0
+Finance,Capital One,Charlotte,1,34811.0
+Finance,Sound Point Capital Management,Manhattan,1,34804.0
+Finance,National Funding,San Diego,1,34800.0
+Finance,Goldman Sachs &,South Florida,1,34793.0
+Finance,Regions Bank,Nashville,1,34793.0
+Finance,Mortgage Bankers Association,Washington D.C.,1,34650.0
+Finance,Stifel Financial,Baltimore,1,34645.0
+Finance,Best Claims,Atlanta,1,34642.0
+Finance,Mirae Asset Securities,Manhattan,1,34640.0
+Finance,Virtu Financial,Northern New Jersey,1,34640.0
+Finance,Transamerica,Philadelphia,1,34484.0
+Finance,Keenan,Los Angeles,1,34442.0
+Finance,Renaissancere,Manhattan,1,34350.0
+Finance,Circle Internet Financial,Manhattan,1,34328.0
+Finance,Chicago Trading,Manhattan,1,34185.0
+Finance,Walleye Capital Partners,Manhattan,1,34100.0
+Finance,Advent International,Manhattan,1,33959.0
+Finance,American Express,Manhattan,1,33883.0
+Finance,Prospect Capital,Manhattan,1,33741.0
+Finance,A16Z,Manhattan,1,33560.0
+Finance,Old Republic Aerospace,Atlanta,1,33548.0
+Finance,Truist Bank,Northern Virginia,1,33510.0
+Finance,Libremax Capital,Manhattan,2,33487.0
+Finance,Tokio Marine America,Los Angeles,1,33464.0
+Finance,Spring Eq,Philadelphia,2,33356.0
+Finance,Ubs Group,South Florida,1,33180.0
+Finance,Mousse Partners,Manhattan,1,33000.0
+Finance,Generational Capital Markets,Dallas/Ft Worth,1,32988.0
+Finance,Morgan Stanley,Denver,1,32829.0
+Finance,Bankers Life,Chicago,1,32825.0
+Finance,Cno Financial Group,Chicago,1,32825.0
+Finance,Nvr Mortgage Finance,Charlotte,1,32580.0
+Finance,Massprim,Boston,1,32500.0
+Finance,Nxt Capital,Chicago,1,32500.0
+Finance,Generate Capital,Manhattan,1,32421.0
+Finance,Chatham Financial,Denver,1,32309.0
+Finance,Bain Capital,Boston,1,32267.0
+Finance,Santander,Manhattan,1,32073.0
+Finance,Stealth Partner Group,Phoenix,1,32069.0
+Finance,First United Bank,Dallas/Ft Worth,1,32045.0
+Finance,Holocene Advisors,Manhattan,2,31903.0
+Finance,Old Second National Bank,Chicago Suburbs,1,31808.0
+Finance,Keystone Holdings,Houston,1,31709.0
+Finance,Bank Of Utah,Salt Lake City,1,31689.0
+Finance,Certified Financial Planner Board Of Standards,Washington D.C.,1,31606.0
+Finance,Varagon Capital Partners,Manhattan,1,31515.0
+Finance,Messer Financial,Charlotte,1,31475.0
+Finance,Americor,Orange County,1,31446.0
+Finance,Apax Partners,Manhattan,1,31397.0
+Finance,Marsh & Mclennan Agency,Atlanta,1,31324.0
+Finance,Bank Of New York Mellon,San Francisco,1,31286.0
+Finance,Global Indemnity Group,Philadelphia,1,31212.0
+Finance,Boston Trust & Investment Management,Boston,1,31210.0
+Finance,Hyundai Capital,Orange County,1,31196.0
+Finance,Emortgage Funding,Detroit,1,31149.0
+Finance,Parallel Advisors,San Francisco,2,31120.0
+Finance,Himalaya Capital,Seattle,1,31081.0
+Finance,Trafigura Trading,Houston,1,31079.0
+Finance,Permira Advisors,Manhattan,1,30722.0
+Finance,Australiansuper,Manhattan,1,30700.0
+Finance,Forv/S,Dallas/Ft Worth,1,30650.0
+Finance,Janney Montgomery Scott,Atlanta,1,30580.0
+Finance,Moelis &,Houston,1,30382.0
+Finance,Rbc Capital Markets,Southern Maryland,2,30371.0
+Finance,Pricewaterhouse Coopers,Nashville,1,30119.0
+Finance,The Klein Group,Manhattan,1,30103.0
+Finance,Fm Global,Northern Virginia,1,30014.0
+Finance,Slide Insurance,Tampa,1,30006.0
+Finance,Allied Universal,Manhattan,1,30002.0
+Finance,Aquatic Capital Management,Chicago,1,30000.0
+Finance,Audax Management,Manhattan,1,30000.0
+Finance,NFP,Manhattan,1,30000.0
+Finance,Northwestern Mutual,Chicago,1,30000.0
+Finance,Gelber Group,Chicago,1,29993.0
+Finance,State Street,Manhattan,1,29989.0
+Finance,Golden Gate Capital,San Francisco,1,29961.0
+Finance,Teachers Insurance And Annuity Assoc Of America,Manhattan,1,29685.0
+Finance,Hudson Bay Capital,Manhattan,1,29683.0
+Finance,Rosenthal & Rosenthal,Manhattan,1,29676.0
+Finance,Mackay Shields,Manhattan,1,29563.0
+Finance,Lifesci Advisors,Manhattan,2,29434.0
+Finance,Sk Capital Partners,Manhattan,1,29403.0
+Finance,Ladder Capital,Manhattan,1,29382.0
+Finance,Amerigroup,Dallas/Ft Worth,1,29376.0
+Finance,Bayview Asset Management,Manhattan,1,29337.0
+Finance,"Stifel, Nicolaus & Company, Incorporated",Atlanta,1,29047.0
+Finance,Alpine Investors,Manhattan,1,29042.0
+Finance,Self,Austin,1,29022.0
+Finance,Isquared,South Florida,1,29000.0
+Finance,Integrated Holding Group,Manhattan,1,28937.0
+Finance,Westfield Insurance,Manhattan,1,28906.0
+Finance,Visa Usa,Washington D.C.,1,28883.0
+Finance,Frazier & Deeter,Nashville,1,28869.0
+Finance,Morgan Stanley,South Bay/San Jose,1,28814.0
+Finance,Tegra118,Northern New Jersey,1,28763.0
+Finance,Amwins Group,Atlanta,1,28649.0
+Finance,California Bank & Trust,Los Angeles,1,28609.0
+Finance,Twin Brook Capital Partners,Chicago,1,28609.0
+Finance,ICE,Chicago,1,28557.0
+Finance,J.f. Lehman &,Manhattan,1,28429.0
+Finance,Universal Group,Tampa,1,28390.0
+Finance,Universal North America,Tampa,1,28390.0
+Finance,Rcp Advisors,Chicago,1,28341.0
+Finance,Gqg Partners Llc,Manhattan,1,28338.0
+Finance,Nationwide Mutual Insurance,Manhattan,1,28307.0
+Finance,Mariner Investment Group,Manhattan,1,28291.0
+Finance,Linden Capital Partners,Chicago,1,28261.0
+Finance,Bolton Global Capital,South Florida,1,28076.0
+Finance,Bardin Hill Investment Partners,Manhattan,1,28045.0
+Finance,Blue Owl Capital,Chicago,1,28000.0
+Finance,Chubb,Boston,1,28000.0
+Finance,Northwestern Mutual,Manhattan,1,28000.0
+Finance,Rapid Finance,Southern Maryland,1,28000.0
+Finance,Sompo International,Chicago,1,28000.0
+Finance,Rsc Insurance Brokerage,Manhattan,1,27964.0
+Finance,Evolution Iq,Manhattan,1,27761.0
+Finance,Regence Blue Shield,Seattle,1,27760.0
+Finance,Lone Star Funds,Manhattan,1,27744.0
+Finance,Radix Trading,Chicago,1,27685.0
+Finance,Mio Partners,Manhattan,1,27676.0
+Finance,Berkley Life & Health Insurance,Northern New Jersey,1,27615.0
+Finance,Allianz,Chicago,1,27580.0
+Finance,Prudential,Chicago,1,27580.0
+Finance,Kin Insurance,Chicago,1,27507.0
+Finance,Commonwealth Financial Network,San Diego,2,27318.0
+Finance,Sedgwick,Chicago Suburbs,1,27280.0
+Finance,Loan Depot,Orange County,1,27153.0
+Finance,Oppenheimer &,Los Angeles,1,27136.0
+Finance,Touzi Capital,Orange County,1,27135.0
+Finance,Western Union,South Florida,1,27120.0
+Finance,Amwins,Nashville,1,27079.0
+Finance,Simply Business,Boston,1,26962.0
+Finance,Thiel Capital,Los Angeles,1,26861.0
+Finance,Credit Corp Services,Salt Lake City,1,26839.0
+Finance,America Contractors Insurance Group,Dallas/Ft Worth,1,26772.0
+Finance,Banco Master,South Florida,1,26763.0
+Finance,Digital Risk,South Florida,1,26756.0
+Finance,Diameter Capital Partners,Manhattan,1,26619.0
+Finance,Federated Investors,Manhattan,1,26400.0
+Finance,Merrill Lynch,Chicago Suburbs,1,26342.0
+Finance,Radian,Philadelphia,1,26324.0
+Finance,Energy Capital Partners,Manhattan,1,26292.0
+Finance,Ryan Specialty Group,Tampa,1,26283.0
+Finance,Guided Insurance Solutions,Charlotte,1,26267.0
+Finance,Bcs Financial,Chicago Suburbs,1,26233.0
+Finance,Pls Financial,Chicago,1,26196.0
+Finance,Pasaca Capital,Los Angeles,1,26184.0
+Finance,Truwest Credit Union,Phoenix,1,26134.0
+Finance,Atlanticus Holdings,Atlanta,1,26133.0
+Finance,Cliffwater,Manhattan,2,26122.0
+Finance,Pnc Bank,Northern New Jersey,1,26117.0
+Finance,Momentous,Los Angeles,1,26065.0
+Finance,Temasek,Manhattan,1,26062.0
+Finance,Producer's National,Chicago Suburbs,1,26022.0
+Finance,Boston Financial Investment,Boston,1,25979.0
+Finance,Discover,Phoenix,1,25937.0
+Finance,Greenlight Capital,Manhattan,1,25900.0
+Finance,AFF,Dallas/Ft Worth,1,25784.0
+Finance,Nationwide,Northern New Jersey,1,25695.0
+Finance,Funding Circle,Denver,1,25636.0
+Finance,Poms & Associates,Los Angeles,1,25606.0
+Finance,400 Capital Management,Manhattan,1,25572.0
+Finance,Assuredpartners,Phoenix,1,25558.0
+Finance,Parnassus Investments,San Francisco,1,25498.0
+Finance,Pls Financial,Chicago Suburbs,1,25495.0
+Finance,Fis Global,Manhattan,1,25488.0
+Finance,Tennor Holding B.v,Manhattan,1,25488.0
+Finance,Aspen's Insurance,Northern New Jersey,1,25414.0
+Finance,Starr Indemnity & Liability,Atlanta,1,25378.0
+Finance,Capital Partner Services,San Diego,1,25341.0
+Finance,Bank Of America,Los Angeles,1,25334.0
+Finance,Wells Fargo,Southern Maryland,1,25300.0
+Finance,Blackrock,Chicago,1,25253.0
+Finance,Cna Insuatance,Northern New Jersey,1,25207.0
+Finance,GOVINE INSURANCE,South Florida,1,25200.0
+Finance,Rmb Capital Management,Chicago,1,25166.0
+Finance,Corebridge Financial,Los Angeles,1,25163.0
+Finance,The Hanover Insurance Group,Chicago Suburbs,1,25147.0
+Finance,GTCR,South Florida,1,25135.0
+Finance,Castleton Commodities International,Manhattan,1,25056.0
+Finance,Schonfeld Securities,Manhattan,1,25030.0
+Finance,AON,Northern New Jersey,1,25000.0
+Finance,Access Industries,Manhattan,1,25000.0
+Finance,Mizuho Financial Group,Chicago,1,25000.0
+Finance,Raymond James,Boston,1,25000.0
+Finance,Repe Capital Partners,Manhattan,1,25000.0
+Finance,Washington Trust Bank,Seattle,1,25000.0
+Finance,Mass Mutual,Philadelphia,1,24985.0
+Finance,Assurance America Insurance,Atlanta,1,24974.0
+Finance,Garnett Station Partners,Manhattan,1,24963.0
+Finance,RCM&D,Baltimore,1,24904.0
+Finance,Guidestone Financial Resources,Dallas/Ft Worth,1,24883.0
+Finance,Merrill,Tampa,1,24879.0
+Finance,Entrust Global,Manhattan,1,24827.0
+Finance,Discover Financial Services,Chicago,1,24822.0
+Finance,Patient Square Capital,South Bay/San Jose,1,24754.0
+Finance,Junto Capital Management,Manhattan,1,24738.0
+Finance,Vestwell,Manhattan,2,24733.0
+Finance,Infinity Insurance,Atlanta,1,24700.0
+Finance,Pronto Finance,Chicago Suburbs,1,24700.0
+Finance,Ymca Retirement Fund,Manhattan,1,24640.0
+Finance,Everest,Atlanta,2,24635.0
+Finance,Argenbright Capital,Atlanta,1,24620.0
+Finance,Visa,Manhattan,1,24618.0
+Finance,Customers Bank,Manhattan,1,24600.0
+Finance,Euler Hermes,Baltimore,1,24584.0
+Finance,Guggenheim Partners,Los Angeles,1,24582.0
+Finance,Ftv Capital,Manhattan,1,24550.0
+Finance,Humana,South Florida,1,24479.0
+Finance,Svb Leerink Holdings,Manhattan,1,24451.0
+Finance,Polygon Global Partners,Manhattan,1,24430.0
+Finance,Financial Advantage Associates,Southern Maryland,2,24426.0
+Finance,Usi Insurance,Manhattan,1,24408.0
+Finance,Center Square Investment Management,Philadelphia,1,24273.0
+Finance,Edgemont Capital Partners,Manhattan,1,24269.0
+Finance,Folio Investing,Northern Virginia,1,24245.0
+Finance,Fleetcor,Atlanta,1,24244.0
+Finance,Robinhood,Seattle,1,24178.0
+Finance,Brightstar Capital Partners,Manhattan,1,24161.0
+Finance,Graham Holdings,Northern Virginia,1,24023.0
+Finance,Wellington Management,Chicago,1,24018.0
+Finance,Valor Equity Partners,Chicago,1,24000.0
+Finance,New York Life,Dallas/Ft Worth,1,23924.0
+Finance,Corsair Capital,Manhattan,1,23919.0
+Finance,Tritium Private Wealth Strategies,Philadelphia,1,23915.0
+Finance,Siskin Enterprises,Salt Lake City,1,23892.0
+Finance,Amwins,Tampa,2,23886.0
+Finance,Starr,Los Angeles,1,23881.0
+Finance,Vontobel Asset Management,Manhattan,1,23800.0
+Finance,Mesirow,Chicago Suburbs,1,23763.0
+Finance,Morgan & Morgan,Nashville,1,23573.0
+Finance,Imperial Capital,Manhattan,1,23509.0
+Finance,Fora Financial,Manhattan,1,23500.0
+Finance,Northwestern Mutual,Northern New Jersey,1,23460.0
+Finance,Bankcard Usa,Los Angeles,1,23452.0
+Finance,Kayne Anderson Capital Advisors,Los Angeles,1,23450.0
+Finance,Rialto Capital,Manhattan,1,23405.0
+Finance,Pathstone Family Office,Seattle,1,23401.0
+Finance,Gqg Partners,South Florida,1,23381.0
+Finance,Falls Of Neuse Management,Raleigh/Durham,1,23365.0
+Finance,Kohlberg Kravis Roberts &,Houston,1,23314.0
+Finance,New York Life Insurance,Orange County,1,23133.0
+Finance,Reliance Standard Life Insurance,Philadelphia,1,23037.0
+Finance,Tikehau Capital,Manhattan,1,23033.0
+Finance,Charles Schwab,Manhattan,1,23000.0
+Finance,One Equity Partners,Manhattan,1,23000.0
+Finance,Ripple,Manhattan,1,23000.0
+Finance,Ubs Financial Services,Philadelphia,1,23000.0
+Finance,Westfield Capital Management,Boston,1,23000.0
+Finance,BTIG,San Francisco,1,22976.0
+Finance,Motive Partners,Manhattan,1,22960.0
+Finance,Resolution Processing,Orange County,1,22951.0
+Finance,Wes Young & Associates,Austin,1,22752.0
+Finance,Boenning & Scattergood,Philadelphia,1,22691.0
+Finance,City National Bank,Charlotte,1,22645.0
+Finance,Ethic,Manhattan,1,22623.0
+Finance,Greer Walker,Charlotte,1,22615.0
+Finance,Kennedy Lewis Investment Management,Manhattan,1,22600.0
+Finance,Texana Bank,Orange County,1,22591.0
+Finance,Amwins,Orange County,1,22539.0
+Finance,New York Life,Orange County,1,22539.0
+Finance,Preferred Employers Insurance / Berkeley,San Diego,1,22505.0
+Finance,Cigna,Chicago,1,22498.0
+Finance,Progressive Casualty Insurance,Northern New Jersey,1,22494.0
+Finance,Euclidian Capital,Manhattan,1,22476.0
+Finance,Simmons Bank,Dallas/Ft Worth,1,22471.0
+Finance,Capital One,Philadelphia,1,22382.0
+Finance,Risk Placement Services,Chicago,1,22287.0
+Finance,Pgim,Tampa,1,22272.0
+Finance,RSM,Chicago Suburbs,1,22256.0
+Finance,Trivest,South Florida,1,22223.0
+Finance,Assuredpartners,Denver,1,22000.0
+Finance,Origin Bank,Houston,1,22000.0
+Finance,Firstmark Capital,Manhattan,1,21981.0
+Finance,Blockchain.com,South Florida,1,21952.0
+Finance,Biild,Austin,1,21939.0
+Finance,RLJ,Southern Maryland,1,21841.0
+Finance,Northwestern Mutual,San Diego,1,21837.0
+Finance,Forge Global,San Francisco,1,21795.0
+Finance,New York Life Group Benefit Solutions,Dallas/Ft Worth,1,21642.0
+Finance,Bluecrest Capital Management,Manhattan,1,21640.0
+Finance,Oceansound,Manhattan,1,21557.0
+Finance,Fifth Third Bank,Manhattan,1,21486.0
+Finance,Vox Funding,Manhattan,1,21470.0
+Finance,Pnc Financial,Los Angeles,1,21452.0
+Finance,Atairos Capital,Manhattan,1,21450.0
+Finance,Farmer Mac,Washington D.C.,1,21436.0
+Finance,Merck Sharp & Dohme,Austin,1,21391.0
+Finance,Matthews International Capital Management,San Francisco,1,21382.0
+Finance,Berkley Insurance,South Florida,1,21363.0
+Finance,Allies Insurance,Northern New Jersey,1,21300.0
+Finance,Moss Adams,Houston,1,21286.0
+Finance,Absher Wealth Management,Raleigh/Durham,1,21252.0
+Finance,Portfolio Holding,Dallas/Ft Worth,1,21241.0
+Finance,Ameriprise Financial,South Florida,1,21234.0
+Finance,Amwins,Los Angeles,1,21136.0
+Finance,Lsv Asset Management,Chicago,1,21085.0
+Finance,Highvista Strategies,Boston,1,21000.0
+Finance,Chardan Capital Markets,Manhattan,1,20907.0
+Finance,Argo Group,Chicago,1,20900.0
+Finance,New American Funding,Austin,1,20878.0
+Finance,Allworth Financial,Dallas/Ft Worth,1,20877.0
+Finance,Momentum Loans,Salt Lake City,1,20877.0
+Finance,National Equity Fund,Chicago,1,20846.0
+Finance,HGGC,South Bay/San Jose,1,20813.0
+Finance,Magnitude Capital,Manhattan,1,20801.0
+Finance,Bates White,Washington D.C.,1,20765.0
+Finance,Mercer Global Advisors,Denver,1,20737.0
+Finance,Ubs Financial Services,Northern New Jersey,1,20715.0
+Finance,Meridian,Washington D.C.,1,20708.0
+Finance,The Travelers Indemnity,Atlanta,1,20673.0
+Finance,Sunbit,Los Angeles,1,20657.0
+Finance,Cit Group,Northern New Jersey,1,20628.0
+Finance,Jll Partners,Manhattan,1,20620.0
+Finance,Everbank,Orange County,1,20598.0
+Finance,Encompass,Southern Maryland,1,20588.0
+Finance,Sompo International,Los Angeles,1,20582.0
+Finance,Liberty Mutual Insurance,Manhattan,1,20500.0
+Finance,JP Morgan,Austin,2,20470.0
+Finance,California Bank & Trust,San Diego,1,20465.0
+Finance,Castle Hook Partners,Manhattan,1,20453.0
+Finance,Caisse De Dépôt Et Placement Du Québec (Cdp Capital),Manhattan,1,20433.0
+Finance,Patient Square Capital,Manhattan,1,20391.0
+Finance,Hg Vora Capital Management,Manhattan,1,20369.0
+Finance,Rbc Capital Markets,Northern Virginia,1,20187.0
+Finance,National Advisors Group,Philadelphia,1,20158.0
+Finance,Liberty Mutual,Philadelphia,2,20112.0
+Finance,Moelis,Manhattan,1,20097.0
+Finance,Priority Plus Financial,Orange County,1,20090.0
+Finance,Old Mission Capital,Manhattan,1,20023.0
+Finance,Movement Mortgage,Charlotte,1,20022.0
+Finance,American Portfolios Financial Services,Houston,1,20001.0
+Finance,Briar Hall,Chicago,1,20000.0
+Finance,Focus Financial,Austin,1,20000.0
+Finance,Piper Sandler,Chicago,1,20000.0
+Finance,Andersen Tax,Orange County,1,19981.0
+Finance,Morgan Stanley,Southern Maryland,1,19937.0
+Finance,Gobankingrates.com,Los Angeles,1,19927.0
+Finance,Citizens Bank,Philadelphia,1,19882.0
+Finance,Teachers Insurance And Annuity Association Of America,Atlanta,1,19875.0
+Finance,Bankfinancial,Chicago Suburbs,1,19814.0
+Finance,Chubb,Los Angeles,1,19813.0
+Finance,Srs Acquiom,Denver,1,19809.0
+Finance,New York Life,San Francisco,1,19798.0
+Finance,Deloitte,Raleigh/Durham,1,19794.0
+Finance,Tiger Infrastructure,Manhattan,1,19735.0
+Finance,Raymond James & Associates,Los Angeles,1,19721.0
+Finance,Fidelity Information Services,Seattle,1,19697.0
+Finance,Loomis Sayles & Co,Chicago Suburbs,1,19688.0
+Finance,Cerity Partners,Chicago,1,19643.0
+Finance,Duquesne Family Office,Manhattan,1,19569.0
+Finance,Gfi Group,Northern New Jersey,1,19500.0
+Finance,Mariner Finance,Dallas/Ft Worth,1,19448.0
+Finance,Mackay Shields,Northern New Jersey,1,19431.0
+Finance,Atob,San Francisco,1,19373.0
+Finance,Lockton Re,Manhattan,1,19326.0
+Finance,Fidelity,Manhattan,1,19274.0
+Finance,Svb Financial Group,Manhattan,1,19269.0
+Finance,Wedbush Securities,Los Angeles,1,19267.0
+Finance,Atlantic Casualty,Phoenix,1,19266.0
+Finance,Umpqua Bank,Phoenix,1,19208.0
+Finance,Everest Insurance National,Atlanta,1,19159.0
+Finance,Truist Bank,Houston,1,19137.0
+Finance,Hotchkiss Insurance Agency,Dallas/Ft Worth,1,19098.0
+Finance,Chubb Insurance,Tampa,1,19085.0
+Finance,Trillium Asset Management,Boston,1,19078.0
+Finance,Morgan Stanley,San Diego,1,19059.0
+Finance,Flexpoint Ford,Chicago,1,19044.0
+Finance,Brown & Brown Insurance,Phoenix,1,19000.0
+Finance,First New York,Manhattan,1,19000.0
+Finance,Homesite Insurance,Boston,1,19000.0
+Finance,Us Bank,Seattle,1,19000.0
+Finance,Wintrust Commercial Finance,Dallas/Ft Worth,1,19000.0
+Finance,Wms Partners,Baltimore,1,19000.0
+Finance,Sunwest Federal Credit Union,Phoenix,1,18995.0
+Finance,Maury Donnelly & Parr,Baltimore,1,18975.0
+Finance,Berkadia Commercial Mortgage,Orange County,1,18915.0
+Finance,Amwins,Seattle,1,18911.0
+Finance,Amtrust North America,Orange County,1,18877.0
+Finance,HBK,Northern New Jersey,1,18863.0
+Finance,Christofferson Robb &,Manhattan,1,18800.0
+Finance,Campbell Lutyens &,Manhattan,1,18786.0
+Finance,Impac Mortgage,Orange County,1,18750.0
+Finance,Silver Creek,Seattle,1,18744.0
+Finance,GLMX,Manhattan,1,18735.0
+Finance,Synovus Bank,Nashville,1,18735.0
+Finance,Lovell Safety Management Co,Manhattan,1,18700.0
+Finance,Acquiline Capital,Manhattan,1,18650.0
+Finance,Howden Tiger,Manhattan,1,18629.0
+Finance,Northwestern Mutual,Denver,1,18542.0
+Finance,Truist Bank,Chicago Suburbs,1,18500.0
+Finance,777 Partners,Manhattan,1,18476.0
+Finance,Cme Group,Chicago,1,18472.0
+Finance,Allstate,Orange County,1,18471.0
+Finance,Unicare Life & Health Insurance,Washington D.C.,1,18427.0
+Finance,Presidential Bank,Southern Maryland,1,18393.0
+Finance,Ima,Atlanta,1,18340.0
+Finance,Hayfin Capital,Manhattan,1,18314.0
+Finance,Rbc Capital Markets,Baltimore,1,18304.0
+Finance,Adams Street Partners,Manhattan,1,18227.0
+Finance,Freestone Grove Partners,Manhattan,1,18214.0
+Finance,AON,South Florida,1,18134.0
+Finance,Badgley Phelps Wealth Managers,Seattle,1,18092.0
+Finance,NFP,Southern Maryland,1,18074.0
+Finance,Renco Group,Manhattan,1,18029.0
+Finance,Halo Investing,Chicago,1,18000.0
+Finance,Hercules Capital,Boston,1,18000.0
+Finance,New York Life,Salt Lake City,1,18000.0
+Finance,Andreessen Horowitz,South Bay/San Jose,1,17947.0
+Finance,Finance Of America,Dallas/Ft Worth,1,17933.0
+Finance,Snellings Walters,Atlanta,1,17913.0
+Finance,Steel Perlot,Los Angeles,1,17883.0
+Finance,Caribou,Washington D.C.,1,17850.0
+Finance,Ite Management,Manhattan,1,17849.0
+Finance,Island Capital,Manhattan,1,17755.0
+Finance,CAIS,Manhattan,1,17734.0
+Finance,DGAM,Orange County,1,17730.0
+Finance,Itau Bba Usa Securities,Manhattan,1,17649.0
+Finance,Saratoga Investment,Manhattan,1,17556.0
+Finance,Charles Schwab,Los Angeles,1,17542.0
+Finance,Fortitude,Northern New Jersey,1,17528.0
+Finance,Td Bank,South Florida,1,17510.0
+Finance,Brown Brothers Harriman,Charlotte,1,17500.0
+Finance,Clark Capital Management,Philadelphia,1,17465.0
+Finance,Goldentree,South Florida,1,17448.0
+Finance,Acrisure,Tampa,1,17413.0
+Finance,Five Arrows Capital Partners,Manhattan,1,17371.0
+Finance,Digitalbga,Austin,1,17368.0
+Finance,Piine Bridge Investments,Manhattan,1,17367.0
+Finance,Hanover Street Capital,Manhattan,1,17348.0
+Finance,Brightwood Capital Advisors,Manhattan,1,17320.0
+Finance,Legacy Wealth Management,Phoenix,1,17250.0
+Finance,American Equity Investment Life Insurance,Manhattan,1,17246.0
+Finance,Robert W. Baird &,Manhattan,1,17246.0
+Finance,TIAA,Philadelphia,1,17202.0
+Finance,Clarion Capital Partners,Manhattan,1,17200.0
+Finance,First State Investors,Manhattan,1,17181.0
+Finance,Eagle Seven Holdings,Chicago,1,17167.0
+Finance,Merchant Factors Corp,Manhattan,1,17128.0
+Finance,Midcap Financial,Southern Maryland,1,17097.0
+Finance,Cadre,Manhattan,1,17050.0
+Finance,Drw Holdings,Manhattan,1,17012.0
+Finance,Big Pine Capital,Boston,1,17000.0
+Finance,Crest Insurance Group,Phoenix,1,17000.0
+Finance,Fsp Investments,Boston,1,17000.0
+Finance,Gemini,Chicago,1,17000.0
+Finance,M&T Bank,Northern New Jersey,1,17000.0
+Finance,Loan Depot,Detroit,1,16983.0
+Finance,Windrose Health Investors,Manhattan,1,16956.0
+Finance,Tilden Park,Manhattan,1,16929.0
+Finance,Antares Capital,Atlanta,1,16918.0
+Finance,Ford Motor Credit,Salt Lake City,1,16885.0
+Finance,Ld Investments,Phoenix,1,16856.0
+Finance,NJCRIB,Northern New Jersey,1,16855.0
+Finance,Hunter Point Capital,Manhattan,1,16853.0
+Finance,ZCG,Manhattan,1,16849.0
+Finance,Douglas C. Lane & Associates,Manhattan,1,16835.0
+Finance,Kinfold Homes And Loans,Phoenix,1,16825.0
+Finance,Reich & Tang Asset Management,Manhattan,1,16790.0
+Finance,9zero,San Francisco,1,16784.0
+Finance,South State Bank,Tampa,1,16745.0
+Finance,Chainalysis,Washington D.C.,1,16710.0
+Finance,Paine Schwartz,Manhattan,1,16694.0
+Finance,The Yacht Portfolio,South Florida,1,16690.0
+Finance,Northwestern Mutual Life Insurance,Chicago Suburbs,1,16630.0
+Finance,JP Morgan,Northern Virginia,1,16617.0
+Finance,Mulligan Funding,San Diego,1,16582.0
+Finance,Dividend Finance,San Diego,1,16568.0
+Finance,Francisco Partners,Manhattan,1,16563.0
+Finance,Northern Trust,Northern New Jersey,1,16545.0
+Finance,Eagle Capital,Manhattan,1,16442.0
+Finance,Bowhead Specialty Underwriters,Manhattan,1,16428.0
+Finance,Brighton Park Capital,Manhattan,1,16428.0
+Finance,Hbk New York,Manhattan,1,16428.0
+Finance,Chicago Title Insurance,San Diego,1,16427.0
+Finance,Angeles Equity Partners,Los Angeles,1,16305.0
+Finance,17 Capital,Manhattan,1,16298.0
+Finance,Amherst Pierpont Securities,Manhattan,1,16298.0
+Finance,Wells Fargo,Boston,1,16250.0
+Finance,Progressive,Raleigh/Durham,1,16184.0
+Finance,Guard Hill,Manhattan,1,16155.0
+Finance,Tilden Park Capital,Manhattan,1,16140.0
+Finance,National Credit Union Administration,Austin,1,16135.0
+Finance,Raymond James & Associates,Atlanta,1,16101.0
+Finance,Jordan Park,Manhattan,1,16065.0
+Finance,Deer Management,Manhattan,1,16052.0
+Finance,Ionic Capital,Manhattan,1,16029.0
+Finance,American Financial Resources,Northern New Jersey,1,16000.0
+Finance,Longbridge Financial,Houston,1,16000.0
+Finance,Public Risk Group,Detroit,1,15963.0
+Finance,Fulton Bank,Baltimore,1,15961.0
+Finance,Wells Fargo,Phoenix,1,15904.0
+Finance,Capitolis,Manhattan,1,15876.0
+Finance,Blackrock,Philadelphia,1,15841.0
+Finance,Avanath Capital Mgmt,Orange County,1,15813.0
+Finance,Hightower Holding,Houston,1,15780.0
+Finance,Linden Advisors,Manhattan,1,15751.0
+Finance,Hidden Harbor Capital,South Florida,1,15716.0
+Finance,Humana,Chicago,1,15709.0
+Finance,Essent,Philadelphia,1,15702.0
+Finance,Essent Mortgage Insurance,Philadelphia,1,15702.0
+Finance,Housemax,Austin,1,15679.0
+Finance,Rma Associates,Northern Virginia,1,15600.0
+Finance,Monex Usa,Washington D.C.,1,15558.0
+Finance,Castlelake,Manhattan,1,15517.0
+Finance,Ara Partners,Boston,1,15478.0
+Finance,Elmwood Asset Management,Manhattan,1,15475.0
+Finance,New American Funding,Charlotte,1,15404.0
+Finance,Columbia Investment Management,Manhattan,1,15375.0
+Finance,Knighthead Capital Management,Manhattan,1,15361.0
+Finance,Tillman Global Holdings,Manhattan,1,15351.0
+Finance,Lincoln International,Chicago,1,15328.0
+Finance,Valley National Bank,Manhattan,1,15317.0
+Finance,Bridge Investment Group,Manhattan,1,15280.0
+Finance,Shinhan Bank America,Manhattan,1,15279.0
+Finance,Laurel Road,Manhattan,1,15240.0
+Finance,Iat Insurance Group,Phoenix,1,15212.0
+Finance,Fidelity National Title,Orange County,1,15211.0
+Finance,Oak Hill Capital Partners,Manhattan,1,15200.0
+Finance,Paxos,Manhattan,1,15200.0
+Finance,Lincoln Financial,Chicago Suburbs,1,15177.0
+Finance,Berkadia,Manhattan,1,15156.0
+Finance,Markel,Austin,1,15152.0
+Finance,Regents Capital,Orange County,1,15106.0
+Finance,Openview Advisors,Boston,1,15100.0
+Finance,Cube Group,Chicago,1,15082.0
+Finance,Frist Cressey Ventures,Nashville,1,15068.0
+Finance,Blue Owl,Northern New Jersey,1,15043.0
+Finance,Historical Transaction Monroe Capital Group Llc-,Manhattan,1,15034.0
+Finance,G.b. Kendrick And Associates,Detroit,1,15032.0
+Finance,Calvetti Ferguson,Nashville,1,15030.0
+Finance,American Express Global Business Travel,Chicago,1,15000.0
+Finance,Axis Capital,Chicago,1,15000.0
+Finance,First Savings Mortgages,Northern Virginia,1,15000.0
+Finance,Franklin Credit Management,Northern New Jersey,1,15000.0
+Finance,Invesco,Boston,1,15000.0
+Finance,Octaura,Manhattan,1,15000.0
+Finance,Platinum Equity,Manhattan,1,15000.0
+Finance,Trinity Capital,Phoenix,1,15000.0
+Finance,Atel Capital Group,San Francisco,1,14996.0
+Finance,Tj Management,Los Angeles,1,14959.0
+Finance,Tj Management Services,Los Angeles,1,14959.0
+Finance,Thinkequity,Manhattan,1,14900.0
+Finance,Guilford Specialty Group,Atlanta,1,14887.0
+Finance,Citizens Property Insurance,Tampa,1,14883.0
+Finance,Lockton Insurance,Philadelphia,1,14873.0
+Finance,Elliot Management,Manhattan,1,14871.0
+Finance,Andersen Tax,Northern Virginia,1,14860.0
+Finance,Union Square Ventures,Manhattan,1,14839.0
+Finance,Ira Management,Orange County,1,14834.0
+Finance,Mirae Asset Global Investments,Manhattan,1,14802.0
+Finance,Citizens Bank,Phoenix,1,14799.0
+Finance,SEB,Manhattan,1,14799.0
+Finance,Ally Financial,Southern Maryland,1,14786.0
+Finance,Bain Capital,Manhattan,1,14765.0
+Finance,Iron Park Capital,Manhattan,1,14765.0
+Finance,New York Property Insurance Underwriting Association,Manhattan,1,14752.0
+Finance,Industrial And Commercial Bank Of China,Manhattan,1,14728.0
+Finance,Futureplan,Los Angeles,1,14713.0
+Finance,Transact/Blackboard,Phoenix,1,14695.0
+Finance,Hilb Group,Northern New Jersey,1,14672.0
+Finance,American Insurance Trust,Southern Maryland,1,14636.0
+Finance,Creative Planning,Northern Virginia,1,14622.0
+Finance,Quantbot Technologies,Manhattan,1,14616.0
+Finance,Varo Money,San Francisco,1,14587.0
+Finance,Marsh & Mclennan Agency,Northern Virginia,1,14554.0
+Finance,Wedbush Securities,San Francisco,1,14547.0
+Finance,Coretec Group,Manhattan,1,14450.0
+Finance,Slatebrook,Manhattan,1,14428.0
+Finance,Keystone National Group,Salt Lake City,1,14394.0
+Finance,Cannell & Spears,Manhattan,1,14375.0
+Finance,Civc Partners,Chicago,1,14358.0
+Finance,Nuveen Real Estate,Nashville,1,14358.0
+Finance,Bats Trading,Manhattan,1,14311.0
+Finance,Boge Group,South Florida,1,14287.0
+Finance,China Citic Bank International,Manhattan,1,14278.0
+Finance,Glendower Capital,Manhattan,1,14278.0
+Finance,Amerigroup,Washington D.C.,1,14276.0
+Finance,Arch Insurance Group,Atlanta,1,14264.0
+Finance,HSBC,Washington D.C.,1,14229.0
+Finance,J.c. Flowers &,Manhattan,1,14217.0
+Finance,Shamrock Trading,Atlanta,1,14167.0
+Finance,Us Retirement Partners,Northern New Jersey,1,14161.0
+Finance,Times Square Capital Management,Manhattan,1,14116.0
+Finance,Bogart Wealth,Northern Virginia,1,14080.0
+Finance,Hg Capital,Manhattan,1,14070.0
+Finance,Rbc Wealth Management,Philadelphia,1,13954.0
+Finance,Segal Group,Chicago,1,13925.0
+Finance,UBS,Northern New Jersey,1,13921.0
+Finance,Gtcr Golder Rauner,Manhattan,1,13900.0
+Finance,Aurora Health Network,Manhattan,1,13884.0
+Finance,Euroconsult Capital,Manhattan,1,13884.0
+Finance,Valon Mortgage,Manhattan,1,13815.0
+Finance,GTCR,Manhattan,1,13800.0
+Finance,Deutsche Boerse,Chicago,1,13771.0
+Finance,Leerink Intermediate Holdings,San Francisco,1,13759.0
+Finance,Reverence Capital Partners,Manhattan,1,13743.0
+Finance,Xp Securities,South Florida,1,13743.0
+Finance,Indus Capital Partners,Manhattan,1,13718.0
+Finance,Rancho Mesa Insurance,San Diego,1,13631.0
+Finance,Cofase,Northern New Jersey,1,13617.0
+Finance,Wynnchurch Capital,Chicago Suburbs,1,13590.0
+Finance,Cipher Mining,Manhattan,1,13588.0
+Finance,Seacoast Bank,Tampa,1,13572.0
+Finance,Readystate Asset Management,Chicago,1,13522.0
+Finance,Dump Crypto,Chicago,1,13505.0
+Finance,Pinnacle Financial Partners,Northern Virginia,1,13497.0
+Finance,Two Creeks Capital,Manhattan,1,13487.0
+Finance,South State Bank Correspondent Division,Atlanta,1,13473.0
+Finance,Paho/Who Federal Credit Union,Northern Virginia,1,13425.0
+Finance,One Digital,Chicago Suburbs,1,13370.0
+Finance,Boston Consulting Group,Washington D.C.,1,13363.0
+Finance,Assetmark,Charlotte,1,13350.0
+Finance,Growthcurve Capital,Manhattan,1,13350.0
+Finance,Cold Bore Capital,Chicago,1,13342.0
+Finance,Quest Partners,Manhattan,1,13284.0
+Finance,Balbec Capital,Manhattan,1,13200.0
+Finance,Pagaya,Manhattan,1,13200.0
+Finance,M&J Wilcow,Chicago,1,13146.0
+Finance,First Quadrant,Los Angeles,1,13142.0
+Finance,3g Capital,Manhattan,1,13129.0
+Finance,Taap Advisors,Manhattan,1,13110.0
+Finance,Cotton Hall Asset Management,Manhattan,1,13104.0
+Finance,Sequoia Capital,Manhattan,1,13089.0
+Finance,Brady Ware,Atlanta,1,13018.0
+Finance,Arc Mortgage,Philadelphia,1,13000.0
+Finance,Banco Do Brasil,Manhattan,1,13000.0
+Finance,Calvert Research And Management,Washington D.C.,1,13000.0
+Finance,Compatriot Capital,Dallas/Ft Worth,1,12998.0
+Finance,Valor Equity Partners,Manhattan,1,12990.0
+Finance,Mass Mutual,Atlanta,1,12895.0
+Finance,Acuity,Northern Virginia,1,12887.0
+Finance,Portage Point Partners,Manhattan,1,12875.0
+Finance,Gen Re,Dallas/Ft Worth,1,12856.0
+Finance,Chubb,Northern New Jersey,1,12823.0
+Finance,Phm Loans,Northern Virginia,1,12816.0
+Finance,Ryan Specialty,Manhattan,1,12803.0
+Finance,Ppr Capital Management,Philadelphia,1,12800.0
+Finance,Crowe,Atlanta,1,12789.0
+Finance,AIG,Philadelphia,1,12781.0
+Finance,Vanbridge (Epic Insurance Company),Manhattan,1,12750.0
+Finance,Saluda Grande,Manhattan,1,12726.0
+Finance,Mosaic Insurance,Manhattan,1,12722.0
+Finance,Amerant Bancorp,South Florida,1,12702.0
+Finance,Silicon Valley Bank,San Francisco,1,12702.0
+Finance,Stone Point Capital,Manhattan,1,12692.0
+Finance,Ubs Financial Services,Atlanta,1,12691.0
+Finance,Progressive,Seattle,1,12633.0
+Finance,Federated Mutual Insurance Co,Atlanta,1,12612.0
+Finance,Mulberry,Manhattan,1,12602.0
+Finance,Twelve Below,Manhattan,1,12602.0
+Finance,Ulysses Management,Manhattan,1,12586.0
+Finance,Ubs Wealth Management,South Bay/San Jose,1,12564.0
+Finance,R-T Specialty,Los Angeles,1,12547.0
+Finance,Nexus Systems,Northern Virginia,1,12514.0
+Finance,Hall Financial,Detroit,1,12500.0
+Finance,Jerusalem Venture Partners,Manhattan,1,12500.0
+Finance,Peachtree Special Risk Brokers,Atlanta,1,12498.0
+Finance,Glc Advisors,Manhattan,1,12487.0
+Finance,Nexphase Capital,Manhattan,1,12487.0
+Finance,Senator Investment Group,Manhattan,1,12455.0
+Finance,Battery Ventures,San Francisco,1,12452.0
+Finance,Western Alliance Bank,Manhattan,1,12437.0
+Finance,Ifm Investors Pty,Manhattan,1,12429.0
+Finance,William Jones Wealth Management,Manhattan,1,12417.0
+Finance,Hakluyt &,Manhattan,1,12400.0
+Finance,Evanston Capital Management,Chicago Suburbs,1,12398.0
+Finance,Tenex Capital,Manhattan,1,12335.0
+Finance,Tenex Capital Management,Manhattan,1,12335.0
+Finance,Northmarq Capital,Chicago,1,12332.0
+Finance,Trustmark,Atlanta,1,12325.0
+Finance,Haveli,Austin,1,12285.0
+Finance,Cornerstone Capital Partners,Manhattan,1,12281.0
+Finance,National Bank Of Egypt,Manhattan,1,12278.0
+Finance,Aetos Capital,Manhattan,1,12212.0
+Finance,Andreessen Horowitz,Washington D.C.,1,12208.0
+Finance,Wiss And Companyh,Manhattan,1,12200.0
+Finance,Copenhagen Infrastructure Partners,Manhattan,1,12184.0
+Finance,Royal Bank Of Canada,Washington D.C.,1,12172.0
+Finance,Castle Harlan,Manhattan,1,12137.0
+Finance,Lerer Hippeau Ventures,Manhattan,1,12084.0
+Finance,Jump Trading,Manhattan,1,12049.0
+Finance,Jmi Equity,Washington D.C.,1,12013.0
+Finance,Better Mortgage,Detroit,1,12000.0
+Finance,Falls Lake Insurance Co,Raleigh/Durham,1,12000.0
+Finance,Mitsui Sumitomo Insurance Group,Los Angeles,1,12000.0
+Finance,White Mountains Capital,Boston,1,12000.0
+Finance,Progressive Insurance,South Florida,1,11942.0
+Finance,Mj Insurance,Phoenix,1,11898.0
+Finance,O’connor Capital Partners,Manhattan,1,11889.0
+Finance,Zenith American Solutions,Los Angeles,1,11886.0
+Finance,Tripost Capital Partners,Manhattan,1,11885.0
+Finance,Coalesce Capital Management,Manhattan,1,11823.0
+Finance,Debt Book,Charlotte,1,11819.0
+Finance,Northwest Mutual,South Bay/San Jose,1,11818.0
+Finance,Catalio Capital Management,Manhattan,1,11800.0
+Finance,Guardian Insurance,Boston,1,11800.0
+Finance,Cerberus Capital Management,Northern Virginia,1,11794.0
+Finance,"Ibt Enterprises, Llc",Atlanta,1,11749.0
+Finance,Boreal Capital Holdings Usa,South Florida,1,11746.0
+Finance,Cheerlending,Phoenix,1,11721.0
+Finance,Rbc Wealth Management,Austin,1,11710.0
+Finance,Progressive Insurance,Phoenix,1,11690.0
+Finance,Pitcairn,Philadelphia,1,11688.0
+Finance,Gates Capital,Manhattan,1,11664.0
+Finance,Huntington National Bank,Charlotte,1,11662.0
+Finance,Mill Point Capital,Manhattan,1,11645.0
+Finance,Anderson Holdings,Los Angeles,1,11573.0
+Finance,Cresset Capital,Northern Virginia,1,11561.0
+Finance,Viner Finance,Atlanta,1,11550.0
+Finance,Century Insurance,Charlotte,1,11544.0
+Finance,Capula Investment Management,Manhattan,1,11500.0
+Finance,Sanctuary Wealth,Manhattan,1,11500.0
+Finance,Symmetry Investments,Manhattan,1,11500.0
+Finance,Zurich North America,Denver,1,11494.0
+Finance,Northwestscs,Seattle,1,11487.0
+Finance,Caliber Home Loans,Northern Virginia,1,11484.0
+Finance,Freeman Spogli & Co,Manhattan,1,11439.0
+Finance,Lockton,Houston,1,11437.0
+Finance,Ares Management,Northern New Jersey,1,11392.0
+Finance,Hartford Financial,Los Angeles,1,11382.0
+Finance,Standard Security Life Insurance Company Of New York,Manhattan,1,11314.0
+Finance,RMG,Northern New Jersey,1,11302.0
+Finance,Insigneo,Houston,1,11298.0
+Finance,Argo Infrastructure Partners,Manhattan,1,11289.0
+Finance,Motive Partners Operating Company,Manhattan,1,11268.0
+Finance,Glazer Capital,Manhattan,1,11252.0
+Finance,Centre Partners,Manhattan,1,11249.0
+Finance,Trustar Bank,Northern Virginia,1,11237.0
+Finance,Bank Of San Francisco,San Francisco,1,11228.0
+Finance,Us Bank,Phoenix,1,11219.0
+Finance,Coatue Management,South Bay/San Jose,1,11168.0
+Finance,Copeland,Manhattan,1,11150.0
+Finance,Wedbush Securities,Northern New Jersey,1,11125.0
+Finance,Atlantic Global Risk,Manhattan,1,11113.0
+Finance,Temple View Capital,Southern Maryland,1,11109.0
+Finance,Azora Bank,Manhattan,1,11091.0
+Finance,Raymond James,South Florida,1,11088.0
+Finance,Stifel,Washington D.C.,1,11087.0
+Finance,Center For Financial Planning,Detroit,1,11075.0
+Finance,P10 Intermediate Holdings,Dallas/Ft Worth,1,11061.0
+Finance,Allied Irish Bank,Manhattan,1,11054.0
+Finance,Hodes Weill & Associates,Manhattan,1,11054.0
+Finance,Cognitive Capital,Chicago,1,11050.0
+Finance,Oceansound Partners,South Florida,1,11038.0
+Finance,Turbo Insurance,Phoenix,1,11000.0
+Finance,Chicago Title,South Bay/San Jose,1,10999.0
+Finance,Capitol Meridian Partners,Washington D.C.,1,10975.0
+Finance,Private Advisor Group,Northern New Jersey,1,10975.0
+Finance,Rbc Wealth Management,Chicago Suburbs,1,10953.0
+Finance,Lit Financial,Detroit,1,10949.0
+Finance,"Dion, Durrell + Associates",Chicago Suburbs,1,10895.0
+Finance,Capstone Executive Offices,Manhattan,1,10887.0
+Finance,Brown Advisory,Washington D.C.,1,10886.0
+Finance,Long Ridge Capital,Manhattan,1,10876.0
+Finance,Streetshares,Northern Virginia,1,10870.0
+Finance,Configure Partners,Atlanta,1,10864.0
+Finance,Luxor Capital Group,Manhattan,1,10852.0
+Finance,Willow Tree Capital Partner,Manhattan,1,10820.0
+Finance,Venerable,Manhattan,1,10804.0
+Finance,Mundi Westport,Manhattan,1,10800.0
+Finance,N2g Worldwide Insurance Services,Northern New Jersey,1,10800.0
+Finance,Capital Dynamics,Manhattan,1,10799.0
+Finance,Spx Capital,Manhattan,1,10790.0
+Finance,Dubin &,Manhattan,1,10777.0
+Finance,Ardian,Manhattan,1,10776.0
+Finance,Exos Financial,Manhattan,1,10768.0
+Finance,Abich Financial Services,Northern Virginia,1,10752.0
+Finance,New Holland Capital,Manhattan,1,10752.0
+Finance,Ars Investment Partners,Manhattan,1,10745.0
+Finance,One Investment Management,Manhattan,1,10725.0
+Finance,Tiger Management,Manhattan,1,10725.0
+Finance,Westpac Banking,Manhattan,1,10725.0
+Finance,PCCP,Manhattan,1,10717.0
+Finance,Angelo Gordon & Co,Manhattan,1,10636.0
+Finance,Primis Bank,Northern Virginia,1,10627.0
+Finance,Union Bank,South Bay/San Jose,1,10622.0
+Finance,Northwestern Mutual,Los Angeles,1,10609.0
+Finance,Calamos Investments,Chicago,1,10605.0
+Finance,Drive Capital,Chicago,1,10605.0
+Finance,Battery Ventures,Manhattan,1,10557.0
+Finance,Betanxt,Manhattan,1,10557.0
+Finance,Liberty One Group,Manhattan,1,10454.0
+Finance,Vistria,Manhattan,1,10426.0
+Finance,Progressive Insurance,Salt Lake City,1,10404.0
+Finance,Globe Mortgage,Detroit,1,10390.0
+Finance,USAA,Dallas/Ft Worth,1,10373.0
+Finance,BNI,Manhattan,1,10370.0
+Finance,Bank Of Montreal,Northern New Jersey,1,10365.0
+Finance,Roark Capital Group,Atlanta,1,10356.0
+Finance,Fifth Third Bank,Charlotte,1,10327.0
+Finance,Cobbs Allen Capital,Atlanta,1,10325.0
+Finance,National Life Insurance,Manhattan,1,10279.0
+Finance,Cbc Group,Manhattan,1,10278.0
+Finance,Valley Bank,Manhattan,1,10275.0
+Finance,Trident,Manhattan,1,10243.0
+Finance,Owl Creek Asset Management,Manhattan,1,10183.0
+Finance,Actors Federal Credit Union,Manhattan,1,10171.0
+Finance,Am Wins Insurance Brokerage,Atlanta,1,10137.0
+Finance,Commonwealth Land Title Insurance,Washington D.C.,1,10125.0
+Finance,Revolut,Manhattan,1,10108.0
+Finance,New York Life,Philadelphia,1,10104.0
+Finance,Dsp Insurance Services,Chicago Suburbs,1,10063.0
+Finance,Metlife Services & Solutions,Detroit,1,10019.0
+Finance,Stx Commodities,Manhattan,1,10008.0
+Finance,Allspring Global Investments,Manhattan,1,10007.0
+Finance,Great American Insurance,Charlotte,1,10005.0
+Finance,Grandfield Dodd,Manhattan,1,10004.0
+Finance,Cityworth Mortgage,Northern Virginia,1,10001.0
+Finance,Drb Capital,South Florida,1,10000.0
+Finance,Empira Group,South Florida,1,10000.0
+Finance,Huntington Bank,Manhattan,1,10000.0
+Finance,M13,Manhattan,1,10000.0
+Finance,Maple Life Financial,Southern Maryland,1,10000.0
+Finance,Northern Trust,Tampa,1,10000.0
+Legal,Paul Weiss,Manhattan,1,765931.0
+Legal,Davis Polk,Manhattan,1,710000.0
+Legal,Ropes & Gray,Manhattan,1,430000.0
+Legal,Ropes & Gray,Boston,1,413000.0
+Legal,Willkie Farr & Gallagher,Manhattan,1,333457.0
+Legal,Paul Hastings,Manhattan,1,277227.0
+Legal,Kirkland & Ellis,Manhattan,5,252129.0
+Legal,"Wachtell, Lipton, Rosen & Katz",Manhattan,1,249228.0
+Legal,Winston & Strawn,Manhattan,1,237815.0
+Legal,Covington & Burling,Manhattan,1,235479.0
+Legal,"Cadwalader, Wickersham & Taft",Manhattan,1,225000.0
+Legal,"Finnegan, Henderson, Farabow, Garrett & Dunner",Washington D.C.,1,214408.0
+Legal,Katten,Chicago,1,204000.0
+Legal,Crowell & Moring,Washington D.C.,1,198877.0
+Legal,Sheppard Mullin,Los Angeles,2,195591.0
+Legal,King & Spalding,Manhattan,2,191449.0
+Legal,O'melveny & Myers,Manhattan,3,190207.0
+Legal,Freshfields Bruckhaus Deringer Us,Manhattan,1,179724.0
+Legal,Greenberg Traurig,South Florida,2,177240.0
+Legal,Baker Botts,Houston,1,172301.0
+Legal,Jones Day,Dallas/Ft Worth,2,164108.0
+Legal,Dentons,Manhattan,1,159522.0
+Legal,Quinn Emanuel Urquhart & Sullivan,Manhattan,2,155444.0
+Legal,Burns & Mcdonnell,Denver,1,155209.0
+Legal,Orrick,San Francisco,1,153000.0
+Legal,Perkins Coie,Seattle,1,150962.0
+Legal,Winston & Strawn,Chicago,1,148000.0
+Legal,Clifford Chance,Manhattan,1,144000.0
+Legal,Witherite Law Group,Dallas/Ft Worth,3,140334.0
+Legal,Holland & Knight,South Florida,2,136048.0
+Legal,Wilson Sonsini Goodrich & Rosati,Manhattan,1,132502.0
+Legal,Holland & Knight,Manhattan,1,130296.0
+Legal,Loeb & Loeb,Los Angeles,1,130000.0
+Legal,Sidley Austin,Los Angeles,2,128614.0
+Legal,Robbins Geller Rudman & Dowd,San Diego,1,123386.0
+Legal,"Orrick, Herrington & Sutcliffe",Manhattan,1,121369.0
+Legal,Arentfox Schiff,Washington D.C.,1,119555.0
+Legal,Milbank,Washington D.C.,2,118860.0
+Legal,Sidley Austin,Dallas/Ft Worth,1,118484.0
+Legal,Simpson Thacher & Bartlett,Manhattan,1,116334.0
+Legal,Hunton Andrews Kurth,Washington D.C.,1,115000.0
+Legal,Foley & Lardner,Boston,1,112494.0
+Legal,Smith Anderson,Raleigh/Durham,1,112327.0
+Legal,Giesecke & Devrient,Northern Virginia,2,112000.0
+Legal,Winston & Strawn,South Florida,3,108231.0
+Legal,Sheppard Mullin,Manhattan,1,108020.0
+Legal,Holland & Knight,Boston,1,105000.0
+Legal,"Morris, Manning & Martin",Atlanta,1,104440.0
+Legal,Goulston & Storrs,Boston,1,104000.0
+Legal,Brownstein Hyatt Farber Schreck,Denver,1,103974.0
+Legal,Fried Frank Harris Shriver & Jacobson,Washington D.C.,1,102800.0
+Legal,Robinson Bradshaw,Charlotte,1,101000.0
+Legal,Selendy Gay Elsberg,Manhattan,1,100858.0
+Legal,Kirkland & Ellis,South Florida,1,99418.0
+Legal,Latham & Watkins,Los Angeles,1,98761.0
+Legal,Barnes & Thornburg,Chicago,1,95495.0
+Legal,Foley & Lardner,Washington D.C.,1,95000.0
+Legal,Evershed Sutherland,Atlanta,1,94072.0
+Legal,Fox Rothschild,Philadelphia,2,91737.0
+Legal,Bradley Arant Boult Cummings,Houston,2,90250.0
+Legal,Greenberg Traurig LLP,Chicago,1,90000.0
+Legal,"Neal, Gerber & Eisenberg",Chicago,1,90000.0
+Legal,Pillsbury Winthrop Shaw Pittman,Washington D.C.,1,89000.0
+Legal,Latham & Watkins,Orange County,2,88288.0
+Legal,Caplin & Drysdale,Washington D.C.,2,88073.0
+Legal,Buchalter,Los Angeles,1,87217.0
+Legal,"Skadden, Arps, Slate, Meagher & Flom",Chicago,1,87000.0
+Legal,Haynes And Boone,Manhattan,2,85000.0
+Legal,Bilzin Sumberg Baena Price & Axelrod,South Florida,1,83608.0
+Legal,Potter Anderson & Corroon,Philadelphia,1,82758.0
+Legal,Hill Ward Henderson,Tampa,1,82500.0
+Legal,Simpson Thatcher Bartlett,South Bay/San Jose,1,82000.0
+Legal,Jones Day,Los Angeles,1,81840.0
+Legal,Davis Polk,Washington D.C.,1,81632.0
+Legal,White & Case,South Florida,1,81603.0
+Legal,Duane Morris,Manhattan,1,79676.0
+Legal,Sullivan & Cromwell,Washington D.C.,1,78740.0
+Legal,Butler Weihmuller Katz Craig,Tampa,1,78721.0
+Legal,Orrick,Washington D.C.,1,77000.0
+Legal,Herrick Feinstein,Manhattan,1,76849.0
+Legal,Willkie Farr & Gallagher,Los Angeles,2,76846.0
+Legal,Latham & Watkins,Boston,1,76243.0
+Legal,Wheeler Trigg O'donnell,Denver,1,75633.0
+Legal,Sidley Austin,South Florida,2,75622.0
+Legal,Willkie Farr & Gallagher,San Francisco,2,75177.0
+Legal,O'melveny & Myers,Dallas/Ft Worth,1,75069.0
+Legal,Willkie Farr & Gallagher,Chicago,2,75000.0
+Legal,Kirkland & Ellis,Salt Lake City,1,75000.0
+Legal,Pillsbury Winthrop Shaw Pittman,San Francisco,1,74410.0
+Legal,Farella Braun + Martel,San Francisco,2,74088.0
+Legal,Legal Aid Society,Manhattan,1,72091.0
+Legal,Clark Hill,Chicago,1,71813.0
+Legal,Crowell & Moring,Manhattan,1,71758.0
+Legal,Troutman Pepper,Washington D.C.,1,70611.0
+Legal,Latham & Watkins,San Diego,1,69764.0
+Legal,Locke Lord,Chicago,1,69743.0
+Legal,Baker Botts,Manhattan,1,67910.0
+Legal,Holland & Knight,Los Angeles,2,67904.0
+Legal,"Greenbaum, Rowe, Smith & Davis",Northern New Jersey,2,66877.0
+Legal,Paul Hastings,Los Angeles,1,66183.0
+Legal,Lane Powell,Seattle,1,66094.0
+Legal,Cozen O'connor,Washington D.C.,1,65576.0
+Legal,Kelley Drye & Warren,Washington D.C.,1,65000.0
+Legal,Squire Patton Boggs,Manhattan,2,64578.0
+Legal,Susman Godfrey,Manhattan,1,64120.0
+Legal,White & Case,Chicago,1,63936.0
+Legal,Paul Hastings,Dallas/Ft Worth,2,63739.0
+Legal,Quinn Emanuel Urquhart & Sullivan,Los Angeles,1,63642.0
+Legal,Brownstein Hyatt Farber & Schreck,Washington D.C.,1,63000.0
+Legal,"Ogden Murphy Wallace, P.l.l.c",Seattle,2,62852.0
+Legal,Thompson Coe Cousins & Irons,Houston,1,61875.0
+Legal,Cole Schotz,Northern New Jersey,1,61582.0
+Legal,"Shumaker, Loop & Kendrick",Tampa,1,60739.0
+Legal,"Atkinson, Andelson, Loya, Ruud & Romo",Los Angeles,1,60438.0
+Legal,Clifford Chance,Houston,1,60400.0
+Legal,Ellenoff Grossman & Schole,Manhattan,1,60347.0
+Legal,Goulston & Storrs,Manhattan,2,59520.0
+Legal,Goodwin Procter,San Francisco,1,58992.0
+Legal,"Ahmad, Zavitsanos & Mensing",Houston,1,58000.0
+Legal,Morrison & Foerster,Los Angeles,1,57949.0
+Legal,"Skadden, Arps, Slate, Meagher & Flom",Los Angeles,1,57877.0
+Legal,Polsinelli,Los Angeles,1,57655.0
+Legal,Snell & Wilmer,Orange County,1,57326.0
+Legal,Quinn Emanuel Urquhart & Sullivan,Washington D.C.,1,57269.0
+Legal,Kirkland & Ellis,Los Angeles,1,57040.0
+Legal,Fish & Richardson,Boston,1,57000.0
+Legal,"Smith, Gambrell & Russell",Chicago,1,57000.0
+Legal,Kimley-Horn And Associates,Northern Virginia,1,56710.0
+Legal,Dla Piper,Los Angeles,1,56031.0
+Legal,Alston & Bird,Charlotte,1,55312.0
+Legal,Chamberlain Hrdlicka White Williams & Aughtry,Houston,1,55178.0
+Legal,Day Pitney,Northern New Jersey,1,55000.0
+Legal,Quarles & Brady,Chicago,1,55000.0
+Legal,Cranfill Sumner,Raleigh/Durham,2,54708.0
+Legal,Perkins Coie,Phoenix,2,54606.0
+Legal,O'melveny & Myers,Los Angeles,1,54516.0
+Legal,Mintz,San Diego,1,54232.0
+Legal,Mayer Brown,Los Angeles,1,54018.0
+Legal,Foley & Lardner,Tampa,1,53341.0
+Legal,Saul Ewing,Philadelphia,1,53334.0
+Legal,"Orrick, Herrington & Sutcliffe",Los Angeles,2,53316.0
+Legal,"Musick, Peeler & Garrett",Los Angeles,1,52966.0
+Legal,Fennemore,Phoenix,1,52886.0
+Legal,Polsinelli Pc,Manhattan,1,52516.0
+Legal,Dla Piper,South Bay/San Jose,1,52252.0
+Legal,Bryan Cave Leighton Paisner,Denver,1,52000.0
+Legal,Irell & Manella,Los Angeles,1,51180.0
+Legal,"Williams, Mullen, Clark & Dobins Pc",Raleigh/Durham,1,50302.0
+Legal,"Gibson, Dunn & Crutcher",San Francisco,1,50000.0
+Legal,Gray Reed,Dallas/Ft Worth,1,50000.0
+Legal,Jackson Lewis,Los Angeles,1,49508.0
+Legal,Vaziri Law Group,Los Angeles,2,49411.0
+Legal,Paul Weiss,Los Angeles,1,49404.0
+Legal,Greenberg Traurig LLP,Dallas/Ft Worth,1,49402.0
+Legal,Hollingsworth,Washington D.C.,1,49145.0
+Legal,Mcguirewoods,Atlanta,2,49090.0
+Legal,Snell & Wilmer,Salt Lake City,1,49000.0
+Legal,Crowell & Moring,Chicago,1,48966.0
+Legal,Foley & Lardner,Salt Lake City,1,48384.0
+Legal,Holland & Knight,Philadelphia,1,48232.0
+Legal,Dilworth Paxson,Philadelphia,1,48000.0
+Legal,Munck Wilson Mandala,Dallas/Ft Worth,1,48000.0
+Legal,"Ryan, Swanson & Cleveland",Seattle,2,47964.0
+Legal,Cooper & Scully Pc,Dallas/Ft Worth,1,47900.0
+Legal,Alston & Bird,Los Angeles,1,47567.0
+Legal,Lieff Cabraser,San Francisco,1,47564.0
+Legal,Kimball Tirey & St John,San Diego,1,47417.0
+Legal,"Burke, Warren, Mackay & Serritella,",Chicago,1,47112.0
+Legal,Jackson Lewis,Manhattan,1,46895.0
+Legal,Katten Muchin Rosenman,Los Angeles,1,46628.0
+Legal,Reed Smith,Houston,1,46626.0
+Legal,Ferguson Braswell Fraser Kubasta Pc,Orange County,2,46480.0
+Legal,Bradley Arant Boult Cummings,Atlanta,2,46096.0
+Legal,Cox Castle & Nicholson,Los Angeles,1,45980.0
+Legal,Sam Bernstein Law Firm,Detroit,1,45822.0
+Legal,Reynolds Frizzell,Houston,2,45802.0
+Legal,Milbank,Manhattan,2,45794.0
+Legal,Goodwin Procter,Philadelphia,2,45788.0
+Legal,Duane Morris,Chicago,1,45546.0
+Legal,Perkins Coie,San Francisco,1,45541.0
+Legal,Riker Danzig Scherer Hyland,Northern New Jersey,1,45511.0
+Legal,"Goodell, Devries, Leech & Dann",Baltimore,1,45000.0
+Legal,White & Case,Boston,1,45000.0
+Legal,Freshfields Bruckhaus Deringer,Manhattan,1,44931.0
+Legal,Van Ness Feldman,Washington D.C.,1,44649.0
+Legal,"Morgan, Lewis & Bockius",Seattle,1,44582.0
+Legal,Baker Tilly,Northern Virginia,1,44316.0
+Legal,Fisher & Phillips,Orange County,1,44304.0
+Legal,Gjerset & Lorenz,Austin,2,44136.0
+Legal,"Porzio, Bromberg & Newman",Northern New Jersey,1,44000.0
+Legal,Sullivan & Cromwell,South Bay/San Jose,1,43475.0
+Legal,"Quintairos Prieto Wood & Boyer, P.a",South Florida,1,43321.0
+Legal,Buchanan Ingersoll & Rooney Pc,Washington D.C.,1,43003.0
+Legal,Morris James,Philadelphia,1,43000.0
+Legal,Paul Hastings,Chicago,1,43000.0
+Legal,Cadwalader Wickersham & Taft,Washington D.C.,1,42572.0
+Legal,Moye White,Denver,1,42527.0
+Legal,Faegre Drinker Biddle & Reath,Manhattan,1,42394.0
+Legal,Paul Hastings,Houston,1,42289.0
+Legal,"Cole, Scott & Kissane , P.a",Tampa,1,42000.0
+Legal,Sullivan & Worcester,Manhattan,1,41900.0
+Legal,"Glast, Phillips & Murray",Dallas/Ft Worth,1,41846.0
+Legal,Greenspoon Marder,Manhattan,1,41613.0
+Legal,"Smith, Gambrell & Russell",Manhattan,1,41360.0
+Legal,Cohen Milstein,Washington D.C.,1,41281.0
+Legal,Post & Schell,Philadelphia,1,41175.0
+Legal,Reed Smith,Los Angeles,1,41129.0
+Legal,Quarles & Brady,San Diego,2,41013.0
+Legal,Jones Day,Boston,1,41000.0
+Legal,Polsinelli,Dallas/Ft Worth,1,41000.0
+Legal,Wilson Sonsini Goodrich & Rosati,Boston,1,40975.0
+Legal,Nelson Mullins Riley & Scarborough,Washington D.C.,1,40946.0
+Legal,Allen & Overy,Washington D.C.,1,40914.0
+Legal,Polsinelli Law Firm,Philadelphia,1,40790.0
+Legal,Zuckerman Spaeder,Washington D.C.,1,40531.0
+Legal,Karr Tuttle Campbell,Seattle,1,40437.0
+Legal,Venable,Los Angeles,1,40318.0
+Legal,Wilmerhale,San Francisco,1,40250.0
+Legal,"Greenbaum, Rowe, Smith, Ravin, Davis & Himmel",Northern New Jersey,1,40084.0
+Legal,Stevens & Lee,Northern New Jersey,1,40000.0
+Legal,Davis Wright Tremaine,Los Angeles,1,39657.0
+Legal,Bakerhostetler,Los Angeles,1,39622.0
+Legal,Burns White,Philadelphia,2,39609.0
+Legal,Coughlin Midlige & Garland,Northern New Jersey,1,39227.0
+Legal,Gibson Dunn,Los Angeles,1,39208.0
+Legal,Pillsbury Winthrop Shaw Pittman,South Bay/San Jose,1,38592.0
+Legal,Riley Safer Holmes & Cancila,Chicago,1,38481.0
+Legal,"Walters, Balido & Crain",Dallas/Ft Worth,1,38194.0
+Legal,Golenbock Eiseman Assor Bell & Peskoe,Manhattan,1,38050.0
+Legal,Levenfeld Pearlstein,Chicago,1,37548.0
+Legal,Marshall Dennehey Warner Coleman & Goggin,Philadelphia,1,37174.0
+Legal,Bradley,Tampa,1,37000.0
+Legal,Friedman Kaplan Seiler & Adams,Manhattan,1,36245.0
+Legal,Rawle & Henderson,Philadelphia,1,36196.0
+Legal,Herbert Smith Freehills,Manhattan,1,36184.0
+Legal,Carter Ledyard & Milburn,Manhattan,1,36124.0
+Legal,Barnes & Thornburg,Atlanta,1,35904.0
+Legal,Archer & Greiner P.c,Northern New Jersey,2,35700.0
+Legal,Wilmerhale,Manhattan,1,35685.0
+Legal,Fennemore,Denver,1,35607.0
+Legal,Mayer Brown,Salt Lake City,1,35586.0
+Legal,Stoel Rives,Salt Lake City,1,35586.0
+Legal,Barnes & Thornburg,Washington D.C.,1,35073.0
+Legal,Dla Piper,Baltimore,1,34815.0
+Legal,Morgan & Morgan,Manhattan,1,34792.0
+Legal,Buchalter,San Diego,1,34713.0
+Legal,Armstrong Teasdale,Chicago,1,34109.0
+Legal,Dykema Gossett,Detroit,1,34000.0
+Legal,Franklin & Prokopik,Baltimore,1,33732.0
+Legal,"Gunster, Yoakley & Steward",Tampa,1,33557.0
+Legal,Johnson Pope Bokor Ruppel & Burns,Tampa,1,33175.0
+Legal,Miller Barondess,Los Angeles,1,33099.0
+Legal,Norton Rose Fulbright,Chicago,2,33073.0
+Legal,Willkie Farr & Gallagher,Dallas/Ft Worth,1,32844.0
+Legal,Grayrobinson,Tampa,1,32313.0
+Legal,Blaies & Hightower,Dallas/Ft Worth,1,32212.0
+Legal,Cole Schotz,Manhattan,1,32128.0
+Legal,Cleary Gottlieb,San Francisco,1,31998.0
+Legal,Carella Byrne Law Firm,Northern New Jersey,1,31985.0
+Legal,Katten Muchin Rosenman,Charlotte,1,31386.0
+Legal,Baker Mckenzie,Houston,1,31257.0
+Legal,Troygould,Los Angeles,1,30913.0
+Legal,Butler Snow,Nashville,1,30593.0
+Legal,Lawyers For Justice,Los Angeles,1,30406.0
+Legal,Pillsbury Winthrop Shaw Pittman,San Diego,1,30346.0
+Legal,Foley Hoag,Manhattan,1,30321.0
+Legal,Thompson Hine,Manhattan,1,30156.0
+Legal,Clark Hill,Austin,2,30142.0
+Legal,Mckool Smith,Manhattan,1,30131.0
+Legal,Jenner & Block,San Francisco,1,30000.0
+Legal,Katsky Korins,Manhattan,1,30000.0
+Legal,Greenberg Traurig,Austin,1,29952.0
+Legal,Snell & Wilmer,Denver,1,29867.0
+Legal,Gordon Rees Scully Mansukhani,Chicago,1,29839.0
+Legal,"Sheppard, Mullin, Richter & Hampton",Houston,1,29771.0
+Legal,Bakerhostetler,Chicago,1,29413.0
+Legal,Morgan Lewis,Dallas/Ft Worth,1,29360.0
+Legal,Hennessey & Roach,Chicago,1,29127.0
+Legal,Becker & Poliakoff Pa,South Florida,1,28891.0
+Legal,Ballard Spahr,Denver,1,28885.0
+Legal,Covington & Burling,Washington D.C.,1,28597.0
+Legal,Heim Payne,Houston,1,28570.0
+Legal,Newmeyer & Dillion,Orange County,1,28558.0
+Legal,Pillsbury,Northern Virginia,1,28553.0
+Legal,Maddin Hauser Roth & Heller Pc,Detroit,1,28500.0
+Legal,Burr & Forman,Atlanta,1,28423.0
+Legal,Elefterakis Elefterakis & Panek,Manhattan,1,28408.0
+Legal,Gomez Trial Attorneys,San Diego,1,28379.0
+Legal,Simon Greenstone Panatier,Dallas/Ft Worth,1,28366.0
+Legal,Pillsbury Winthrop Shaw Pittman,Austin,1,28354.0
+Legal,Pillsbury Winthrop,Houston,1,28337.0
+Legal,Cullen & Dykman,Manhattan,1,28307.0
+Legal,Bradley Arant Boult Cummings,Washington D.C.,1,28251.0
+Legal,O'melveny & Myers,Austin,1,28000.0
+Legal,Daugherty Lordan,Los Angeles,1,27945.0
+Legal,Womble Bond Dickinson,Atlanta,1,27733.0
+Legal,"Axinn, Veltrop & Harkrider",Manhattan,1,27722.0
+Legal,Sheppard Mullin,Chicago,1,27714.0
+Legal,Rochelle Mccullough,Dallas/Ft Worth,1,27675.0
+Legal,Kilpatrick Townsend & Stockton,Manhattan,1,27667.0
+Legal,Kilpatrick Townsend,Washington D.C.,1,27579.0
+Legal,Brown Rudnick,Washington D.C.,1,27513.0
+Legal,Becker Glynn,Manhattan,1,27431.0
+Legal,Arentfox Schiff,Los Angeles,1,27280.0
+Legal,JAMS,Los Angeles,1,27280.0
+Legal,Sperling & Slater,Chicago,1,27272.0
+Legal,Kaufman Borgeest & Ryan,Manhattan,1,27117.0
+Legal,Anderson Kill,Manhattan,1,27100.0
+Legal,Corboy & Demetrio Pc,Chicago,1,27068.0
+Legal,"Bovis, Kyle, Burch & Medlin",Atlanta,1,27000.0
+Legal,Honigman,Chicago,1,27000.0
+Legal,Hinshaw & Culbertson,Manhattan,1,26977.0
+Legal,Eisner,Los Angeles,1,26958.0
+Legal,Morgan & Morgan,Atlanta,1,26859.0
+Legal,"Steinberg, Giacomini, Burstein And Holycross,",Denver,2,26800.0
+Legal,Hecker Fink,Manhattan,1,26782.0
+Legal,Fairfield & Woods,Denver,1,26769.0
+Legal,Quill & Arrow,Los Angeles,1,26711.0
+Legal,Maro Burunsuzyan Law Offices,Los Angeles,1,26682.0
+Legal,Nelson Mullins Riley And Scarborough,Raleigh/Durham,1,26550.0
+Legal,Nixon & Vanderhye Pc,Northern Virginia,1,26537.0
+Legal,Snell & Wilmer,San Diego,1,26455.0
+Legal,"Salvi, Schostok &  Pritchard",Chicago,1,26367.0
+Legal,K&L Gates,Raleigh/Durham,1,26328.0
+Legal,Quinn Emanuel Urquhart & Sullivan,Chicago,1,26300.0
+Legal,Hawkins Delafield,Manhattan,1,26210.0
+Legal,Shartsis Friese,San Francisco,1,26158.0
+Legal,"Fragomen, Del Rey, Bernsen & Loewy",Washington D.C.,1,26141.0
+Legal,O'melveny & Myers,Houston,1,26021.0
+Legal,Faegre Drinker Biddle & Reath,Dallas/Ft Worth,1,26016.0
+Legal,Littler Mendelson,Dallas/Ft Worth,1,26000.0
+Legal,Winston & Strawn,San Francisco,1,25883.0
+Legal,Payne & Fears,Orange County,1,25843.0
+Legal,"Rosenberg, Martin, Greenberg",Baltimore,1,25783.0
+Legal,Porter Wright Morris & Arthur,Chicago,1,25771.0
+Legal,Barnes & Thornburg,Nashville,1,25755.0
+Legal,Kennedys Law,Northern New Jersey,1,25740.0
+Legal,Batescarey,Chicago,1,25723.0
+Legal,Baker Mckenzie,San Francisco,1,25633.0
+Legal,Williams & Connolly,Washington D.C.,1,25459.0
+Legal,Foley & Lardner,Denver,1,25324.0
+Legal,Haynes And Boone,Dallas/Ft Worth,1,25055.0
+Legal,Mcdermott Will & Emery,Dallas/Ft Worth,1,25055.0
+Legal,Thompson Hine,Atlanta,1,25031.0
+Legal,"Hill, Farrer & Burrill",Los Angeles,1,24979.0
+Legal,Einhorn Barbarito Frost & Botwinick,Northern New Jersey,1,24947.0
+Legal,Baker Botts L.l.p,Houston,1,24925.0
+Legal,Paul Weiss,San Francisco,1,24925.0
+Legal,Parker & Sanchez,Houston,1,24651.0
+Legal,Gunderson Dettmer,Los Angeles,1,24567.0
+Legal,"Fragomen, Del Rey, Bernsen And Loewy",Boston,1,24541.0
+Legal,Hirschler Fleischer,Northern Virginia,2,24532.0
+Legal,"Orrick, Herrington & Sutcliffe",Washington D.C.,1,24478.0
+Legal,Miller Johnson,Detroit,1,24449.0
+Legal,"Ogletree, Deakins, Nash, Smoak And Stewart, Pc",Atlanta,1,24422.0
+Legal,Sheppard Mullin Richter & Hampton,Houston,1,24405.0
+Legal,Beerman,Chicago,1,24239.0
+Legal,Kennedys,Manhattan,1,24239.0
+Legal,Orrick,Orange County,1,24209.0
+Legal,The Law Offices Of James Scott Farrin,Raleigh/Durham,1,24190.0
+Legal,Wilson Sonsini,Los Angeles,1,24177.0
+Legal,Kdc Law,Chicago,1,24032.0
+Legal,Davis & Gilbert,Manhattan,2,24024.0
+Legal,Troutman Pepper,Orange County,1,24022.0
+Legal,Bryan Cave Leighton Paisner,Washington D.C.,1,24000.0
+Legal,Cummins & White,Orange County,1,23961.0
+Legal,Wilson Sonsini,Salt Lake City,1,23936.0
+Legal,Roetzel & Andress,Chicago,1,23909.0
+Legal,Jackson Lewis,San Francisco,1,23632.0
+Legal,Eimer Stahl,Chicago,1,23588.0
+Legal,Shook Hardy & Bacon,Los Angeles,1,23450.0
+Legal,Powers Pyles Sutter & Verville,Washington D.C.,1,23446.0
+Legal,FAVROS,Seattle,1,23441.0
+Legal,Dwight Capital,South Florida,1,23429.0
+Legal,Jackson Lewis,Northern Virginia,1,23354.0
+Legal,Cohen Ziffer Frenchman & Mckenna,Manhattan,1,23347.0
+Legal,Robins Kaplan,Los Angeles,1,23343.0
+Legal,Gsa - U.s. Attorney's Office,Southern Maryland,1,23322.0
+Legal,Pappas Grubbs Price,Houston,1,23226.0
+Legal,"Gullett, Sanford, Robinson & Martin, Pllc",Nashville,1,23195.0
+Legal,Squire Patton Boggs,Atlanta,1,23188.0
+Legal,"Liff, Walsh & Simmons",Baltimore,1,23113.0
+Legal,Murphy Pearson Bradley & Feeney,San Francisco,1,23044.0
+Legal,Vedder Price,Dallas/Ft Worth,1,23027.0
+Legal,Ropes & Gray,Los Angeles,1,23008.0
+Legal,Venable,Northern Virginia,1,23000.0
+Legal,Nolan Law Group,Chicago,2,22998.0
+Legal,Brown & Streza,Orange County,1,22954.0
+Legal,Mcdermott Will & Emery,Manhattan,1,22944.0
+Legal,Ogletree Deakins,Chicago,1,22935.0
+Legal,Kimball Tirey & St John,Orange County,1,22909.0
+Legal,K&L Gates,Dallas/Ft Worth,1,22908.0
+Legal,Zachary Piper,Northern Virginia,1,22819.0
+Legal,K&L Gates,San Francisco,1,22616.0
+Legal,Kilpatrick Townsend & Stockton,Dallas/Ft Worth,1,22566.0
+Legal,"Palmieri, Tyler, Winder, Wilhelm & Waldron",Orange County,1,22464.0
+Legal,Maynard Nexsen,Charlotte,1,22443.0
+Legal,Braunhagey & Borden,San Francisco,1,22413.0
+Legal,"Lloyd & Mcdaniel, Plc",Atlanta,1,22389.0
+Legal,Archer Attorneys At Law,Northern New Jersey,1,22382.0
+Legal,Pare & Associates,Southern Maryland,1,22363.0
+Legal,Duane Morris,Dallas/Ft Worth,1,22245.0
+Legal,Marshall Dennehey Warner Coleman & Goggin,Manhattan,1,22234.0
+Legal,Landau & Associates,South Florida,1,22218.0
+Legal,MB & L PLLC,Detroit,1,22200.0
+Legal,Kang Haggerty,Philadelphia,1,22183.0
+Legal,Parker Milliken,Los Angeles,1,22115.0
+Legal,Dentons,Dallas/Ft Worth,1,22092.0
+Legal,Bachus & Schanker,Denver,1,22087.0
+Legal,Elliott Greenleaf,Philadelphia,1,22000.0
+Legal,Holland & Knight,Denver,1,22000.0
+Legal,Torridon Group,Washington D.C.,1,21931.0
+Legal,Helsell Fetterman,Seattle,1,21824.0
+Legal,Gibbons,Manhattan,1,21770.0
+Legal,Dykema Gossett,Los Angeles,1,21750.0
+Legal,"Yorn, Levine, Barnes, Krintzman, Rubenstein",Los Angeles,1,21656.0
+Legal,Scott + Scott,Manhattan,1,21635.0
+Legal,Avila Rodriguez Hernandez Mena & Garro,South Florida,1,21563.0
+Legal,Mayer Brown,Manhattan,1,21449.0
+Legal,Mass Tort Strategies,Orange County,1,21285.0
+Legal,Wolf Popper,Manhattan,1,21180.0
+Legal,Faegre Drinker Biddle & Reath,Northern New Jersey,1,21088.0
+Legal,"Cravath, Swaine & Moore",Washington D.C.,1,21065.0
+Legal,Garnett Powell Maximon Barlow & Farbes,Denver,1,21040.0
+Legal,Morgan & Morgan,Orange County,1,21027.0
+Legal,Bodman Plc,Detroit,1,20830.0
+Legal,Lathrop Gpm,Chicago,1,20821.0
+Legal,Kane Russell Colman Logan Pc,Houston,1,20798.0
+Legal,Eisner,Manhattan,1,20750.0
+Legal,The Sweeney Law Firm,Los Angeles,1,20575.0
+Legal,Sherman Atlas Sylvester Stamelman,Northern New Jersey,1,20570.0
+Legal,Evershed Sutherland,Chicago,1,20506.0
+Legal,Walker & Dunlop,Orange County,1,20492.0
+Legal,Sbsb Eastham,Chicago,1,20415.0
+Legal,Kemp Klein Law Firm,Detroit,1,20381.0
+Legal,Veritext,Northern New Jersey,1,20358.0
+Legal,Stein Mitchell Beato & Missner,Washington D.C.,1,20283.0
+Legal,Latham & Watkins,Washington D.C.,1,20173.0
+Legal,Greenberg Traurig LLP,Tampa,1,20155.0
+Legal,Emery Celli Abady,Manhattan,1,20102.0
+Legal,Dorsey & Whitney,Phoenix,1,20092.0
+Legal,Mccarthy Law,Phoenix,1,20047.0
+Legal,Manko Gold Katcher & Fox,Philadelphia,1,20000.0
+Legal,Nardello &,Manhattan,1,19960.0
+Legal,Carlton Fields,Washington D.C.,1,19928.0
+Legal,Michael Best & Friedrich,Salt Lake City,1,19917.0
+Legal,"Rummel, Klepper & Kahl",Northern Virginia,1,19891.0
+Legal,Michelman & Robinson,Manhattan,1,19871.0
+Legal,Troutman Pepper,Los Angeles,1,19703.0
+Legal,Quarles & Brady,Phoenix,1,19699.0
+Legal,Casa Cornelia Legal Services,San Diego,1,19692.0
+Legal,Bradley Arant Boult Cummings,Dallas/Ft Worth,1,19622.0
+Legal,Lytal Reiter Smith Ivey & Fronrath,South Florida,1,19593.0
+Legal,Akerman,Tampa,1,19579.0
+Legal,Kahana & Feld,Houston,1,19575.0
+Legal,Peiffer Wolf Carr Kane Conway & Wise,San Francisco,1,19514.0
+Legal,Mayer Brown,South Bay/San Jose,1,19490.0
+Legal,Chasen & Boscolo,Southern Maryland,1,19407.0
+Legal,Dinsmore & Shohl,Detroit,1,19400.0
+Legal,"Gibson, Dunn & Crutcher",South Bay/San Jose,1,19320.0
+Legal,"Hyman Phelps & Mcnamara,",Washington D.C.,1,19184.0
+Legal,Dechert,San Francisco,1,19137.0
+Legal,Swapp Law,Salt Lake City,1,19052.0
+Legal,"Manatt, Phelps & Phillips",Orange County,1,19048.0
+Legal,Riemer Braunstein,Manhattan,1,19018.0
+Legal,Jaburg Wilk,Phoenix,1,19000.0
+Legal,Dla Piper,Northern New Jersey,1,18986.0
+Legal,Robins Kaplan,Boston,1,18918.0
+Legal,Oath Law,San Diego,1,18762.0
+Legal,Clifton Larson Allen,Northern Virginia,1,18567.0
+Legal,Scarinci Hollenbeck,Northern New Jersey,1,18529.0
+Legal,Barry Mctiernan,Manhattan,1,18464.0
+Legal,Morgan & Morgan,Nashville,1,18422.0
+Legal,Inslee Best,Seattle,1,18402.0
+Legal,Clark Hill,Houston,1,18368.0
+Legal,Kostelanetz & Fink,Manhattan,1,18158.0
+Legal,Cohen Clair Lans Greifer & Thorpe,Manhattan,1,18068.0
+Legal,Freshfields Bruckhaus Deringer,San Francisco,1,17966.0
+Legal,Matian Firm Apc,South Bay/San Jose,1,17941.0
+Legal,Seyfarth Shaw,Charlotte,1,17829.0
+Legal,Whitley Law Firm,Raleigh/Durham,1,17792.0
+Legal,Cohen Weiss And Simon,Manhattan,1,17771.0
+Legal,Kluger  Kaplan  Silverman  Katzen & Levine  P.l,South Florida,1,17757.0
+Legal,Royer Cooper Cohen Braunfeld,Philadelphia,1,17754.0
+Legal,Ford + Bergner,Houston,1,17666.0
+Legal,Allen Matkins,Manhattan,1,17649.0
+Legal,Baker Mckenzie,South Florida,1,17616.0
+Legal,Dorsey & Whitney,Dallas/Ft Worth,1,17455.0
+Legal,Furman Kornfeld & Brennan,Manhattan,1,17454.0
+Legal,Vinson & Elkins,Manhattan,1,17358.0
+Legal,Wilson Elser Moskowitz Edelman & Dicker,Northern New Jersey,1,17356.0
+Legal,Kauff Mcguire & Margolis,Manhattan,1,17320.0
+Legal,John Moriarty & Associates,Northern Virginia,1,17300.0
+Legal,Lewis Brisbois,Denver,1,17226.0
+Legal,Lubin Olson & Niewiadomski,San Francisco,1,17220.0
+Legal,"Bregman, Berbert, Schwartz & Gilday",Southern Maryland,1,17189.0
+Legal,Fenwick & West,Seattle,1,17026.0
+Legal,Paris & Ackerman,Northern New Jersey,1,17026.0
+Legal,"Hewson And Van Hellemonth,",Detroit,1,17025.0
+Legal,Latimer Levay Fyock,Chicago,1,17000.0
+Legal,Hanson Bridgett,Los Angeles,1,16994.0
+Legal,Gilbert Employment Law,Southern Maryland,1,16972.0
+Legal,Briglia Hundley,Northern Virginia,1,16946.0
+Legal,Ruggeri Parks Weinberg,Washington D.C.,1,16856.0
+Legal,Zwillgen,Washington D.C.,1,16797.0
+Legal,Holtzmanvogel Josefiak Pllc,Washington D.C.,1,16722.0
+Legal,Gebhardt & Smith,Baltimore,1,16671.0
+Legal,Gondim Law Group,Los Angeles,1,16647.0
+Legal,Lankler Siffert Wohl,Manhattan,1,16643.0
+Legal,Mccarter English,Manhattan,1,16623.0
+Legal,Arnall Golden Gregory,Washington D.C.,1,16564.0
+Legal,"Benesch, Friedlander, Coplan & Aronoff",Manhattan,1,16563.0
+Legal,Jenner & Block,Washington D.C.,1,16553.0
+Legal,"Bennett Bigelow & Leedom, P.s",Seattle,1,16548.0
+Legal,Carlton Fields,Atlanta,1,16524.0
+Legal,Ice Miller,Washington D.C.,1,16516.0
+Legal,"Fein, Such, Kahn, & Shepard",Northern New Jersey,1,16500.0
+Legal,Mintz,Los Angeles,1,16422.0
+Legal,Pollack Pollack Isaac,Manhattan,1,16375.0
+Legal,Law Offices Of James Scott Farrin,Raleigh/Durham,1,16336.0
+Legal,Sugar Felsenthal Grais & Helsinger,Chicago,1,16321.0
+Legal,Reimer Mcguinness & Hess,Houston,1,16304.0
+Legal,Masuda Funai,Chicago,1,16294.0
+Legal,Christensen Law,Detroit,1,16029.0
+Legal,Fox Rothschild,Raleigh/Durham,1,16000.0
+Legal,Nelson Mullins Riley & Scarborough,Houston,1,16000.0
+Legal,Katz Banks Kumin,Washington D.C.,1,15980.0
+Legal,Knobbe Martens,Washington D.C.,1,15915.0
+Legal,Aronberg Goldgehn Davis & Garmisa,Chicago,1,15868.0
+Legal,"Freeman, Mathis & Gary",Atlanta,1,15774.0
+Legal,Epstein Becker & Green,Chicago,1,15664.0
+Legal,Clark Hill,Denver,1,15605.0
+Legal,Lowenstein Sandler,Washington D.C.,1,15588.0
+Legal,Mccandlish & Lillard,Northern Virginia,1,15522.0
+Legal,Schulte Roth & Zabel,Washington D.C.,1,15475.0
+Legal,Morrison & Foerster,Austin,1,15470.0
+Legal,Hughes Hubbard,South Florida,1,15466.0
+Legal,Foley & Lardner,Austin,1,15458.0
+Legal,Nisen & Elliott,Chicago,1,15417.0
+Legal,Dinsmore,Denver,1,15382.0
+Legal,Fagen Friedman & Fulfrost,Los Angeles,1,15367.0
+Legal,Ireland Stapleton,Denver,1,15365.0
+Legal,Weiner Brodsky Kider Pc,Washington D.C.,1,15339.0
+Legal,"Martin, Disiere, Jefferson & Wisdom",Dallas/Ft Worth,1,15324.0
+Legal,Fish & Richardson,Austin,1,15268.0
+Legal,Koeller Nebeker Carlson Haluck,San Diego,1,15264.0
+Legal,Day Pitney,South Florida,1,15246.0
+Legal,Barnes & Thornburg,Northern New Jersey,1,15242.0
+Legal,Fennemore,San Diego,1,15209.0
+Legal,Greer Burns & Crain,Chicago,1,15204.0
+Legal,Wright & Talisman,Washington D.C.,1,15161.0
+Legal,Michael Best & Friedrich,Denver,1,15095.0
+Legal,Goodwin Procter,Washington D.C.,1,15022.0
+Legal,Ahlgren Law,Chicago,1,15000.0
+Legal,Blank Rome,Dallas/Ft Worth,1,15000.0
+Legal,"Keating Wagner Polidori Free,",Denver,1,15000.0
+Legal,Pretzel & Stouffer,Chicago,1,15000.0
+Legal,Romer Debbas,Manhattan,1,15000.0
+Legal,Clyde & Co,Chicago,1,14946.0
+Legal,Mckeen & Associates,Detroit,1,14933.0
+Legal,Miles & Stockbridge Pc,Northern Virginia,1,14933.0
+Legal,Dyer Bregman & Ferris,Phoenix,1,14929.0
+Legal,Dicello Levitt Gutzler,Manhattan,1,14919.0
+Legal,Gunderson Dettme,Manhattan,1,14731.0
+Legal,Kozusko Harris Duncan (Khd,Manhattan,1,14701.0
+Legal,Singer Wolf Goldman & Holtz,Los Angeles,1,14683.0
+Legal,Merlin Law Group,Tampa,1,14613.0
+Legal,Sachs Sax Caplan,South Florida,1,14597.0
+Legal,Morningstar Law Group,Raleigh/Durham,1,14500.0
+Legal,Pryor Cashman,Manhattan,1,14486.0
+Legal,"Fried, Frank, Harris, Shriver & Jacobson",Manhattan,1,14375.0
+Legal,Lanier Law Firm,Manhattan,1,14375.0
+Legal,Fish And Richardson Pc,Atlanta,1,14373.0
+Legal,Ford & Harrison,Tampa,1,14298.0
+Legal,Schertler & Onorato,Washington D.C.,1,14286.0
+Legal,Vscp Law,Philadelphia,1,14222.0
+Legal,Nelson Mullins,Los Angeles,1,14182.0
+Legal,Kaplan Kirsch & Rockwell,Denver,1,14107.0
+Legal,Ashbaugh Beal,Seattle,1,14106.0
+Legal,Zuckerman Spaeder,Manhattan,1,14101.0
+Legal,Swartz Campbell,Philadelphia,1,14074.0
+Legal,G3pm Law,Orange County,1,14055.0
+Legal,Braverman Greenspun,Manhattan,1,14000.0
+Legal,Hanley Flight & Zimmerman,Chicago,1,14000.0
+Legal,Saul Ewing Arnstein & Lehr,Manhattan,1,14000.0
+Legal,O'hagan Meyer,Chicago,1,13987.0
+Legal,The Dearie Law Firm,Manhattan,1,13969.0
+Legal,Innovative Driven,Northern Virginia,1,13883.0
+Legal,Bryce Downey & Lenkov,Chicago,1,13851.0
+Legal,The Dickson Frohlich Law Group,Seattle,1,13835.0
+Legal,Krooth & Altman,Washington D.C.,1,13796.0
+Legal,Varela Lee Metz & Guarino,Northern Virginia,1,13784.0
+Legal,Mcintyre Thanasides,Tampa,1,13700.0
+Legal,Berry Appleman & Leiden,Atlanta,1,13686.0
+Legal,Epstein Becker & Green,Boston,1,13655.0
+Legal,Bremer Whyte Brown & O'meara,Los Angeles,1,13646.0
+Legal,Stinson,Tampa,1,13629.0
+Legal,Withers Bergman,San Diego,1,13550.0
+Legal,Wilson Sonsini,Manhattan,1,13535.0
+Legal,Randall Coffee Humphrey,Orange County,1,13495.0
+Legal,Greenberg Traurig LLP,Philadelphia,1,13477.0
+Legal,Pryor Cashman,Los Angeles,1,13454.0
+Legal,Davytan Law Firm,Los Angeles,1,13446.0
+Legal,Slevin & Hart Pc,Washington D.C.,1,13444.0
+Legal,Miller Shakman,Chicago,1,13424.0
+Legal,Clarick Gueron Reisbaum,Manhattan,1,13394.0
+Legal,Shearman & Sterling,South Bay/San Jose,1,13386.0
+Legal,Squire Patton Boggs,South Florida,1,13384.0
+Legal,Sinclair Prosser Gasior,Baltimore,1,13331.0
+Legal,Chaves & Perlowitz,Manhattan,1,13310.0
+Legal,Akerman,Los Angeles,1,13304.0
+Legal,Lewis Brisbois Bisgaard & Smith,Boston,1,13300.0
+Legal,Winter Capriola Zenner,Atlanta,1,13146.0
+Legal,Haynes And Boone,Denver,1,13125.0
+Legal,Dewey Pegno & Kramarsky,Manhattan,1,13104.0
+Legal,Morelli Law Firm,Manhattan,1,13104.0
+Legal,"Liakas Law, Pc",Manhattan,1,13100.0
+Legal,Brooks Kushman Pc,Detroit,1,13000.0
+Legal,Capell Barnett Matalon & Schoenfeld,Manhattan,1,13000.0
+Legal,"Heyl, Royster, Voelker & Allen",Chicago,1,13000.0
+Legal,Quinn Emanuel Urquhart & Sullivan,Houston,1,12947.0
+Legal,Watson Farley & Williams,Manhattan,1,12919.0
+Legal,Winston & Strawn,Houston,1,12916.0
+Legal,Neufeld Scheck Brustin Hoffmann & Freudenberger,Manhattan,1,12914.0
+Legal,COLSON HICKS EIDSON  P.A,South Florida,1,12786.0
+Legal,Shapiro Arato Bach,Manhattan,1,12750.0
+Legal,Weinberg Wheeler Hudgins Gunn & Dial,Houston,1,12708.0
+Legal,Davtyan Law Firm,Los Angeles,1,12658.0
+Legal,Mckool Smith,Washington D.C.,1,12645.0
+Legal,Desmarais,Washington D.C.,1,12642.0
+Legal,Kagan Lubic Lepper Finkelstein & Gold,Manhattan,1,12641.0
+Legal,Law Office Of Jeffrey M Leving,Chicago,1,12629.0
+Legal,Douglas & London,Manhattan,1,12593.0
+Legal,Klein Hornig,Washington D.C.,1,12557.0
+Legal,Thurswell Law,Detroit,1,12548.0
+Legal,Nicoletti Spinner Ryan Gulino Pinter,Manhattan,1,12497.0
+Legal,"Mcdonough, Bolyard, Peck",Northern Virginia,1,12455.0
+Legal,Blank Rome,Chicago,1,12413.0
+Legal,Frazier & Deeter,Tampa,1,12413.0
+Legal,Birch Steward Kolasch & Birch,Northern Virginia,1,12325.0
+Legal,Deluca Levine,Philadelphia,1,12321.0
+Legal,Pem Law,Northern New Jersey,1,12269.0
+Legal,Jackson Lewis,Raleigh/Durham,1,12250.0
+Legal,Duane Morris,Austin,1,12162.0
+Legal,Keller Postman,Washington D.C.,1,12156.0
+Legal,Bush Graziano Rice & Platter,Tampa,1,12136.0
+Legal,"Fragomen, Del Rey, Bernsen & Loewy",South Florida,1,12088.0
+Legal,Secretariat Advisors,Houston,1,12084.0
+Legal,Cole Schotz,Philadelphia,1,12052.0
+Legal,Sherman & Howard,Denver,1,12049.0
+Legal,Bickerstaff Heath Delgado Acosta,Austin,1,12043.0
+Legal,Ladas & Perry,Manhattan,1,12007.0
+Legal,Mcgivney Kluger Clark & Intoccia,Northern New Jersey,1,12000.0
+Legal,Schwartz Sladkus,Manhattan,1,11910.0
+Legal,Kaplan Fox & Kilsheimer,Manhattan,1,11860.0
+Legal,Bertone Piccini,Northern New Jersey,1,11850.0
+Legal,Offit Kurman,Baltimore,1,11816.0
+Legal,Haynes And Boone,San Francisco,1,11809.0
+Legal,Lyons & Simmons,Dallas/Ft Worth,1,11800.0
+Legal,Honigman,Washington D.C.,1,11759.0
+Legal,"Coxe, Curry, & Associates",Atlanta,1,11719.0
+Legal,The Weathington Firm,Atlanta,1,11699.0
+Legal,Armstrong Teasdale,South Florida,1,11626.0
+Legal,Snell & Wilmer,Washington D.C.,1,11593.0
+Legal,Porter Wright Morris & Arthur,Tampa,1,11580.0
+Legal,Haley Guiliano,Manhattan,1,11535.0
+Legal,Armstrong Teasdale,Washington D.C.,1,11494.0
+Legal,Oles & Morrison,Seattle,1,11481.0
+Legal,Casarino Christman Shalk Ransom & Doss,Philadelphia,1,11463.0
+Legal,Mcdermott Will & Emery,Philadelphia,1,11463.0
+Legal,Cassidy Levy Kent,Washington D.C.,1,11449.0
+Legal,Morgan & Morgan,Washington D.C.,1,11414.0
+Legal,Ratnerprestia,Washington D.C.,1,11353.0
+Legal,Mcnicholas & Mcnicholas,Los Angeles,1,11313.0
+Legal,"Birch, Stewart, Kolasch, & Birch",Northern Virginia,1,11279.0
+Legal,JAMS,Detroit,1,11275.0
+Legal,Allen & Overy,Los Angeles,1,11271.0
+Legal,Sbsb Law,Chicago,1,11201.0
+Legal,Goodman Acker Pc,Detroit,1,11190.0
+Legal,Thompson Coburn,Dallas/Ft Worth,1,11170.0
+Legal,Katz Marshall & Banks,Washington D.C.,1,11139.0
+Legal,Shane Smith Law,Charlotte,1,11118.0
+Legal,Schoeman Marsh & Updike,Manhattan,1,11095.0
+Legal,Amster Rothstein & Ebenstein,Manhattan,1,11084.0
+Legal,Center For Law & Consulting,Northern Virginia,1,11065.0
+Legal,Beveridge & Diamond Pc,Manhattan,1,11054.0
+Legal,Seward & Kissel,Washington D.C.,1,11040.0
+Legal,"Sanchez-Medina, Gonzalez, Quesada, Lage, Crespo, G",South Florida,1,11000.0
+Legal,"Withumsmith+Brown, Pc",Northern Virginia,1,10992.0
+Legal,Paduano & Weintraub,Manhattan,1,10942.0
+Legal,Ice Miller,Baltimore,1,10939.0
+Legal,The Warren Group,Manhattan,1,10934.0
+Legal,Chapman And Cutler,Charlotte,1,10932.0
+Legal,Cornelius & Collins,Nashville,1,10866.0
+Legal,Womble Bond Dickinson,San Francisco,1,10861.0
+Legal,Herman Law,South Florida,1,10859.0
+Legal,Butler Snow,Atlanta,1,10852.0
+Legal,Kazmarek Mowrey Cloud Laseter,Atlanta,1,10834.0
+Legal,Spencer Fane,Washington D.C.,1,10758.0
+Legal,Clausen Miller,Manhattan,1,10733.0
+Legal,Ay Strauss,Northern New Jersey,1,10728.0
+Legal,Berry Appleman And Leiden,Chicago,1,10706.0
+Legal,"Armstrong, Donohue, Ceppos, Vaughan & Rhoades",Southern Maryland,1,10692.0
+Legal,Miller Johnson Attorneys,Detroit,1,10680.0
+Legal,Lozano Smith,Los Angeles,1,10637.0
+Legal,Kudman Trachten Aloe Posner,Manhattan,1,10593.0
+Legal,Freshfields,Raleigh/Durham,1,10572.0
+Legal,Stern + Kilcullen,Northern New Jersey,1,10544.0
+Legal,Merchant & Gould,Northern Virginia,1,10520.0
+Legal,Bowman And Brooke,South Bay/San Jose,1,10496.0
+Legal,"Davis, Pickren, Seydel & Sneed",Atlanta,1,10484.0
+Legal,Fisher & Phillips,Dallas/Ft Worth,1,10447.0
+Legal,Babst Calland Attorneys At Law,Washington D.C.,1,10400.0
+Legal,Kimley-Horn & Associates,Northern Virginia,1,10360.0
+Legal,"Furey, Doolan And Abell",Southern Maryland,1,10322.0
+Legal,Zuckerman Spader,Manhattan,1,10320.0
+Legal,Berkowitz Pollack Brant,South Florida,1,10315.0
+Legal,"Bettenberg, Maguire & Associates",Denver,1,10300.0
+Legal,Pacific Legal Foundation,Northern Virginia,1,10265.0
+Legal,Mololamken,Chicago,1,10249.0
+Legal,Greenspoon Marder,Northern New Jersey,1,10233.0
+Legal,Epstein Becker & Green,Nashville,1,10152.0
+Legal,Jenkins & Kamin,Houston,1,10128.0
+Legal,Maron Marvel Bradley Anderson & Tardy,Chicago,1,10121.0
+Legal,Fisher & Phillips,Tampa,1,10108.0
+Legal,Malman Law,Chicago,1,10080.0
+Legal,Kutak Rock,Washington D.C.,1,10077.0
+Legal,Legal Aid Justice Center,Northern Virginia,1,10055.0
+Legal,Dean & Fulkerson,Detroit,1,10049.0
+Legal,Gross Mendelsohn & Associates,Northern Virginia,1,10037.0
+Legal,"Smith, Gildea & Schmidt",Baltimore,1,10027.0
+Legal,Conklin Benham Pc,Detroit,1,10000.0
+Legal,Husch Blackwell,Boston,1,10000.0
+Legal,Judicial Arbiter Group,Denver,1,10000.0
+Legal,Sacks And Sacks,Manhattan,1,10000.0
+Legal,Warner Norcross + Judd,Detroit,1,10000.0
+Tech,Bloomberg L.p,Manhattan,1,946815.0
+Tech,Bloomberg,Manhattan,1,924876.0
+Tech,Openai,San Francisco,2,801600.0
+Tech,Bytedance,South Bay/San Jose,2,797912.0
+Tech,IBM,Raleigh/Durham,1,774000.0
+Tech,Snowflake Computing,South Bay/San Jose,3,772976.0
+Tech,IBM,Austin,3,690093.0
+Tech,Fox,Manhattan,1,666000.0
+Tech,Apple,South Bay/San Jose,5,631934.0
+Tech,News,Manhattan,1,486400.0
+Tech,Amazon,South Bay/San Jose,3,471777.0
+Tech,Datadog,Manhattan,3,466573.0
+Tech,Apple,Manhattan,2,457410.0
+Tech,Snap,Los Angeles,4,457227.0
+Tech,Advanced Micro Devices (Amd),Austin,4,444000.0
+Tech,Intersystems,Boston,1,420000.0
+Tech,Samsung,Northern New Jersey,2,378988.0
+Tech,The Pokémon,Seattle,1,374286.0
+Tech,Nokia Bell Labs,Northern New Jersey,1,360000.0
+Tech,Google,Manhattan,2,359114.0
+Tech,Bytedance,Seattle,3,353627.0
+Tech,Carvana,Phoenix,2,350219.0
+Tech,AT&T,Atlanta,3,349929.0
+Tech,Amazon,Northern Virginia,2,348000.0
+Tech,IBM,Manhattan,1,328000.0
+Tech,Pure Storage,South Bay/San Jose,2,327970.0
+Tech,Snowflake,Seattle,1,325000.0
+Tech,Amazon,Manhattan,2,299657.0
+Tech,AT&T,Northern New Jersey,3,299000.0
+Tech,Servicenow,San Diego,4,298819.0
+Tech,The Washington Post,Washington D.C.,1,297176.0
+Tech,Google,San Francisco,1,295330.0
+Tech,Zebra Technologies,Chicago Suburbs,1,283000.0
+Tech,Universal Music Group,Los Angeles,2,261222.0
+Tech,Spectrum,Denver,1,257000.0
+Tech,Airbnb,San Francisco,1,250903.0
+Tech,Verizon,Manhattan,2,248188.0
+Tech,Alarm.com,Northern Virginia,1,246411.0
+Tech,Amazon,Dallas/Ft Worth,1,241618.0
+Tech,Cisco Meraki,San Francisco,1,234537.0
+Tech,Anthropic,San Francisco,1,230325.0
+Tech,Katz Media Group,Manhattan,1,227201.0
+Tech,Sony Pictures Animation,Los Angeles,1,225239.0
+Tech,T-Mobile,Northern Virginia,1,220750.0
+Tech,Nutanix,South Bay/San Jose,1,215857.0
+Tech,Apple,San Diego,3,212372.0
+Tech,Meta,Seattle,1,208221.0
+Tech,Texas Instruments,South Bay/San Jose,1,205774.0
+Tech,Ramp,Manhattan,2,198000.0
+Tech,Google,Orange County,2,196238.0
+Tech,Apple,Seattle,1,192703.0
+Tech,Lionsgate Entertainment,Los Angeles,1,192584.0
+Tech,Astera Labs,South Bay/San Jose,3,187388.0
+Tech,CBS,Manhattan,1,186882.0
+Tech,Westat,Southern Maryland,1,182040.0
+Tech,Systems & Technology Research,Boston,1,180000.0
+Tech,Arista Networks,South Bay/San Jose,2,179846.0
+Tech,Scale Ai,San Francisco,1,178234.0
+Tech,Medidata Solutions,Manhattan,1,176540.0
+Tech,Apple,Orange County,2,170954.0
+Tech,Tiktok,South Bay/San Jose,1,162557.0
+Tech,The Trade Desk,Manhattan,1,157847.0
+Tech,Workhuman,Boston,1,154000.0
+Tech,Lionsgate,Los Angeles,1,153210.0
+Tech,Google,Los Angeles,2,150766.0
+Tech,Paypal,Austin,3,150341.0
+Tech,Oracle,Nashville,2,150064.0
+Tech,Tiktok,Austin,1,149346.0
+Tech,Adyen,San Francisco,1,148146.0
+Tech,Amazon,Seattle,1,147812.0
+Tech,Stubhub,Manhattan,2,147133.0
+Tech,Thomson Reuters,Manhattan,2,146067.0
+Tech,Stripe,Manhattan,1,145985.0
+Tech,Raytheon,Los Angeles,1,144709.0
+Tech,Linkedin,Manhattan,1,143778.0
+Tech,Tiktok,Nashville,1,143610.0
+Tech,Bytedance,Los Angeles,2,143251.0
+Tech,Palantir,Manhattan,1,140345.0
+Tech,Anduril,Atlanta,1,140000.0
+Tech,Undisclosed,Raleigh/Durham,2,139228.0
+Tech,Citrix,South Florida,1,136506.0
+Tech,Fujitsu America,South Bay/San Jose,1,134218.0
+Tech,Clearlink,Salt Lake City,1,134014.0
+Tech,Collectors Universe,Northern New Jersey,1,130419.0
+Tech,Amazon,Northern New Jersey,1,129259.0
+Tech,Cvent,Northern Virginia,1,128757.0
+Tech,Robinhood,South Bay/San Jose,1,128743.0
+Tech,Omnissa,Atlanta,2,127390.0
+Tech,Cricut,Salt Lake City,1,127012.0
+Tech,Lytx,San Diego,2,126003.0
+Tech,Penske Media,Los Angeles,1,125000.0
+Tech,Ripple,San Francisco,1,124547.0
+Tech,Rippling,San Francisco,1,123320.0
+Tech,Fiserv,Northern New Jersey,1,123000.0
+Tech,Cisco Systems,Boston,1,121006.0
+Tech,Cirrus Logic,Austin,1,120934.0
+Tech,Yahoo,South Bay/San Jose,1,119502.0
+Tech,Bet365,Denver,1,118921.0
+Tech,Parsons,Northern Virginia,2,117559.0
+Tech,Atmosphere,Austin,1,114413.0
+Tech,Fiserv,Manhattan,2,114324.0
+Tech,Wipro Technologies,Tampa,1,113000.0
+Tech,Workday,Atlanta,1,112899.0
+Tech,Grammarly,San Francisco,2,110864.0
+Tech,Monday,Manhattan,1,109507.0
+Tech,Extreme Networks,Raleigh/Durham,2,109060.0
+Tech,Google,San Diego,1,105740.0
+Tech,Riot Games,Los Angeles,2,104910.0
+Tech,Notion,San Francisco,1,104123.0
+Tech,Toast,Boston,1,102000.0
+Tech,ROKT,Manhattan,2,101548.0
+Tech,Zoominfo,Boston,1,101000.0
+Tech,Starz,Denver,1,100119.0
+Tech,Maxar Technologies,Northern Virginia,1,99659.0
+Tech,Athenahealth,Boston,1,99537.0
+Tech,T-Mobile South,Atlanta,1,98526.0
+Tech,Figma,San Francisco,1,97606.0
+Tech,Onsemi,Dallas/Ft Worth,1,97496.0
+Tech,Verizon,South Bay/San Jose,2,97244.0
+Tech,Ibotta,Denver,1,97000.0
+Tech,Adyen,Chicago,1,96715.0
+Tech,Relativity,Chicago,1,96594.0
+Tech,Microsoft,Baltimore,1,96000.0
+Tech,Ezee Fiber,Houston,1,94179.0
+Tech,Apple,Los Angeles,1,93949.0
+Tech,Qualcomm,Austin,1,93200.0
+Tech,Autodesk,San Francisco,1,92820.0
+Tech,Braze,Manhattan,1,92306.0
+Tech,Costar Group,San Diego,2,91412.0
+Tech,Broadcom,San Diego,1,90610.0
+Tech,Argus Media,Houston,2,90216.0
+Tech,Open Ai,Manhattan,1,90102.0
+Tech,Evolv Technology,Boston,1,90000.0
+Tech,Grubhub,Chicago,1,90000.0
+Tech,Renesas Electronics America,Raleigh/Durham,1,89999.0
+Tech,Penske Media Group,Manhattan,1,89975.0
+Tech,Legendary Entertainment,Los Angeles,1,89749.0
+Tech,Rippling,Manhattan,2,89316.0
+Tech,Blackline Systems,Los Angeles,1,88926.0
+Tech,T-Mobile,Seattle,1,87273.0
+Tech,Remitly,Seattle,1,86519.0
+Tech,Broadcom,South Bay/San Jose,1,85420.0
+Tech,Wieden + Kennedy,Manhattan,1,85125.0
+Tech,Alkami Technology,Dallas/Ft Worth,1,83939.0
+Tech,Samsung,San Diego,1,83800.0
+Tech,Uipath,Seattle,2,83797.0
+Tech,Qwick Media,Phoenix,1,83791.0
+Tech,Apple,Austin,1,83481.0
+Tech,Charter Communications,Tampa,1,83200.0
+Tech,Asurion Tech Repair & Solutions,Northern Virginia,1,82660.0
+Tech,Boomi,Philadelphia,2,82600.0
+Tech,Sigma Computing,San Francisco,1,82597.0
+Tech,Costar Group,Atlanta,1,82131.0
+Tech,Blue River Technology,South Bay/San Jose,1,81800.0
+Tech,Dassault Systemes,Detroit,2,81178.0
+Tech,"Goodby, Silverstein & Partners",San Francisco,1,81065.0
+Tech,ADP,Atlanta,1,80793.0
+Tech,Rockstar Games,Manhattan,2,80353.0
+Tech,Boston Dynamics,Boston,1,80100.0
+Tech,Sony,South Bay/San Jose,1,79874.0
+Tech,Halvik,Southern Maryland,1,78215.0
+Tech,Idirect Technologies,Northern Virginia,1,78031.0
+Tech,Waymo,San Francisco,1,78000.0
+Tech,Chainalysis,Manhattan,1,77608.0
+Tech,Global Relay,Manhattan,1,76984.0
+Tech,Lessen,Chicago,1,76932.0
+Tech,Tokyo Electron,Austin,1,76916.0
+Tech,Snapchat,Seattle,1,76847.0
+Tech,20th Century Studios,Los Angeles,1,76641.0
+Tech,Twentieth Television,Los Angeles,1,76641.0
+Tech,Notion,Manhattan,2,76589.0
+Tech,Figma,Manhattan,2,76500.0
+Tech,Team One,Los Angeles,1,76230.0
+Tech,Axtria,Northern New Jersey,2,75727.0
+Tech,Celonis,Manhattan,1,75538.0
+Tech,Databricks,San Francisco,1,75000.0
+Tech,Omnissa,South Bay/San Jose,1,74691.0
+Tech,Vmware,Seattle,1,74602.0
+Tech,The Trade Desk,Los Angeles,1,74502.0
+Tech,IBM,Northern Virginia,3,74106.0
+Tech,Havas,Boston,1,74000.0
+Tech,Onetrust,Atlanta,1,73533.0
+Tech,Hiper Global,Boston,1,72500.0
+Tech,Goertek,South Bay/San Jose,2,72271.0
+Tech,Current,Manhattan,1,71692.0
+Tech,Asana,San Francisco,1,70770.0
+Tech,Basis Technologies,Chicago,1,70107.0
+Tech,Kymeta,Seattle,2,69750.0
+Tech,Fab Factory Studios,Los Angeles,1,68834.0
+Tech,Workday,Salt Lake City,1,68559.0
+Tech,Verizon,San Diego,1,68326.0
+Tech,Lumen Technologies,Manhattan,1,68304.0
+Tech,NBC,Chicago,1,68000.0
+Tech,Nexstar Media Group,Manhattan,1,68000.0
+Tech,Lumen Technologies,Los Angeles,1,67632.0
+Tech,Coinbase,Manhattan,1,67208.0
+Tech,Fifth Season,Los Angeles,1,67000.0
+Tech,The Switch,Los Angeles,1,66712.0
+Tech,Comcast,Baltimore,1,66000.0
+Tech,AT&T,Nashville,1,65985.0
+Tech,Outfront Media,Manhattan,1,65816.0
+Tech,Move.com,Phoenix,1,65655.0
+Tech,Unisys,Philadelphia,1,64390.0
+Tech,Expedition Technology,Northern Virginia,1,64000.0
+Tech,Microsoft,Chicago,1,63888.0
+Tech,Techwish,Northern Virginia,1,62750.0
+Tech,Advanced Micro Devices,South Bay/San Jose,1,62500.0
+Tech,Relay,Raleigh/Durham,2,62338.0
+Tech,Guided Insurance Solutions,Charlotte,1,62123.0
+Tech,Uber,South Bay/San Jose,2,61977.0
+Tech,Siemens,South Bay/San Jose,1,61209.0
+Tech,Appian,Northern Virginia,1,61000.0
+Tech,Msg Networks,Manhattan,1,60976.0
+Tech,Buzzfeed,Los Angeles,1,60576.0
+Tech,Volume Integration,Northern Virginia,1,60233.0
+Tech,Broadcom,Boston,1,60000.0
+Tech,Company 3,Los Angeles,1,59646.0
+Tech,Udemy,San Francisco,1,59207.0
+Tech,Dish Network,Phoenix,1,58697.0
+Tech,Palo Alto Networks,Northern Virginia,1,58004.0
+Tech,Probably Monsters,Seattle,1,57911.0
+Tech,Github,San Francisco,1,57120.0
+Tech,Hive Ai,San Francisco,1,57117.0
+Tech,Crestron Electronics,Dallas/Ft Worth,1,56400.0
+Tech,Eplus Technology,Northern Virginia,1,55880.0
+Tech,ASML,San Diego,1,55227.0
+Tech,Digitas,Philadelphia,1,55000.0
+Tech,Yahoo,Northern Virginia,1,54948.0
+Tech,Cogent Communications,Northern Virginia,1,54803.0
+Tech,Cisco,San Francisco,1,54502.0
+Tech,Google,Northern Virginia,1,54114.0
+Tech,Abrigo,Raleigh/Durham,2,53870.0
+Tech,Edgeconnex,Northern Virginia,2,53628.0
+Tech,Ericsson,South Bay/San Jose,1,53548.0
+Tech,Intuit,Los Angeles,1,53414.0
+Tech,MRC,Los Angeles,2,53356.0
+Tech,Zelis,Northern New Jersey,1,53295.0
+Tech,Mad Mobile,Tampa,1,53272.0
+Tech,Robotlab,Dallas/Ft Worth,2,53137.0
+Tech,Kemet,South Florida,1,53137.0
+Tech,Pokemon,Seattle,1,53109.0
+Tech,AT&T,Tampa,1,53072.0
+Tech,Cars.com,Chicago,1,52750.0
+Tech,AT&T,Washington D.C.,2,52357.0
+Tech,Zip,San Francisco,2,52276.0
+Tech,Sdi Media,Los Angeles,1,52271.0
+Tech,Smartbear Software,Boston,1,52000.0
+Tech,Upgrade,San Francisco,1,52000.0
+Tech,IBM,Washington D.C.,1,51990.0
+Tech,Tech Data,Phoenix,1,51217.0
+Tech,The Trade Desk,Chicago,1,51148.0
+Tech,Jurybox,Manhattan,1,51032.0
+Tech,Pax8,Denver,1,50930.0
+Tech,CBIZ,Philadelphia,1,50850.0
+Tech,Mgm Studios,Manhattan,1,50462.0
+Tech,Open Text,Southern Maryland,1,50375.0
+Tech,Restor3d,Raleigh/Durham,1,50225.0
+Tech,Murata Electronics North America,Atlanta,1,50171.0
+Tech,Conductor,Manhattan,1,50017.0
+Tech,Innova Solutions,Atlanta,1,50010.0
+Tech,American Tower,Raleigh/Durham,1,50000.0
+Tech,Bloomberg,Washington D.C.,1,50000.0
+Tech,Trenton Systems,Atlanta,1,50000.0
+Tech,Service Now,Manhattan,1,49652.0
+Tech,C-SPAN,Washington D.C.,1,49586.0
+Tech,Coresite,Denver,1,49518.0
+Tech,Gartner,Northern Virginia,1,49130.0
+Tech,Strava,San Francisco,1,49062.0
+Tech,Cisco,Northern New Jersey,1,48888.0
+Tech,Reddit,San Francisco,1,47872.0
+Tech,Procore,Austin,2,47650.0
+Tech,Nth Cycle,Boston,1,47578.0
+Tech,Amazon,Denver,1,47427.0
+Tech,Indie Semiconductor,South Bay/San Jose,2,47344.0
+Tech,Pinterest,Chicago,2,47238.0
+Tech,Clear Channel,Manhattan,1,47212.0
+Tech,The Trade Desk,Seattle,1,47126.0
+Tech,The Orchard,Manhattan,1,46850.0
+Tech,Siemens Digital Industries Software,Detroit,1,46564.0
+Tech,Forbes,Northern New Jersey,1,46360.0
+Tech,GMMB,Washington D.C.,1,46340.0
+Tech,DISCO,Austin,1,46284.0
+Tech,Zocdoc,Manhattan,1,46076.0
+Tech,New Wave Entertainment,Los Angeles,1,45936.0
+Tech,Bonfire Studios,Orange County,1,45920.0
+Tech,Athenahealth,Atlanta,1,45652.0
+Tech,Databricks,South Bay/San Jose,1,45240.0
+Tech,Qliktech,Philadelphia,1,45087.0
+Tech,Stripe,Chicago,1,45009.0
+Tech,Meridian,Atlanta,1,45000.0
+Tech,Univision,Northern New Jersey,1,45000.0
+Tech,Wasserman Music,Manhattan,1,45000.0
+Tech,Sony,South Florida,1,44742.0
+Tech,Amc Networks,Los Angeles,1,44649.0
+Tech,Asana,Manhattan,1,44098.0
+Tech,Acorns,Orange County,1,43900.0
+Tech,Netskope,South Bay/San Jose,1,43388.0
+Tech,Samsung,Orange County,1,43306.0
+Tech,Airbnb,Seattle,1,43000.0
+Tech,Mccarthy,Dallas/Ft Worth,1,42965.0
+Tech,Splunk,Seattle,1,42876.0
+Tech,Spacelight,Seattle,1,42805.0
+Tech,Rapid7,Tampa,1,42753.0
+Tech,Vectorworks,Baltimore,1,42696.0
+Tech,Hcl Tech,Raleigh/Durham,1,42694.0
+Tech,Siemens Digital Industries Software,Atlanta,1,42690.0
+Tech,Publicis North America,Seattle,1,42685.0
+Tech,IBM,Houston,1,42627.0
+Tech,Incomm,Atlanta,1,42311.0
+Tech,U.s. South Communications,Atlanta,1,42311.0
+Tech,Dailymail,Manhattan,1,42232.0
+Tech,Intuit,Manhattan,1,42232.0
+Tech,Audacy,Los Angeles,1,42229.0
+Tech,Tricentis,Austin,1,42019.0
+Tech,Shield Ai,Northern Virginia,1,42000.0
+Tech,Spotter,Los Angeles,1,42000.0
+Tech,Hayden Ai,San Francisco,1,41976.0
+Tech,Lattice,Manhattan,1,41937.0
+Tech,M. Shanken,Manhattan,1,41918.0
+Tech,Code Climate,Manhattan,1,41878.0
+Tech,Zoro,Chicago,1,41875.0
+Tech,Nagarro,Manhattan,1,41854.0
+Tech,The Messenger,Manhattan,1,41854.0
+Tech,Empyrean Benefit Solutions,Houston,1,41667.0
+Tech,Patreon,San Francisco,1,41403.0
+Tech,Zendesk,San Francisco,1,41379.0
+Tech,Apple,South Florida,1,41332.0
+Tech,Magic Leap,South Bay/San Jose,1,41280.0
+Tech,Rivos,South Bay/San Jose,1,41252.0
+Tech,Sierra,San Francisco,1,41104.0
+Tech,Logrhythm,Denver,1,41063.0
+Tech,Redhat,Boston,1,41000.0
+Tech,Hcl Tech,Northern New Jersey,1,40732.0
+Tech,Navan,Manhattan,1,40650.0
+Tech,Accertify,Chicago Suburbs,1,40451.0
+Tech,Pinterest,Manhattan,1,40264.0
+Tech,Cognizant,Austin,1,40100.0
+Tech,K2 Integrity,Manhattan,1,39968.0
+Tech,Nbc Sports Bay Area,San Francisco,1,39915.0
+Tech,AT&T,Northern Virginia,2,39836.0
+Tech,Coinbase,South Bay/San Jose,1,39834.0
+Tech,Stack Infrastructure,Denver,1,39608.0
+Tech,Admarketplace,Manhattan,1,39253.0
+Tech,Barstool Sports,Chicago,1,39251.0
+Tech,Context Labs,Boston,1,39004.0
+Tech,Smartrent,Phoenix,1,38820.0
+Tech,Hartbeat,Los Angeles,1,38687.0
+Tech,Snapchat,Austin,1,38138.0
+Tech,Instructure,Salt Lake City,1,38063.0
+Tech,Sprinklr,Manhattan,2,38003.0
+Tech,Snap,Chicago,1,38000.0
+Tech,Snap,San Francisco,1,37675.0
+Tech,Entravision Communications,Los Angeles,1,37506.0
+Tech,Tempus Labs,Chicago,1,37228.0
+Tech,Cheil Usa,Manhattan,1,37191.0
+Tech,T-Mobile,Washington D.C.,2,37133.0
+Tech,Reveneer,South Florida,2,37051.0
+Tech,Airtable,San Francisco,1,37014.0
+Tech,Ipg Mediabrands,Los Angeles,1,36781.0
+Tech,The Philadelphia Inquirer,Philadelphia,1,36744.0
+Tech,AT&T,San Diego,1,36648.0
+Tech,Navan,San Francisco,1,36467.0
+Tech,Intuit,San Francisco,1,36427.0
+Tech,Dun & Bradstreet,Austin,1,36248.0
+Tech,Alma,South Florida,2,36228.0
+Tech,Sega,Los Angeles,1,36164.0
+Tech,Ionq,Seattle,1,36033.0
+Tech,Federated Wireless,Northern Virginia,1,36000.0
+Tech,Motor Information Systems,Detroit,1,36000.0
+Tech,Samsung,Manhattan,1,36000.0
+Tech,VTS,Chicago,1,35914.0
+Tech,Adept Ai,San Francisco,1,35834.0
+Tech,Bbc Studios,Manhattan,1,35753.0
+Tech,Formosa Group,Los Angeles,1,35707.0
+Tech,Filevine,Salt Lake City,1,35610.0
+Tech,Shopify,Manhattan,1,35541.0
+Tech,Yahoo,San Francisco,1,35385.0
+Tech,Truveta,Seattle,1,35273.0
+Tech,Augment Computing,South Bay/San Jose,1,35067.0
+Tech,Automatic Data Processing (Adp),Manhattan,1,35000.0
+Tech,Cash App,Philadelphia,1,35000.0
+Tech,Dynatrace,Detroit,1,35000.0
+Tech,Mativ,Atlanta,1,35000.0
+Tech,Nexhealth,Salt Lake City,1,35000.0
+Tech,Panavision,Manhattan,1,34875.0
+Tech,Cosm,Los Angeles,1,34777.0
+Tech,Paragonix,Boston,1,34623.0
+Tech,Rampart Communications,Baltimore,1,34400.0
+Tech,TMZ,Los Angeles,1,34336.0
+Tech,Navan,Austin,1,34116.0
+Tech,Sasr Workforce Solutions,Raleigh/Durham,1,34115.0
+Tech,Harvey Ai,Manhattan,2,34100.0
+Tech,Costar Group,Nashville,1,34074.0
+Tech,Best Value Technology,Northern Virginia,1,34041.0
+Tech,David & Goliath,Los Angeles,1,34000.0
+Tech,Octagon Worldwide,Northern Virginia,1,34000.0
+Tech,Ihs Global,Detroit,1,33786.0
+Tech,Avalara,Seattle,1,33754.0
+Tech,Prosek Partners,Manhattan,1,33724.0
+Tech,Hireology,Chicago,1,33000.0
+Tech,Lightbeam Health Solutions,Dallas/Ft Worth,1,33000.0
+Tech,Spothero,Chicago,1,32930.0
+Tech,Outreach,Atlanta,1,32927.0
+Tech,Calix,South Bay/San Jose,1,32496.0
+Tech,Eightfold Ai,South Bay/San Jose,1,32492.0
+Tech,First Citizens Bank,South Bay/San Jose,1,32492.0
+Tech,Modern Technology Solutions,Northern Virginia,1,32481.0
+Tech,Jaggaer,Raleigh/Durham,2,32463.0
+Tech,Samsung,Dallas/Ft Worth,1,32420.0
+Tech,IBM,Chicago,1,32335.0
+Tech,Nokia,Seattle,1,32173.0
+Tech,Skyx Platforms,South Florida,1,32172.0
+Tech,Cytonome,Boston,1,32000.0
+Tech,Numerix,Manhattan,1,31971.0
+Tech,Garage Team Mazda,Orange County,1,31807.0
+Tech,Sega,Orange County,1,31742.0
+Tech,Barracuda Networks,Detroit,1,31728.0
+Tech,OPSWAT,Tampa,1,31660.0
+Tech,Quantcast,San Francisco,1,31611.0
+Tech,Strider Technologies,Salt Lake City,1,31441.0
+Tech,Eurovision Americas,Washington D.C.,1,31392.0
+Tech,Marvell Technology,Los Angeles,1,31157.0
+Tech,Worldwide Technologies,Manhattan,1,31144.0
+Tech,Coreweave,Northern New Jersey,1,31000.0
+Tech,Godaddy,Phoenix,1,31000.0
+Tech,Probably Monsters,Dallas/Ft Worth,1,31000.0
+Tech,Splunk,Northern Virginia,1,30929.0
+Tech,Carpenter Technologies,Raleigh/Durham,1,30897.0
+Tech,Prometheus Security Group Global,Austin,1,30884.0
+Tech,Locality,Manhattan,1,30842.0
+Tech,Clickup,San Diego,1,30807.0
+Tech,Trustpilot,Manhattan,1,30737.0
+Tech,Varonis,Manhattan,1,30712.0
+Tech,Krafton,Los Angeles,1,30681.0
+Tech,Stubhub,Los Angeles,1,30681.0
+Tech,Flowcode,Manhattan,1,30668.0
+Tech,Blackbaud,Austin,1,30654.0
+Tech,Tinder,South Bay/San Jose,1,30636.0
+Tech,Impartner,Salt Lake City,1,30454.0
+Tech,Doordash,Seattle,1,30386.0
+Tech,London Alley,Los Angeles,1,30366.0
+Tech,Gabb Wireless,Salt Lake City,1,30344.0
+Tech,Centersquare (Formerly Evoque),Dallas/Ft Worth,1,30342.0
+Tech,Infosys,Seattle,1,30327.0
+Tech,SAP,San Francisco,1,30250.0
+Tech,Pandora,Atlanta,1,30245.0
+Tech,Dynadmic,Manhattan,1,30191.0
+Tech,Cameo,Chicago,2,30179.0
+Tech,Microsoft,South Florida,1,30178.0
+Tech,Quadrature,Manhattan,1,30034.0
+Tech,Accesso,Raleigh/Durham,1,30000.0
+Tech,Catalina Marketing,Tampa,1,30000.0
+Tech,Mindspace,South Florida,1,30000.0
+Tech,Nayya,Manhattan,1,29915.0
+Tech,Birdeye,Dallas/Ft Worth,1,29812.0
+Tech,Veeva Systems,Northern New Jersey,1,29766.0
+Tech,Morning Brew,Manhattan,1,29667.0
+Tech,Dow Jones &,Washington D.C.,1,29561.0
+Tech,Nudge,San Francisco,1,29544.0
+Tech,Dish Network,Manhattan,1,29500.0
+Tech,Publicis,Philadelphia,1,29416.0
+Tech,Drivewealth,Manhattan,1,29269.0
+Tech,Matillion,Denver,1,29181.0
+Tech,Dc Blox,Atlanta,1,29156.0
+Tech,Ofinno Technologies,Northern Virginia,1,29112.0
+Tech,Mci Communication,Atlanta,1,29110.0
+Tech,Vitality Group,Chicago,1,29009.0
+Tech,Softpro,Raleigh/Durham,1,29004.0
+Tech,Astralabs,Austin,2,29000.0
+Tech,Globallogic,South Bay/San Jose,1,28930.0
+Tech,Alphawave Ip Group,South Bay/San Jose,1,28924.0
+Tech,Palo Alto Networks,Manhattan,1,28903.0
+Tech,Banyan,San Francisco,1,28885.0
+Tech,Skyline Technology Solutions,Baltimore,1,28753.0
+Tech,Comcast,Denver,1,28569.0
+Tech,Cognite,Phoenix,1,28332.0
+Tech,Chan Zuckerberg Biohub Chicago,Chicago,1,28200.0
+Tech,Intelerad,Raleigh/Durham,1,28061.0
+Tech,Peraton Technology Services,Northern Virginia,1,28060.0
+Tech,Enfusion Ltd,Chicago,1,28000.0
+Tech,Haymark,Manhattan,1,28000.0
+Tech,Greensight,Boston,2,27900.0
+Tech,Orbcomm,Northern Virginia,1,27829.0
+Tech,Yorktel,Northern New Jersey,1,27822.0
+Tech,Trade Desk,Los Angeles,1,27807.0
+Tech,KANDJI,South Florida,1,27712.0
+Tech,Concord Software Leasing,Phoenix,1,27647.0
+Tech,Peraton Labs,Northern New Jersey,1,27635.0
+Tech,Blizzard,Boston,1,27600.0
+Tech,Versa Networks,South Bay/San Jose,1,27597.0
+Tech,Flexential,Nashville,1,27507.0
+Tech,Internet Tool & Die,Northern Virginia,1,27474.0
+Tech,Brightspeed,Charlotte,1,27443.0
+Tech,Cisco Systems,Austin,1,27386.0
+Tech,Visionist,Baltimore,1,27355.0
+Tech,Flatiron Health,Manhattan,1,27334.0
+Tech,Watershed,Manhattan,1,27334.0
+Tech,Templafy,Manhattan,1,27320.0
+Tech,Bento Box Entertainment,Los Angeles,1,27309.0
+Tech,Easyworkforce Software,South Florida,1,27247.0
+Tech,Sharefile,Raleigh/Durham,1,27210.0
+Tech,Flash Parking,Austin,1,27208.0
+Tech,Armstrong Transport Group,Charlotte,1,27172.0
+Tech,Skyryse,Los Angeles,1,27160.0
+Tech,CDW,Phoenix,1,27135.0
+Tech,Woo You Dating App,Los Angeles,1,27090.0
+Tech,Beasley Broadcast Group,Tampa,1,27055.0
+Tech,Denodo Technologies,Manhattan,2,27051.0
+Tech,Intapp,Manhattan,1,27040.0
+Tech,Hebbia,Manhattan,1,27000.0
+Tech,Envestnet,Denver,1,26943.0
+Tech,Open Technology Solutions,Denver,1,26910.0
+Tech,Walkme,Raleigh/Durham,1,26866.0
+Tech,Celonis,Raleigh/Durham,1,26817.0
+Tech,Comcast,South Florida,1,26780.0
+Tech,Artists Equity,Los Angeles,1,26705.0
+Tech,The Epoch Times Media Group,Orange County,1,26680.0
+Tech,Capco,Manhattan,1,26620.0
+Tech,Rapid7,Austin,1,26607.0
+Tech,Raytheon,Salt Lake City,1,26595.0
+Tech,Red Cell Partners,Northern Virginia,1,26574.0
+Tech,Rapid Scale,Raleigh/Durham,1,26565.0
+Tech,NYDIG,Houston,1,26530.0
+Tech,Conde Nast,Los Angeles,1,26414.0
+Tech,Captivate Networks,Chicago,1,26398.0
+Tech,The Bliss Group,Manhattan,1,26395.0
+Tech,Kaleris,Atlanta,1,26285.0
+Tech,Cgi Technologies & Solutions,Northern Virginia,1,26210.0
+Tech,Highdive Advertising,Chicago,1,26193.0
+Tech,Amdocs,Atlanta,1,26185.0
+Tech,Twitch Interactive,Orange County,1,26079.0
+Tech,Freedom E-Commerce,Seattle,1,26073.0
+Tech,Proofpoint,Salt Lake City,1,26021.0
+Tech,Simeio,Atlanta,1,26003.0
+Tech,Actionnet,Northern Virginia,1,26000.0
+Tech,Panasonic Avionics,Orange County,1,25911.0
+Tech,Age Of Learning,Los Angeles,1,25853.0
+Tech,Trellix,Northern Virginia,1,25810.0
+Tech,Grata,Manhattan,2,25758.0
+Tech,Veeva Systems,Boston,1,25724.0
+Tech,Iron Galaxy Studios,Nashville,1,25694.0
+Tech,Persona Computing,San Francisco,1,25672.0
+Tech,Comedy Central,Los Angeles,1,25670.0
+Tech,Malwarebytes,South Bay/San Jose,1,25666.0
+Tech,Compstak,Manhattan,1,25644.0
+Tech,G3 Technologies,Northern New Jersey,1,25631.0
+Tech,Monday,Denver,1,25618.0
+Tech,Passes,Los Angeles,1,25609.0
+Tech,Qualtrics,Chicago,1,25600.0
+Tech,Koneksa Health,Manhattan,1,25550.0
+Tech,Revel Systems,Atlanta,1,25547.0
+Tech,Sovos,Atlanta,1,25543.0
+Tech,Gamechanger,Manhattan,1,25529.0
+Tech,Eci Software Solutions,Dallas/Ft Worth,1,25468.0
+Tech,Kahua,Atlanta,1,25405.0
+Tech,Sony Interactive Entertainment,Los Angeles,1,25349.0
+Tech,Apple,Nashville,1,25338.0
+Tech,Mediaco Holding,Manhattan,1,25234.0
+Tech,Scope Technologies,Denver,1,25221.0
+Tech,Hitachi Vantara,Dallas/Ft Worth,1,25196.0
+Tech,46 Labs,Dallas/Ft Worth,1,25104.0
+Tech,Cyberpoint,Baltimore,1,25104.0
+Tech,Cohesity,Raleigh/Durham,1,25097.0
+Tech,Dynatrace,Boston,1,25094.0
+Tech,Undisclosed Tenant,Denver,1,25084.0
+Tech,Codeium,South Bay/San Jose,1,25008.0
+Tech,Groupon,Chicago,1,25000.0
+Tech,Redaptive,Denver,1,25000.0
+Tech,Tiktok,Washington D.C.,1,25000.0
+Tech,Snowflake Computing,Manhattan,1,24999.0
+Tech,Vaynermedia,Los Angeles,1,24997.0
+Tech,Dun & Bradstreet,Northern New Jersey,1,24956.0
+Tech,Flexential,Denver,1,24947.0
+Tech,Volley,San Francisco,1,24723.0
+Tech,Tremor Video Dsp,Manhattan,1,24648.0
+Tech,Lyft,Seattle,1,24612.0
+Tech,Themis-Tech,Phoenix,1,24526.0
+Tech,Blind Squirrel Entertainment,Orange County,2,24516.0
+Tech,Spinsys,Northern Virginia,1,24505.0
+Tech,Directv,Manhattan,1,24446.0
+Tech,Practicetek,San Diego,1,24394.0
+Tech,Apn Software Services,Orange County,1,24390.0
+Tech,Absurd Ventures,Los Angeles,1,24280.0
+Tech,Inovalon,Tampa,1,24262.0
+Tech,Computershare,Manhattan,1,24252.0
+Tech,Bloomsbury Publishing,Manhattan,1,24209.0
+Tech,Tanium,Raleigh/Durham,1,24190.0
+Tech,Big Fish Entertainment,Northern New Jersey,1,24179.0
+Tech,Equativ/Dynadmic,Manhattan,1,24156.0
+Tech,Ownbackup,San Diego,1,24123.0
+Tech,Computer Packages,Southern Maryland,1,24068.0
+Tech,Netapp,Northern Virginia,1,24057.0
+Tech,Convergeone,Northern New Jersey,1,24053.0
+Tech,Digital Management,Northern Virginia,1,24038.0
+Tech,Rakuten Americas,Salt Lake City,1,24036.0
+Tech,Wellcom Worldwide,Manhattan,1,24005.0
+Tech,Agentsync,Denver,1,24000.0
+Tech,Gannett,Manhattan,1,24000.0
+Tech,Roku,Chicago,1,24000.0
+Tech,Tegria,Seattle,1,23993.0
+Tech,Sony Music Publishing,Nashville,1,23968.0
+Tech,Active Navigation,Northern Virginia,1,23967.0
+Tech,Workato,South Bay/San Jose,1,23915.0
+Tech,Figure Technologies,Charlotte,1,23854.0
+Tech,Ricoh,Atlanta,1,23783.0
+Tech,Groupm Worldwide,Los Angeles,1,23715.0
+Tech,Enlighten It,Baltimore,1,23707.0
+Tech,Altice Usa,Manhattan,1,23697.0
+Tech,Couchbase,South Bay/San Jose,1,23684.0
+Tech,Hbn Media,Atlanta,1,23660.0
+Tech,Artsy,Manhattan,2,23650.0
+Tech,AEM,Northern Virginia,1,23619.0
+Tech,Experis,Charlotte,1,23610.0
+Tech,Cervello,Boston,2,23538.0
+Tech,Meta,Northern Virginia,1,23509.0
+Tech,Gridware Technologies,San Francisco,2,23493.0
+Tech,Tek Systems,Chicago Suburbs,2,23456.0
+Tech,Procore,Manhattan,1,23404.0
+Tech,Adonis,Manhattan,1,23398.0
+Tech,Drift Net Securities,Chicago,1,23361.0
+Tech,KANDJI,San Francisco,1,23289.0
+Tech,Ushr,Detroit,1,23263.0
+Tech,Airline Tariff Publishing Company (Atpco),Northern Virginia,1,23235.0
+Tech,Groupm,Los Angeles,1,23230.0
+Tech,Cogent Communications,Austin,1,23227.0
+Tech,Cockroach Labs,Austin,1,23184.0
+Tech,Inkind,Austin,1,23127.0
+Tech,CACI,Tampa,1,23122.0
+Tech,Nbcuniversal,Los Angeles,1,23081.0
+Tech,Ziff-David Media,Manhattan,1,23038.0
+Tech,Apple,Washington D.C.,1,23012.0
+Tech,Clay Labs,Manhattan,1,23000.0
+Tech,Soundcloud,Manhattan,1,23000.0
+Tech,Tcw Group,Boston,1,23000.0
+Tech,Eridu Ai,South Bay/San Jose,1,22995.0
+Tech,Pure Storage,Chicago,1,22884.0
+Tech,Jukin Media,Los Angeles,1,22784.0
+Tech,Sap America,Northern Virginia,1,22706.0
+Tech,Pcow,South Bay/San Jose,1,22629.0
+Tech,Marginedge,Northern Virginia,1,22622.0
+Tech,Pinecone Systems,Manhattan,1,22549.0
+Tech,Costar,Manhattan,1,22518.0
+Tech,CSG,Denver,1,22516.0
+Tech,Power Advocate,Boston,1,22500.0
+Tech,Opensea,Manhattan,1,22479.0
+Tech,Hexagon Xalt Solutions,Atlanta,1,22454.0
+Tech,Botify,Manhattan,1,22433.0
+Tech,Serco,Northern Virginia,1,22420.0
+Tech,Cisco,Southern Maryland,1,22363.0
+Tech,Taxbit,Salt Lake City,1,22293.0
+Tech,Roku,Austin,1,22292.0
+Tech,Blackberry,Orange County,1,22267.0
+Tech,Lessen,Phoenix,1,22251.0
+Tech,Material Holdings,Manhattan,2,22240.0
+Tech,Phase 3 Media,Northern New Jersey,1,22224.0
+Tech,Relx Inc (Reed Elsevier),Manhattan,1,22087.0
+Tech,Scaleflux,South Bay/San Jose,1,22048.0
+Tech,Av Ride,Austin,1,22022.0
+Tech,Chernin Group,Los Angeles,1,21994.0
+Tech,Td Securities,San Francisco,1,21975.0
+Tech,Global Strategy Group,Manhattan,1,21974.0
+Tech,Advantage Sales,Orange County,1,21960.0
+Tech,Revela,Detroit,1,21943.0
+Tech,Canopy,Salt Lake City,1,21868.0
+Tech,Robinhood,Washington D.C.,1,21695.0
+Tech,AVI-SPL,Chicago Suburbs,1,21599.0
+Tech,Pinterest,Seattle,1,21520.0
+Tech,Solana Labs,Manhattan,1,21501.0
+Tech,160over90,Los Angeles,1,21450.0
+Tech,Exostar,Northern Virginia,1,21422.0
+Tech,Dydx,Manhattan,1,21400.0
+Tech,Whp Global,Manhattan,1,21399.0
+Tech,Elevated Reach,Austin,1,21357.0
+Tech,First Advantage Corp,Atlanta,1,21350.0
+Tech,Fetch Rewards,Chicago,1,21339.0
+Tech,Aeris Communications,Chicago,1,21331.0
+Tech,Uveye,Northern New Jersey,1,21298.0
+Tech,Salesforce,Seattle,1,21255.0
+Tech,Fujisankei Communications International,Manhattan,1,21222.0
+Tech,Applecart,Manhattan,1,21187.0
+Tech,Picontera,Austin,1,21174.0
+Tech,Aumni,Salt Lake City,1,21148.0
+Tech,Havas Group,Manhattan,1,21139.0
+Tech,Simulmedia,Manhattan,1,21100.0
+Tech,Rcn Telecom Services,Northern New Jersey,1,21087.0
+Tech,Eshare,Boston,1,21000.0
+Tech,Criteo Sa,Manhattan,1,20969.0
+Tech,Patientkeeper,Boston,1,20961.0
+Tech,Pillar 4,Charlotte,1,20933.0
+Tech,Travelclick,Chicago Suburbs,1,20904.0
+Tech,Nerdwallet,Phoenix,1,20879.0
+Tech,Quanta,Raleigh/Durham,1,20853.0
+Tech,T-Mobile,Chicago Suburbs,1,20755.0
+Tech,Statsig,Seattle,1,20696.0
+Tech,Coro Cybersecurity,Chicago,1,20667.0
+Tech,Olympus,San Diego,1,20660.0
+Tech,Envoy,San Francisco,1,20638.0
+Tech,Audacy,San Francisco,1,20597.0
+Tech,Nursa,Salt Lake City,1,20467.0
+Tech,ES3,San Diego,1,20465.0
+Tech,Acumera,Austin,1,20450.0
+Tech,Opendoor Technologies,San Francisco,1,20432.0
+Tech,3e,San Diego,1,20375.0
+Tech,Intersection,Manhattan,1,20363.0
+Tech,Sc Networks,Northern Virginia,1,20316.0
+Tech,Evergreen Trading,Manhattan,1,20309.0
+Tech,Starz/Lionsgate,Manhattan,1,20269.0
+Tech,Launchpad,Philadelphia,1,20252.0
+Tech,Fathom5,Austin,1,20122.0
+Tech,Enpro Industries,Charlotte,1,20100.0
+Tech,Dotdash Meredith,Los Angeles,1,20020.0
+Tech,Certinia,Austin,1,20011.0
+Tech,APFS,Houston,1,20001.0
+Tech,Data443,Raleigh/Durham,1,20000.0
+Tech,Intersystems,Manhattan,1,20000.0
+Tech,Lambda,San Francisco,1,20000.0
+Tech,Progressive Dental Marketing,Tampa,1,20000.0
+Tech,Publicis Groupe,Boston,1,20000.0
+Tech,Reliaquest,Tampa,1,20000.0
+Tech,Epaypolicy,Austin,1,19953.0
+Tech,Tiber Creek Consulting,Northern Virginia,1,19926.0
+Tech,Logicmonitor,Austin,1,19921.0
+Tech,Fujitsu,South Bay/San Jose,1,19920.0
+Tech,Xenon Arc,Seattle,1,19871.0
+Tech,Databricks,Seattle,1,19705.0
+Tech,Auger,Seattle,1,19697.0
+Tech,Ansys,Austin,1,19606.0
+Tech,China Telecom,Northern Virginia,1,19554.0
+Tech,Shift5,Northern Virginia,1,19480.0
+Tech,Techximius,Baltimore,1,19479.0
+Tech,Tyto Athene,Northern Virginia,1,19455.0
+Tech,Axis Communications,Northern Virginia,1,19400.0
+Tech,Elastics Cloud,South Bay/San Jose,1,19361.0
+Tech,Similarweb,Manhattan,1,19335.0
+Tech,Addepar,Salt Lake City,1,19327.0
+Tech,Liveramp,Manhattan,1,19326.0
+Tech,Eliquent Life Sciences,Washington D.C.,1,19278.0
+Tech,AKQA,Washington D.C.,1,19240.0
+Tech,Avaya,Northern Virginia,1,19176.0
+Tech,Mantech,Los Angeles,1,19163.0
+Tech,Mst Solutions,Phoenix,1,19142.0
+Tech,Vorto,Denver,1,19136.0
+Tech,Gtt Communications,Northern Virginia,1,19076.0
+Tech,Hiya,Seattle,1,19064.0
+Tech,Biz2credit,Manhattan,1,19054.0
+Tech,Antithesis Operations,Northern Virginia,1,19051.0
+Tech,WPP,Seattle,1,19000.0
+Tech,Arcade Songs,Manhattan,1,18970.0
+Tech,Rcm Technologies,Manhattan,1,18941.0
+Tech,Employee Navigator,Southern Maryland,1,18909.0
+Tech,Two Six Labs,Northern Virginia,1,18894.0
+Tech,Cognizant,Northern New Jersey,1,18841.0
+Tech,Futurewei Technologies,South Bay/San Jose,1,18805.0
+Tech,Complete Discovery Source,Manhattan,1,18803.0
+Tech,Contexture,Phoenix,1,18779.0
+Tech,Computer Generated Solutions,Tampa,1,18745.0
+Tech,Snap,Austin,1,18739.0
+Tech,Innovid,Manhattan,1,18706.0
+Tech,Bloomberg,San Francisco,1,18658.0
+Tech,Neustar,Manhattan,1,18655.0
+Tech,U.s. News & World Report,Washington D.C.,1,18598.0
+Tech,Worldwide Express,Phoenix,1,18585.0
+Tech,Gd4 Test Services,Austin,1,18514.0
+Tech,ADP,Manhattan,1,18500.0
+Tech,Canopy Tax,Salt Lake City,1,18433.0
+Tech,Attentive Mobile,Manhattan,1,18364.0
+Tech,Impact Tech,Manhattan,1,18364.0
+Tech,Kensington Publishing,Manhattan,1,18305.0
+Tech,Bally Sports Detroit,Detroit,1,18276.0
+Tech,The Tomorrow,Denver,1,18218.0
+Tech,Dataiku,Manhattan,1,18200.0
+Tech,Merge Api,Manhattan,1,18200.0
+Tech,Sapeon,South Bay/San Jose,1,18152.0
+Tech,Canvass Ww,Manhattan,1,18149.0
+Tech,Brc Imagination Arts,Los Angeles,1,18147.0
+Tech,Frontapp,San Francisco,1,18142.0
+Tech,Xplor,Atlanta,1,18134.0
+Tech,Capvision,Manhattan,1,18102.0
+Tech,Ukg New York City,Manhattan,1,18058.0
+Tech,Digital Cloak,Northern Virginia,1,18049.0
+Tech,S3 Shared Service Solutions,Baltimore,1,18045.0
+Tech,Demand Science,Boston,1,18000.0
+Tech,Costar Group,Boston,1,17986.0
+Tech,Tesla,Seattle,1,17959.0
+Tech,Walkme,San Francisco,1,17894.0
+Tech,The E.w. Scripps,Washington D.C.,1,17880.0
+Tech,AINS,Washington D.C.,1,17869.0
+Tech,Granite Telecommunications,Atlanta,1,17816.0
+Tech,Micron Technology,Atlanta,1,17748.0
+Tech,Runway,Manhattan,1,17705.0
+Tech,Spiderrock,Chicago,1,17559.0
+Tech,Dolphin Entertainment,Los Angeles,1,17554.0
+Tech,Hc Media Solutions,Northern New Jersey,1,17500.0
+Tech,Intervision,San Francisco,1,17500.0
+Tech,Smartly.io,Manhattan,1,17497.0
+Tech,Applause App Quality,Manhattan,1,17485.0
+Tech,Bylight Professional It Services,Northern Virginia,1,17458.0
+Tech,Coreweave,Manhattan,1,17421.0
+Tech,Mattiq,Chicago,1,17377.0
+Tech,R/GA,Manhattan,1,17370.0
+Tech,Huntington Ingalls Industries,Washington D.C.,1,17339.0
+Tech,Joan Creative,Manhattan,1,17337.0
+Tech,Clo Virtual Fashion,Manhattan,1,17238.0
+Tech,Rapid7,Northern Virginia,1,17236.0
+Tech,Unlearn Ai,San Francisco,1,17219.0
+Tech,Virtru,Washington D.C.,1,17106.0
+Tech,Origin,Southern Maryland,1,17086.0
+Tech,Ttec Services,Denver,1,17054.0
+Tech,Ryan,Washington D.C.,1,17020.0
+Tech,Blacksky,Northern Virginia,1,17000.0
+Tech,Gemini,Chicago,1,17000.0
+Tech,MRM,Northern New Jersey,1,17000.0
+Tech,Paycompass,Phoenix,1,16996.0
+Tech,Costar Group,Houston,1,16960.0
+Tech,Hackerrank,South Bay/San Jose,1,16918.0
+Tech,IDIQ,Tampa,1,16918.0
+Tech,Cision,Northern Virginia,1,16915.0
+Tech,Qualia,Austin,1,16903.0
+Tech,Paradox,Chicago,1,16879.0
+Tech,Flores & Associates,Charlotte,1,16790.0
+Tech,Cardlytics,Atlanta,1,16787.0
+Tech,Dell Technologies,Manhattan,1,16779.0
+Tech,Zonar Systems,Seattle,1,16766.0
+Tech,Eos Partners,Manhattan,1,16624.0
+Tech,Cognitiv,Manhattan,1,16612.0
+Tech,Mettel,Salt Lake City,1,16587.0
+Tech,Cdw,Tampa,1,16528.0
+Tech,Codat.io,Manhattan,1,16500.0
+Tech,Justworks,Manhattan,1,16500.0
+Tech,Stmicroelectronics,Chicago Suburbs,1,16500.0
+Tech,Ahead-Computer Design & Integration,Manhattan,1,16486.0
+Tech,Cisco,Northern Virginia,1,16447.0
+Tech,Samsara,Atlanta,1,16442.0
+Tech,Ard Channels International,Washington D.C.,1,16408.0
+Tech,Kore Wireless,Atlanta,1,16403.0
+Tech,Cf Entertainment,Manhattan,1,16400.0
+Tech,Disbelief,Chicago,1,16357.0
+Tech,Abacode,Tampa,1,16289.0
+Tech,Statistics Collaborative,Washington D.C.,1,16281.0
+Tech,Canon U.s.a,Northern New Jersey,1,16210.0
+Tech,Tata Communications,Northern New Jersey,1,16196.0
+Tech,Neato Robotics,South Bay/San Jose,1,16188.0
+Tech,Plaid,Salt Lake City,1,16164.0
+Tech,Miramax,Los Angeles,1,16163.0
+Tech,Integral Ad Science,Manhattan,1,16161.0
+Tech,Whitesell Group,Los Angeles,1,16120.0
+Tech,Stmicroelectronics,Austin,1,16117.0
+Tech,Harmonia Holdings Group,Northern Virginia,1,16072.0
+Tech,Aptim,Denver,1,16012.0
+Tech,Opendrives,Los Angeles,1,15987.0
+Tech,Safeinhome,Phoenix,1,15971.0
+Tech,General Dynamics Information Technology,Southern Maryland,1,15959.0
+Tech,Kla Technology,Austin,1,15957.0
+Tech,Analytic Partners,Manhattan,1,15931.0
+Tech,Rocktop Technologies,Dallas/Ft Worth,1,15883.0
+Tech,Mavenlink,Orange County,1,15854.0
+Tech,Tek Systems,Northern Virginia,1,15838.0
+Tech,Anyroad,San Francisco,1,15823.0
+Tech,Connecton,Tampa,1,15823.0
+Tech,View The Space,Manhattan,1,15769.0
+Tech,Jellyfish,Boston,1,15740.0
+Tech,Vitro,San Diego,1,15718.0
+Tech,Parafin,San Francisco,1,15683.0
+Tech,Aalberts,Charlotte,1,15681.0
+Tech,Fieldwire,San Francisco,1,15607.0
+Tech,Dow Jones &,Los Angeles,1,15602.0
+Tech,Datarobot,Washington D.C.,1,15582.0
+Tech,Buyers Edge Platform,Chicago,1,15559.0
+Tech,Pueo Business Solutions,Northern Virginia,1,15556.0
+Tech,Dentsu,San Francisco,1,15546.0
+Tech,SAP,Boston,1,15524.0
+Tech,Capgemini Solutions,Northern Virginia,1,15522.0
+Tech,Sirius Xm Radio,Los Angeles,1,15504.0
+Tech,Whatnot,Manhattan,1,15492.0
+Tech,Celona,South Bay/San Jose,1,15445.0
+Tech,Vox Media,Los Angeles,1,15381.0
+Tech,Viant,Manhattan,1,15356.0
+Tech,Sangoma Technologies,Tampa,1,15339.0
+Tech,Hungerrush,Houston,1,15329.0
+Tech,Iron Galaxy Studios,Chicago,1,15291.0
+Tech,Leap To Digital,Baltimore,1,15252.0
+Tech,Mmgy Global,Manhattan,1,15242.0
+Tech,Sigma Computing,Manhattan,1,15240.0
+Tech,Eberle Communications Group,Northern Virginia,1,15205.0
+Tech,Captions Ai,Manhattan,1,15202.0
+Tech,Hibob,Manhattan,1,15183.0
+Tech,Atlassian,Seattle,1,15078.0
+Tech,Crexendo,Phoenix,1,15054.0
+Tech,Onair Entertainment,Philadelphia,1,15035.0
+Tech,Rambus,Raleigh/Durham,1,15035.0
+Tech,Microsoft,San Diego,1,15030.0
+Tech,Activision Blizzard,Austin,1,15022.0
+Tech,Buyers Edge Platform,Chicago Suburbs,1,15005.0
+Tech,A360 Media,Manhattan,1,15000.0
+Tech,Brillio,Dallas/Ft Worth,1,15000.0
+Tech,Integrity Music,Nashville,1,15000.0
+Tech,Neuroflow,Philadelphia,1,15000.0
+Tech,Sidney Kimmel Entertainment,Los Angeles,1,15000.0
+Tech,Softchoice,Chicago,1,15000.0
+Tech,Transcore,Nashville,1,15000.0
+Tech,Tech Mahindra (Americas),Atlanta,1,14998.0
+Tech,Headspace,San Francisco,1,14983.0
+Tech,Okta,Seattle,1,14953.0
+Tech,Cognitiv,Seattle,1,14941.0
+Tech,Elastic Ai,Manhattan,1,14906.0
+Tech,Cyndx,Manhattan,1,14904.0
+Tech,Agence France-Presse,Washington D.C.,1,14879.0
+Tech,Hexaware Technologies,Northern New Jersey,1,14863.0
+Tech,Hhl Advertising Co,Baltimore,1,14839.0
+Tech,Ncs Pearson,Washington D.C.,1,14789.0
+Tech,Symphony Communications,Manhattan,1,14749.0
+Tech,Hi Marley,Boston,1,14734.0
+Tech,Catapult Sports,Boston,1,14723.0
+Tech,Sony Interactive Entertainment,Raleigh/Durham,1,14707.0
+Tech,Cpg Beyond,Northern Virginia,1,14660.0
+Tech,Modern Post,Manhattan,1,14640.0
+Tech,Shea &,Boston,1,14592.0
+Tech,Hotel Engine,Phoenix,1,14581.0
+Tech,Aryaka,South Bay/San Jose,1,14578.0
+Tech,Dc Blox Parent,Atlanta,1,14578.0
+Tech,Hornet Animation,Manhattan,1,14569.0
+Tech,Evolv Technologies Holdings,Boston,1,14552.0
+Tech,Dc Radio Assets,Washington D.C.,1,14547.0
+Tech,Pushkin Industries,Manhattan,1,14500.0
+Tech,Hcl America,Manhattan,1,14486.0
+Tech,Springhill,Manhattan,1,14486.0
+Tech,Sprig,San Francisco,1,14450.0
+Tech,Finch Computing,Northern Virginia,1,14367.0
+Tech,Pei Group,Manhattan,1,14341.0
+Tech,Cloudera,Austin,1,14315.0
+Tech,Accuweather,Manhattan,1,14311.0
+Tech,Two Rivers Distribution,Manhattan,1,14307.0
+Tech,Springhill,Los Angeles,1,14271.0
+Tech,Crooked Media,Los Angeles,1,14197.0
+Tech,Space Exploration Technologies Corp (Spacex),Washington D.C.,1,14191.0
+Tech,Freealliance.com,Northern Virginia,1,14173.0
+Tech,Luminate Data,Los Angeles,1,14114.0
+Tech,Everspring Partners,Chicago,1,14105.0
+Tech,Axonius,Manhattan,1,14103.0
+Tech,Sourceday,Austin,1,14100.0
+Tech,Azure Summit Technology,Northern Virginia,1,14098.0
+Tech,Inmar Intelligence,Manhattan,1,14093.0
+Tech,Premion,Manhattan,1,14078.0
+Tech,Thundercat Technology,Northern Virginia,1,14077.0
+Tech,Imaginuity,Dallas/Ft Worth,1,14003.0
+Tech,Caudalie,Manhattan,1,14000.0
+Tech,Niksun,Northern New Jersey,1,14000.0
+Tech,Justworks,Tampa,1,13999.0
+Tech,Isolved Group Holdings,Salt Lake City,1,13996.0
+Tech,Tubi,San Francisco,1,13986.0
+Tech,Zynga,Chicago Suburbs,1,13977.0
+Tech,Darktrace,Chicago,1,13975.0
+Tech,Samsung,Austin,1,13932.0
+Tech,Mantech,Washington D.C.,1,13893.0
+Tech,Powerreviews,Chicago,1,13854.0
+Tech,Kaltura,Manhattan,1,13815.0
+Tech,Allbridge,Raleigh/Durham,1,13697.0
+Tech,Empist,Chicago,1,13686.0
+Tech,Glossgenius,Manhattan,1,13619.0
+Tech,Cognizant,Nashville,1,13614.0
+Tech,NSFOCUS,South Bay/San Jose,1,13573.0
+Tech,Abacus,Southern Maryland,1,13540.0
+Tech,Evention,Chicago,1,13530.0
+Tech,Innophase,San Diego,1,13492.0
+Tech,Netapp,Denver,1,13466.0
+Tech,Retool,Manhattan,1,13387.0
+Tech,Studio 99,Los Angeles,1,13357.0
+Tech,"Workfusion,Tec",Manhattan,1,13327.0
+Tech,Vbrick,Northern Virginia,1,13303.0
+Tech,Dexter Edward,Northern Virginia,1,13296.0
+Tech,Skai,Manhattan,1,13273.0
+Tech,Entrega Systems Group,Detroit,1,13200.0
+Tech,Workday,Northern Virginia,1,13185.0
+Tech,Axle Informatics,Southern Maryland,1,13180.0
+Tech,Sony Pictures Digital Productions,Los Angeles,1,13166.0
+Tech,Brex,Salt Lake City,1,13165.0
+Tech,Radar Labs,Manhattan,1,13163.0
+Tech,Oxford University Press,Manhattan,1,13118.0
+Tech,Zealot,Los Angeles,1,13108.0
+Tech,Ats,Charlotte,1,13078.0
+Tech,Nintex,Seattle,1,13058.0
+Tech,Driot,Manhattan,1,13052.0
+Tech,Dell Emc,Denver,1,13043.0
+Tech,Comcast,Houston,1,13000.0
+Tech,Curvature,Charlotte,1,13000.0
+Tech,Eliseai,Manhattan,1,13000.0
+Tech,Heard City,Manhattan,1,13000.0
+Tech,M&C Saatchi Group,Manhattan,1,13000.0
+Tech,Network Solutions,Northern Virginia,1,13000.0
+Tech,Agileassets,Austin,1,12990.0
+Tech,Lyte,South Bay/San Jose,1,12978.0
+Tech,American Data Solutions,Atlanta,1,12938.0
+Tech,Tanium,Northern Virginia,1,12858.0
+Tech,Id.me,South Bay/San Jose,1,12821.0
+Tech,Vectra Ai,Austin,1,12783.0
+Tech,Starburst Data,Boston,1,12781.0
+Tech,Millnet,Washington D.C.,1,12766.0
+Tech,Premise Data,San Francisco,1,12726.0
+Tech,Treasure Data,South Bay/San Jose,1,12717.0
+Tech,Demandbase,San Francisco,1,12702.0
+Tech,Early Warning Services,San Francisco,1,12702.0
+Tech,Liveintent,Manhattan,1,12698.0
+Tech,Cubic Aerospace,Northern Virginia,1,12680.0
+Tech,Hawkeye 360,Northern Virginia,1,12678.0
+Tech,Wasabi Technologies,Boston,1,12655.0
+Tech,Bombora,Manhattan,1,12617.0
+Tech,Komodo Health,Manhattan,1,12617.0
+Tech,The Trade Desk,Detroit,1,12600.0
+Tech,Blueally Technology Solutions,Atlanta,1,12564.0
+Tech,Softeon,Northern Virginia,1,12557.0
+Tech,Recogni,South Bay/San Jose,1,12524.0
+Tech,Nexus Systems,Northern Virginia,1,12514.0
+Tech,Mediaocean,Chicago,1,12502.0
+Tech,Vanta,Manhattan,1,12500.0
+Tech,Cloud Software Group,South Florida,1,12482.0
+Tech,Reservoir Media,Manhattan,1,12470.0
+Tech,Pilot Fiber,Manhattan,1,12456.0
+Tech,Kobalt Music,Los Angeles,1,12452.0
+Tech,Myvest,San Francisco,1,12452.0
+Tech,Hitachi,Denver,1,12400.0
+Tech,WFEA,Charlotte,1,12400.0
+Tech,22squared,Atlanta,1,12347.0
+Tech,Cisco,Washington D.C.,1,12306.0
+Tech,TPV USA,Charlotte,1,12290.0
+Tech,Unison Software,Northern Virginia,1,12202.0
+Tech,Procom,Chicago Suburbs,1,12155.0
+Tech,Eero,South Bay/San Jose,1,12152.0
+Tech,Doordash,South Bay/San Jose,1,12149.0
+Tech,Air Call,Manhattan,1,12083.0
+Tech,Butterflymx,Manhattan,1,12083.0
+Tech,Cognitiv.ai,Manhattan,1,12046.0
+Tech,Harness,San Francisco,1,12045.0
+Tech,Middesk,Manhattan,1,12040.0
+Tech,Caastle,South Bay/San Jose,1,12021.0
+Tech,Outdoor Sportman Group,Manhattan,1,12007.0
+Tech,Applied Systems,Chicago,1,12000.0
+Tech,Com2us Holdings,Los Angeles,1,12000.0
+Tech,Fu Associates,Northern Virginia,1,12000.0
+Tech,Ndustrial,Raleigh/Durham,1,12000.0
+Tech,Tritech Communications,Manhattan,1,12000.0
+Tech,Verkada,Manhattan,1,11985.0
+Tech,Wildlife Acoustics,Boston,1,11953.0
+Tech,CSM,Manhattan,1,11940.0
+Tech,Teleport Communications America,Washington D.C.,1,11896.0
+Tech,Elasticnv,Northern Virginia,1,11845.0
+Tech,Elasticsearch,Northern Virginia,1,11845.0
+Tech,Genius Sports,Manhattan,1,11816.0
+Tech,Siemens,Washington D.C.,1,11798.0
+Tech,Arteris,South Bay/San Jose,1,11785.0
+Tech,Dialpad,Phoenix,1,11784.0
+Tech,Mechanical Orchard,San Francisco,1,11772.0
+Tech,Xtec,Northern Virginia,1,11760.0
+Tech,Workday,Seattle,1,11745.0
+Tech,Aba Ventures,Northern New Jersey,1,11728.0
+Tech,Comcast,Southern Maryland,1,11726.0
+Tech,Ridge It Ciber,Tampa,1,11692.0
+Tech,Productboard,San Francisco,1,11690.0
+Tech,Procare Software,Atlanta,1,11688.0
+Tech,Realwork Labs,Austin,1,11684.0
+Tech,Wyze Labs,Seattle,1,11678.0
+Tech,Tista Science And Technology,Southern Maryland,1,11675.0
+Tech,MVMNT,Chicago,1,11634.0
+Tech,Spoton,Chicago,1,11634.0
+Tech,Kongsberg Protech Systems,Northern New Jersey,1,11617.0
+Tech,Wpromote,Los Angeles,1,11614.0
+Tech,Preymaker,Manhattan,1,11600.0
+Tech,CDW,Northern New Jersey,1,11544.0
+Tech,Blue Sky,Northern Virginia,1,11536.0
+Tech,Statista,Manhattan,1,11517.0
+Tech,Automatic,Manhattan,1,11511.0
+Tech,Megaplanit,Phoenix,1,11500.0
+Tech,Samba Tv,Manhattan,1,11474.0
+Tech,Edge Delta,Seattle,1,11427.0
+Tech,Gopuff,South Florida,1,11400.0
+Tech,Kci Telecommunications,Charlotte,1,11384.0
+Tech,Webpt,Phoenix,1,11378.0
+Tech,Okta,San Francisco,1,11361.0
+Tech,Trimble Maps,Northern New Jersey,1,11300.0
+Tech,Mmgy Global,Los Angeles,1,11288.0
+Tech,Intel,Washington D.C.,1,11243.0
+Tech,Sound Lounge,Manhattan,1,11238.0
+Tech,Sema4,Manhattan,1,11235.0
+Tech,Crowdstrike,Austin,1,11233.0
+Tech,Agrofresh,Philadelphia,1,11200.0
+Tech,Credence Management Solutions,Washington D.C.,1,11151.0
+Tech,Liquent,San Francisco,1,11145.0
+Tech,Signal Ai,Manhattan,1,11140.0
+Tech,Lightbox Ooh Video,Manhattan,1,11113.0
+Tech,ESRI,Houston,1,11086.0
+Tech,Bento Box Entertainment,Atlanta,1,11062.0
+Tech,Scienceio,Manhattan,1,11060.0
+Tech,Anyword,Manhattan,1,11059.0
+Tech,Spotco,Manhattan,1,11033.0
+Tech,Maybern,Manhattan,1,11000.0
+Tech,Dti Services,Los Angeles,1,10996.0
+Tech,Intact Technology,Northern Virginia,1,10993.0
+Tech,GWI,Manhattan,1,10912.0
+Tech,Dow Jones,Houston,1,10890.0
+Tech,Sms Data Products,Northern Virginia,1,10881.0
+Tech,Arena Technologies,Manhattan,1,10864.0
+Tech,Unity Technologies,Los Angeles,1,10826.0
+Tech,Sight Sciences,South Bay/San Jose,1,10823.0
+Tech,Crowdstrike,Northern Virginia,1,10807.0
+Tech,Epigen Technology,Northern Virginia,1,10800.0
+Tech,Runway Ai,San Francisco,1,10766.0
+Tech,Partstrader,Chicago,1,10736.0
+Tech,Expensify,San Francisco,1,10712.0
+Tech,Aveva Software,Austin,1,10710.0
+Tech,Superblocks,Manhattan,1,10666.0
+Tech,Sectigo,Phoenix,1,10651.0
+Tech,Neurogazer,Baltimore,1,10640.0
+Tech,The Brand Guild,Washington D.C.,1,10600.0
+Tech,Fp1 Strategies,Northern Virginia,1,10530.0
+Tech,Jsm Music,Manhattan,1,10500.0
+Tech,Kyocera,Austin,1,10493.0
+Tech,Semrush,Philadelphia,1,10450.0
+Tech,Decentralized Ai,Austin,1,10441.0
+Tech,Anchorage Digital,Manhattan,1,10427.0
+Tech,Gambling Group,Charlotte,1,10413.0
+Tech,J2 Martech,Raleigh/Durham,1,10365.0
+Tech,Zambezi,Los Angeles,1,10345.0
+Tech,Infosys Public Services,Southern Maryland,1,10286.0
+Tech,Polaris Wireless,South Bay/San Jose,1,10282.0
+Tech,Park Place Technologies,Atlanta,1,10227.0
+Tech,Babel Street,Northern Virginia,1,10200.0
+Tech,Amsive Digital,Manhattan,1,10170.0
+Tech,Iconix International,Manhattan,1,10124.0
+Tech,Puck,Manhattan,1,10108.0
+Tech,World Wide Technology Holdings,Northern Virginia,1,10104.0
+Tech,Foxcorp Holdings,Chicago,1,10091.0
+Tech,The Swift Group,Northern Virginia,1,10046.0
+Tech,Green Powered Technology,Northern Virginia,1,10021.0
+Tech,"Flexible Architecture And Simplified Technology Inc. (Fast"")""",Northern New Jersey,1,10013.0
+Tech,Touchtunes,Manhattan,1,10009.0
+Tech,Rx Sense,Manhattan,1,10001.0
+Tech,Aqueity,Chicago Suburbs,1,10000.0
+Tech,Bmc Compuware,Detroit,1,10000.0
+Tech,Broadcom,Manhattan,1,10000.0
+Tech,DISCO,Manhattan,1,10000.0
+Tech,Industrial Media,Manhattan,1,10000.0
+Tech,Kobalt Music,Manhattan,1,10000.0
+Tech,Onboard,Salt Lake City,1,10000.0
+Tech,Qliktech International,Boston,1,10000.0

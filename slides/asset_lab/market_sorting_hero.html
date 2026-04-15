@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Sorting Hero</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --ink: #11263f;
+      --muted: #5a6b85;
+      --panel: rgba(255, 253, 248, 0.92);
+      --grid: rgba(23, 59, 108, 0.14);
+      --finance: #1b5e9a;
+      --tech: #4f78ff;
+      --legal: #0d8e73;
+      --warn: #d86d5a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Aptos", "Inter", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(198, 234, 255, 0.9), transparent 32%),
+        linear-gradient(180deg, #fbf8f1 0%, var(--bg) 100%);
+      color: var(--ink);
+    }
+
+    .frame {
+      width: 1440px;
+      height: 900px;
+      margin: 0 auto;
+      padding: 42px 54px 34px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .topline {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 920px;
+      font-size: 52px;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+    }
+
+    .sub {
+      margin-top: 18px;
+      max-width: 860px;
+      font-size: 20px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    .legend {
+      display: flex;
+      gap: 12px;
+      margin-top: 26px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 8px 14px;
+      background: var(--panel);
+      box-shadow: 0 10px 28px rgba(17, 38, 63, 0.06);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .board {
+      position: relative;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(17, 38, 63, 0.08);
+      border-radius: 26px;
+      padding: 30px 28px 26px 170px;
+      box-shadow: 0 24px 60px rgba(17, 38, 63, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    .axis {
+      position: absolute;
+      top: 30px;
+      left: 170px;
+      right: 28px;
+      height: 30px;
+    }
+
+    .axis-label {
+      position: absolute;
+      top: 0;
+      transform: translateX(-50%);
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .axis-title {
+      position: absolute;
+      top: -18px;
+      left: 0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .baseline {
+      position: absolute;
+      top: 18px;
+      bottom: 26px;
+      width: 2px;
+      background: var(--warn);
+      opacity: 0.65;
+    }
+
+    .gridline {
+      position: absolute;
+      top: 18px;
+      bottom: 26px;
+      width: 1px;
+      background: var(--grid);
+    }
+
+    .rows {
+      margin-top: 34px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .row {
+      position: relative;
+      display: grid;
+      grid-template-columns: 150px 1fr 110px 110px;
+      align-items: center;
+      min-height: 58px;
+    }
+
+    .market {
+      font-size: 15px;
+      font-weight: 700;
+      padding-right: 16px;
+    }
+
+    .plot {
+      position: relative;
+      height: 56px;
+      border-top: 1px solid rgba(17, 38, 63, 0.05);
+    }
+
+    .bubble {
+      position: absolute;
+      top: 50%;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 1;
+      box-shadow: 0 8px 16px rgba(17, 38, 63, 0.16);
+    }
+
+    .bubble::after {
+      content: attr(data-label);
+      position: absolute;
+      top: -26px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .occupancy,
+    .availability {
+      text-align: right;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .metric-label {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .note {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="topline">HTML asset lab / export to static hero visual</div>
+    <h1>Selective recommitment beats one-size-fits-all office recovery</h1>
+    <div class="sub">
+      Recovery index compares recovery-period large-lease square footage against pre-COVID levels.
+      The red line marks parity at <strong>1.0x</strong>.
+    </div>
+    <div class="legend">
+      <div class="pill"><span class="dot" style="background: var(--finance)"></span>Finance</div>
+      <div class="pill"><span class="dot" style="background: var(--tech)"></span>Tech</div>
+      <div class="pill"><span class="dot" style="background: var(--legal)"></span>Legal</div>
+      <div class="pill">Occupancy shown where swipe context is available</div>
+    </div>
+    <div class="board" id="board">
+      <div class="axis" id="axis"></div>
+      <div class="rows" id="rows"></div>
+    </div>
+    <div class="note">
+      Public-bundle rehearsal visual only. Replace with any stronger dataset or comparison if the story improves.
+    </div>
+  </div>
+  <script>
+    const DATA = [
+      { market: "Manhattan", occupancy: 0.349, availability: 0.084, values: { Finance: 1.396, Tech: 0.782, Legal: 1.431 } },
+      { market: "San Francisco", occupancy: 0.318, availability: 0.259, values: { Finance: 1.178, Tech: 0.835, Legal: 2.078 } },
+      { market: "South Bay / San Jose", occupancy: 0.318, availability: 0.107, values: { Finance: 1.173, Tech: 0.904, Legal: 10.455 } },
+      { market: "Austin", occupancy: 0.517, availability: 0.121, values: { Finance: 1.807, Tech: 1.048, Legal: 0.998 } },
+      { market: "Washington D.C.", occupancy: 0.369, availability: 0.067, values: { Finance: 1.453, Tech: 1.169, Legal: 1.225 } },
+      { market: "Los Angeles", occupancy: 0.398, availability: 0.081, values: { Finance: 2.307, Tech: 0.822, Legal: 4.724 } },
+      { market: "Boston", occupancy: null, availability: 0.051, values: { Finance: 3.143, Tech: 0.777, Legal: 1.792 } }
+    ];
+
+    const COLORS = {
+      Finance: getComputedStyle(document.documentElement).getPropertyValue("--finance").trim(),
+      Tech: getComputedStyle(document.documentElement).getPropertyValue("--tech").trim(),
+      Legal: getComputedStyle(document.documentElement).getPropertyValue("--legal").trim()
+    };
+
+    const scaleMax = 5.0;
+    const axisTicks = [0, 1, 2, 3, 4, 5];
+    const axis = document.getElementById("axis");
+    const rows = document.getElementById("rows");
+
+    axis.innerHTML = '<div class="axis-title">Recovery index (recovery sqft / pre-COVID sqft)</div>';
+    axisTicks.forEach((tick) => {
+      const label = document.createElement("div");
+      label.className = "axis-label";
+      label.style.left = `${(tick / scaleMax) * 100}%`;
+      label.textContent = tick === 1 ? "1.0x parity" : `${tick.toFixed(0)}x`;
+      axis.appendChild(label);
+    });
+
+    DATA.forEach((entry, rowIndex) => {
+      const row = document.createElement("div");
+      row.className = "row";
+
+      const market = document.createElement("div");
+      market.className = "market";
+      market.textContent = entry.market;
+      row.appendChild(market);
+
+      const plot = document.createElement("div");
+      plot.className = "plot";
+      axisTicks.forEach((tick) => {
+        const line = document.createElement("div");
+        line.className = tick === 1 ? "baseline" : "gridline";
+        line.style.left = `${(tick / scaleMax) * 100}%`;
+        plot.appendChild(line);
+      });
+
+      Object.entries(entry.values).forEach(([sector, rawValue], idx) => {
+        const bubble = document.createElement("div");
+        const clipped = Math.min(rawValue, scaleMax);
+        bubble.className = "bubble";
+        bubble.style.left = `${(clipped / scaleMax) * 100}%`;
+        bubble.style.background = COLORS[sector];
+        bubble.style.marginTop = `${(idx - 1) * 15}px`;
+        bubble.dataset.label = rawValue > scaleMax ? `${sector} ${rawValue.toFixed(1)}x` : `${sector} ${rawValue.toFixed(2)}x`;
+        plot.appendChild(bubble);
+      });
+      row.appendChild(plot);
+
+      const occ = document.createElement("div");
+      occ.className = "occupancy";
+      occ.innerHTML = `<span class="metric-label">Occupancy</span>${entry.occupancy == null ? "n/a" : `${Math.round(entry.occupancy * 100)}%`}`;
+      row.appendChild(occ);
+
+      const avail = document.createElement("div");
+      avail.className = "availability";
+      const sign = entry.availability >= 0 ? "+" : "";
+      avail.innerHTML = `<span class="metric-label">Avail. change</span>${sign}${(entry.availability * 100).toFixed(1)} pts`;
+      row.appendChild(avail);
+
+      rows.appendChild(row);
+    });
+  </script>
+</body>
+</html>

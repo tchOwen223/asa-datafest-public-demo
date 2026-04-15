@@ -1,0 +1,8 @@
+feature_name,input_table,definition,why_it_exists
+recovery_index,sector_recovery_by_market,recovery_square_feet divided by pre_covid_square_feet,compare rebound strength across markets and sectors
+shock_index,sector_recovery_by_market,shock_square_feet divided by pre_covid_square_feet,separate shock severity from recovery strength
+class_a_change,sector_recovery_by_market,recovery_class_a_share minus pre_covid_class_a_share,test flight-to-quality behavior
+cbd_change,sector_recovery_by_market,recovery_cbd_share minus pre_covid_cbd_share,test whether premium demand clusters in CBD-heavy locations
+availability_change,market_context_summary,recovery_availability minus pre_covid_availability,measure whether a market became more tenant-friendly or stressed
+leasing_change_pct,market_context_summary,recovery_leasing divided by pre_covid_leasing minus one,show whether the broader market recovered or contracted
+avg_occ,occupancy_summary,average swipe-based occupancy proportion,provide context without treating occupancy as the sole signal

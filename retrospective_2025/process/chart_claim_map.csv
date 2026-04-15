@@ -1,0 +1,6 @@
+chart_file,headline_claim,why_this_chart_exists,upstream_tables
+sector_recovery_heatmap.png,Office recovery sorted by sector and market rather than rebounding evenly,establish the broad pattern before drilling into one market pair,sector_recovery_by_market
+manhattan_vs_san_francisco.png,Two weak-occupancy markets produced very different leasing outcomes,break the simplistic occupancy-only story,sector_recovery_by_market plus market_context_summary
+class_a_shift_finance_legal.png,Finance and legal often moved further toward premium space during recovery,support the quality-preference mechanism,class_a_change from sector_recovery_by_market
+top_recovery_submarkets.png,The most actionable signal appeared at the submarket level,turn a city story into location-specific advice,submarket_recovery_leaders
+client_advice_matrix.csv,Client recommendations should change by sector and market rather than by office sentiment alone,translate analysis into decision language,sector_recovery_by_market plus market_context_summary

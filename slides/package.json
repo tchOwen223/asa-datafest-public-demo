@@ -1,0 +1,14 @@
+{
+  "name": "asa-datafest-public-demo-slides",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Editable public demo deck for the 2025 DataFest retrospective",
+  "scripts": {
+    "build:story": "node story_demo.js",
+    "build:appendix": "node story_appendix.js",
+    "build": "npm run build:story && npm run build:appendix"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

@@ -1,0 +1,6 @@
+left_table,right_table,join_keys,purpose,validation_check
+leases_large,sector_mapping,internal_industry,map raw industries into Finance/Tech/Legal,unmapped rows should be reviewed before storytelling
+leases_large,period_labels,year,label each row as Pre-COVID or Shock or Recovery,all analytical rows should receive a period label
+price_summary,occupancy_summary,normalized_market,attach occupancy context to market-level stress indicators,missing occupancy rows should be explained before using market comparisons
+sector_recovery_by_market,market_context_summary,normalized_market,combine leasing recovery with availability and occupancy context,row count should not inflate after join
+sector_recovery_by_market,focus_market_list,market,build a presentation-ready focus-market table,focus-market list should be explicit and reproducible

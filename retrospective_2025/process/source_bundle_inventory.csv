@@ -1,0 +1,5 @@
+dataset_name,grain,core_fields,why_it_matters
+Leases.csv,one row per lease transaction,market|internal_submarket|leasedSF|internal_industry|internal_class|CBD_suburban|year,build sector recovery and submarket concentration
+Price and Availability Data.csv,market-period context,market|availability_proportion|overall_rent|leasing|year,measure stress and pricing context around leasing recovery
+Major Market Occupancy Data-revised.csv,market occupancy context,market|avg_occupancy_proportion,show why occupancy alone is an incomplete signal
+Unemployment.csv,macro labor context,market|unemployment_rate|year,extension path for outside-data explanation

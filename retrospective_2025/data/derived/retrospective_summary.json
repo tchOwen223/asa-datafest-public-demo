@@ -1,0 +1,86 @@
+{
+  "strongest_insight": "Occupancy is not destiny. Manhattan and San Francisco both showed weak swipe-based occupancy, but Manhattan's finance and legal leasing recovered above pre-COVID levels while San Francisco remained much more exposed to tech retrenchment and oversupply.",
+  "focus_sectors": [
+    "Finance",
+    "Tech",
+    "Legal"
+  ],
+  "focus_markets": [
+    "Manhattan",
+    "San Francisco",
+    "South Bay/San Jose",
+    "Austin",
+    "Washington D.C.",
+    "Los Angeles",
+    "Boston"
+  ],
+  "top_recommit_markets": [
+    {
+      "sector": "Finance",
+      "market": "Salt Lake City",
+      "recovery_index": 25.23663028649386
+    },
+    {
+      "sector": "Finance",
+      "market": "Detroit",
+      "recovery_index": 9.336676461096863
+    },
+    {
+      "sector": "Finance",
+      "market": "Nashville",
+      "recovery_index": 5.787830066167832
+    },
+    {
+      "sector": "Finance",
+      "market": "Boston",
+      "recovery_index": 3.143434893988118
+    },
+    {
+      "sector": "Finance",
+      "market": "Orange County",
+      "recovery_index": 2.8791710567066064
+    },
+    {
+      "sector": "Finance",
+      "market": "Los Angeles",
+      "recovery_index": 2.307488682080989
+    },
+    {
+      "sector": "Finance",
+      "market": "Chicago Suburbs",
+      "recovery_index": 1.985712959916306
+    },
+    {
+      "sector": "Finance",
+      "market": "Denver",
+      "recovery_index": 1.9174403985292374
+    },
+    {
+      "sector": "Finance",
+      "market": "Baltimore",
+      "recovery_index": 1.8701457792553087
+    },
+    {
+      "sector": "Finance",
+      "market": "Tampa",
+      "recovery_index": 1.764494685191431
+    }
+  ],
+  "top_tenant_leverage_markets": [
+    {
+      "sector": "Tech",
+      "market": "San Francisco",
+      "recovery_index": 0.8348072656599216
+    },
+    {
+      "sector": "Tech",
+      "market": "Seattle",
+      "recovery_index": 0.6911045745476454
+    },
+    {
+      "sector": "Tech",
+      "market": "Chicago",
+      "recovery_index": 0.4323215115579138
+    }
+  ]
+}

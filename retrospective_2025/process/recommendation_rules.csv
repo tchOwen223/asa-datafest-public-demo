@@ -1,0 +1,4 @@
+recommendation_label,rule_logic,business_reading
+Recommit to premium Class A supply,recovery_index >= 1.15 and availability_change <= 0.10 or missing,sector demand is strong enough that premium recommitment is defensible
+Use selective expansion and negotiate hard,default middle case,demand exists but is mixed so the client should stay targeted and terms-focused
+Treat as tenant-leverage market,recovery_index < 0.90 and availability_change >= 0.10,weak sector recovery plus rising availability gives tenants more bargaining power
